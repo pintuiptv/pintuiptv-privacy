@@ -15,7 +15,7 @@
   },
   "mediaType": "show",
   "section": "trending",
-  "generatedAt": "2026-12-03T12:57:01Z",
+  "generatedAt": "2026-12-03T16:41:01Z",
   "sourceUpdatedAt": null,
   "ttlSeconds": 43200,
   "itemCount": 100,
@@ -28,8 +28,8 @@
       "firstAired": "2026-12-01",
       "watchers": null,
       "plays": null,
-      "rating": 5.672,
-      "votes": 29,
+      "rating": 5.726,
+      "votes": 31,
       "popularity": 100.1741,
       "score": null,
       "ids": {
@@ -48,8 +48,8 @@
       "firstAired": "2026-12-03",
       "watchers": null,
       "plays": null,
-      "rating": 7.0,
-      "votes": 3,
+      "rating": 5.5,
+      "votes": 6,
       "popularity": 10.6448,
       "score": null,
       "ids": {
@@ -111,29 +111,49 @@
     },
     {
       "rank": 5,
-      "title": "The Good Boss",
+      "title": "The Body",
       "year": 2026,
       "released": null,
-      "firstAired": "2026-12-02",
+      "firstAired": "2026-11-11",
       "watchers": null,
       "plays": null,
-      "rating": 5.8,
-      "votes": 5,
-      "popularity": 12.6258,
+      "rating": 8.0,
+      "votes": 182,
+      "popularity": 82.8807,
       "score": null,
       "ids": {
         "trakt": null,
         "slug": null,
         "imdb": null,
-        "tmdb": 341091
+        "tmdb": 291507
       },
-      "aliases": [
-        "Il capo perfetto"
-      ],
-      "posterPath": "/81f5FIjw3pPHKwzdWyPQKElpPHb.jpg"
+      "posterPath": "/195kCuy2RqGaEAZDDpGTx7gBUBZ.jpg"
     },
     {
       "rank": 6,
+      "title": "Empress of Flames",
+      "year": 2026,
+      "released": null,
+      "firstAired": "2026-12-03",
+      "watchers": null,
+      "plays": null,
+      "rating": 0.0,
+      "votes": null,
+      "popularity": 2.1602,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 334379
+      },
+      "aliases": [
+        "เพลิงพระนาง"
+      ],
+      "posterPath": "/uisfifX5MFwLIGdlG5mP3wTuZFr.jpg"
+    },
+    {
+      "rank": 7,
       "title": "World War II: Behind Enemy Lines",
       "year": 2026,
       "released": null,
@@ -156,58 +176,15 @@
       "posterPath": "/yOH3ZlaOSEGRlO0rLNR6TXuspNb.jpg"
     },
     {
-      "rank": 7,
-      "title": "The Body",
-      "year": 2026,
-      "released": null,
-      "firstAired": "2026-11-11",
-      "watchers": null,
-      "plays": null,
-      "rating": 8.0,
-      "votes": 182,
-      "popularity": 82.8807,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 291507
-      },
-      "posterPath": "/195kCuy2RqGaEAZDDpGTx7gBUBZ.jpg"
-    },
-    {
       "rank": 8,
-      "title": "Empress of Flames",
-      "year": 2026,
-      "released": null,
-      "firstAired": "2026-12-03",
-      "watchers": null,
-      "plays": null,
-      "rating": 0.0,
-      "votes": null,
-      "popularity": 2.1602,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 334379
-      },
-      "aliases": [
-        "เพลิงพระนาง"
-      ],
-      "posterPath": "/lGfdmmjT8HEVNhaXm1AvWLvdlii.jpg"
-    },
-    {
-      "rank": 9,
       "title": "Blade Runner 2099",
       "year": 2026,
       "released": null,
       "firstAired": "2026-11-24",
       "watchers": null,
       "plays": null,
-      "rating": 6.192,
-      "votes": 130,
+      "rating": 6.198,
+      "votes": 131,
       "popularity": 159.2527,
       "score": null,
       "ids": {
@@ -219,15 +196,15 @@
       "posterPath": "/d8IKBDXQvj3d6clsjqydT4xcw14.jpg"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "The Lord of the Rings: The Rings of Power",
       "year": 2022,
       "released": null,
       "firstAired": "2022-09-01",
       "watchers": null,
       "plays": null,
-      "rating": 7.2,
-      "votes": 4182,
+      "rating": 7.225,
+      "votes": 4183,
       "popularity": 1584.2046,
       "score": null,
       "ids": {
@@ -242,639 +219,30 @@
       "posterPath": "/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg"
     },
     {
+      "rank": 10,
+      "title": "The Good Boss",
+      "year": 2026,
+      "released": null,
+      "firstAired": "2026-12-02",
+      "watchers": null,
+      "plays": null,
+      "rating": 5.8,
+      "votes": 5,
+      "popularity": 12.6258,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 341091
+      },
+      "aliases": [
+        "Il capo perfetto"
+      ],
+      "posterPath": "/1DS9nmLoAslzvUdHeQ3sMoKEqCt.jpg"
+    },
+    {
       "rank": 11,
-      "title": "Fool Night",
-      "year": 2026,
-      "released": null,
-      "firstAired": "2026-11-26",
-      "watchers": null,
-      "plays": null,
-      "rating": 8.78,
-      "votes": 25,
-      "popularity": 58.4268,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 326247
-      },
-      "aliases": [
-        "フールナイト"
-      ],
-      "posterPath": "/qZb0FSpnL1vJSNl742oupBOIE3Z.jpg"
-    },
-    {
-      "rank": 12,
-      "title": "100 Days of Deception",
-      "year": 2026,
-      "released": null,
-      "firstAired": "2026-10-10",
-      "watchers": null,
-      "plays": null,
-      "rating": 9.1,
-      "votes": 33,
-      "popularity": 57.6346,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 293607
-      },
-      "aliases": [
-        "100일의 거짓말"
-      ],
-      "posterPath": "/b1g5Swp1QsRwrx0AoHUkZvdam1m.jpg"
-    },
-    {
-      "rank": 13,
-      "title": "Harry Potter",
-      "year": 2026,
-      "released": null,
-      "firstAired": "2026-12-25",
-      "watchers": null,
-      "plays": null,
-      "rating": 0.0,
-      "votes": null,
-      "popularity": 20.7212,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 224377
-      },
-      "posterPath": "/6spxkjxCcog8HR3cLsDVROsjz3h.jpg"
-    },
-    {
-      "rank": 14,
-      "title": "Rivals",
-      "year": 2024,
-      "released": null,
-      "firstAired": "2024-10-18",
-      "watchers": null,
-      "plays": null,
-      "rating": 7.461,
-      "votes": 103,
-      "popularity": 60.7377,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 208921
-      },
-      "posterPath": "/3p9t1KDo5iXAn1zsSPn8sdtakWs.jpg"
-    },
-    {
-      "rank": 15,
-      "title": "One Piece",
-      "year": 1999,
-      "released": null,
-      "firstAired": "1999-10-20",
-      "watchers": null,
-      "plays": null,
-      "rating": 8.8,
-      "votes": 5676,
-      "popularity": 200.9916,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 37854
-      },
-      "aliases": [
-        "ワンピース"
-      ],
-      "posterPath": "/dB4EDhre2dsC2kxYDavyKWqLQwi.jpg"
-    },
-    {
-      "rank": 16,
-      "title": "Scrubs",
-      "year": 2026,
-      "released": null,
-      "firstAired": "2026-02-25",
-      "watchers": null,
-      "plays": null,
-      "rating": 7.692,
-      "votes": 138,
-      "popularity": 28.3714,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 295778
-      },
-      "posterPath": "/l1EzNg0WMaoAu7oPa2oMXLizc4W.jpg"
-    },
-    {
-      "rank": 17,
-      "title": "Nine to Six",
-      "year": 2026,
-      "released": null,
-      "firstAired": "2026-11-25",
-      "watchers": null,
-      "plays": null,
-      "rating": 4.5,
-      "votes": 3,
-      "popularity": 22.4273,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 310209
-      },
-      "aliases": [
-        "나인 투 식스"
-      ],
-      "posterPath": "/1iVlL2Prt9Q5BWMfeZQ6d1ZAZBy.jpg"
-    },
-    {
-      "rank": 18,
-      "title": "Dexter: Resurrection",
-      "year": 2025,
-      "released": null,
-      "firstAired": "2025-07-13",
-      "watchers": null,
-      "plays": null,
-      "rating": 8.5,
-      "votes": 796,
-      "popularity": 81.2434,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 259909
-      },
-      "posterPath": "/o2Oyi3boT100bY5kCP4MBiTeetO.jpg"
-    },
-    {
-      "rank": 19,
-      "title": "I Miss You",
-      "year": 2026,
-      "released": null,
-      "firstAired": "2026-10-22",
-      "watchers": null,
-      "plays": null,
-      "rating": 9.0,
-      "votes": 2,
-      "popularity": 10.7585,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 338938
-      },
-      "aliases": [
-        "后会友期"
-      ],
-      "posterPath": "/pH1zpLMuagE8wji4kg3SEJ1RB3.jpg"
-    },
-    {
-      "rank": 20,
-      "title": "VisionQuest",
-      "year": 2026,
-      "released": null,
-      "firstAired": "2026-10-13",
-      "watchers": null,
-      "plays": null,
-      "rating": 8.2,
-      "votes": 614,
-      "popularity": 59.6079,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 213375
-      },
-      "posterPath": "/9GYdl2JK4a8y3WfL3CA4sBPQuTq.jpg"
-    },
-    {
-      "rank": 21,
-      "title": "South Park",
-      "year": 1997,
-      "released": null,
-      "firstAired": "1997-08-13",
-      "watchers": null,
-      "plays": null,
-      "rating": 8.332,
-      "votes": 5307,
-      "popularity": 163.4565,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 2190
-      },
-      "posterPath": "/k7n2EVge7G77eMr3brztRGG1fFU.jpg"
-    },
-    {
-      "rank": 22,
-      "title": "The Remarried Empress",
-      "year": 2026,
-      "released": null,
-      "firstAired": "2026-11-03",
-      "watchers": null,
-      "plays": null,
-      "rating": 8.829,
-      "votes": 193,
-      "popularity": 508.5919,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 279246
-      },
-      "aliases": [
-        "L’imperatrice risposata",
-        "재혼 황후"
-      ],
-      "posterPath": "/3x6c9ybt0762idyzIifUZeTD5MZ.jpg"
-    },
-    {
-      "rank": 23,
-      "title": "The Rules",
-      "year": 2026,
-      "released": null,
-      "firstAired": "2026-10-28",
-      "watchers": null,
-      "plays": null,
-      "rating": 9.0,
-      "votes": 14,
-      "popularity": 207.6577,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 330613
-      },
-      "aliases": [
-        "กฎหลังเที่ยงคืน"
-      ],
-      "posterPath": "/IECgq0Hd4ezuyGhbQgQawURGKT.jpg"
-    },
-    {
-      "rank": 24,
-      "title": "Stick",
-      "year": 2025,
-      "released": null,
-      "firstAired": "2025-06-03",
-      "watchers": null,
-      "plays": null,
-      "rating": 7.4,
-      "votes": 155,
-      "popularity": 47.2479,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 248830
-      },
-      "posterPath": "/3zkHz1s4PpukMJRs3npzbGK10iV.jpg"
-    },
-    {
-      "rank": 25,
-      "title": "Sweetpea",
-      "year": 2024,
-      "released": null,
-      "firstAired": "2024-10-10",
-      "watchers": null,
-      "plays": null,
-      "rating": 7.5,
-      "votes": 329,
-      "popularity": 32.785,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 218347
-      },
-      "posterPath": "/A4A0juWk4ofqP6Q0TFY6CRhcCAa.jpg"
-    },
-    {
-      "rank": 26,
-      "title": "MobLand",
-      "year": 2025,
-      "released": null,
-      "firstAired": "2025-03-30",
-      "watchers": null,
-      "plays": null,
-      "rating": 8.683,
-      "votes": 1346,
-      "popularity": 346.2211,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 247718
-      },
-      "posterPath": "/5Xc7WpWsgflfgEMoBlf9TmWhfbH.jpg"
-    },
-    {
-      "rank": 27,
-      "title": "River of No Return",
-      "year": 2026,
-      "released": null,
-      "firstAired": "2026-11-20",
-      "watchers": null,
-      "plays": null,
-      "rating": 8.2,
-      "votes": 9,
-      "popularity": 18.9631,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 203483
-      },
-      "aliases": [
-        "两京十五日"
-      ],
-      "posterPath": "/7fo6B7Wm75WwIlCZP17ohjUjdLd.jpg"
-    },
-    {
-      "rank": 28,
-      "title": "The Melody of Love",
-      "year": 2026,
-      "released": null,
-      "firstAired": "2026-11-29",
-      "watchers": null,
-      "plays": null,
-      "rating": 8.0,
-      "votes": 1,
-      "popularity": 24.2053,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 274660
-      },
-      "aliases": [
-        "古乐风华录"
-      ],
-      "posterPath": "/1JBzT0e6BJ4DzH4AcvvZelm6bSi.jpg"
-    },
-    {
-      "rank": 29,
-      "title": "Tracker",
-      "year": 2024,
-      "released": null,
-      "firstAired": "2024-02-11",
-      "watchers": null,
-      "plays": null,
-      "rating": 7.601,
-      "votes": 360,
-      "popularity": 88.5046,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 211288
-      },
-      "posterPath": "/otula4h1ITZ0eV84eg7Lb8u614C.jpg"
-    },
-    {
-      "rank": 30,
-      "title": "Our Blues",
-      "year": 2026,
-      "released": null,
-      "firstAired": "2026-12-03",
-      "watchers": null,
-      "plays": null,
-      "rating": 9.0,
-      "votes": 1,
-      "popularity": 1.545,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 335339
-      },
-      "aliases": [
-        "我們的藍調時光"
-      ],
-      "posterPath": "/nwyAslOZFTrrvHyEYcJljGwmNkB.jpg"
-    },
-    {
-      "rank": 31,
-      "title": "Natural High",
-      "year": 2023,
-      "released": null,
-      "firstAired": "2023-08-13",
-      "watchers": null,
-      "plays": null,
-      "rating": 6.7,
-      "votes": 7,
-      "popularity": 49.327,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 231620
-      },
-      "aliases": [
-        "现在就出发"
-      ],
-      "posterPath": "/oC2MuEWxnLVTyYw70XoK2HFf7nW.jpg"
-    },
-    {
-      "rank": 32,
-      "title": "Tulsa King",
-      "year": 2022,
-      "released": null,
-      "firstAired": "2022-11-13",
-      "watchers": null,
-      "plays": null,
-      "rating": 8.324,
-      "votes": 2989,
-      "popularity": 203.0634,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 153312
-      },
-      "posterPath": "/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg"
-    },
-    {
-      "rank": 33,
-      "title": "Family Guy",
-      "year": 1999,
-      "released": null,
-      "firstAired": "1999-01-31",
-      "watchers": null,
-      "plays": null,
-      "rating": 7.418,
-      "votes": 5244,
-      "popularity": 352.8959,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1434
-      },
-      "aliases": [
-        "I Griffin"
-      ],
-      "posterPath": "/3PFsEuAiyLkWsP4GG6dIV37Q6gu.jpg"
-    },
-    {
-      "rank": 34,
-      "title": "Desire in Reverie",
-      "year": 2026,
-      "released": null,
-      "firstAired": "2026-12-01",
-      "watchers": null,
-      "plays": null,
-      "rating": 0.0,
-      "votes": null,
-      "popularity": 2.4401,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 319087
-      },
-      "aliases": [
-        "她似巫山"
-      ],
-      "posterPath": "/tEI9lafVymgcCSKjzVly0p5ZBD2.jpg"
-    },
-    {
-      "rank": 35,
-      "title": "Merry Berry Love",
-      "year": 2026,
-      "released": null,
-      "firstAired": "2026-10-07",
-      "watchers": null,
-      "plays": null,
-      "rating": 7.2,
-      "votes": 12,
-      "popularity": 16.8153,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 305551
-      },
-      "aliases": [
-        "メリーベリーラブ"
-      ],
-      "posterPath": "/aOz2lRcVTkYZpz1dGIGtJsirvsu.jpg"
-    },
-    {
-      "rank": 36,
-      "title": "The Blue Road",
-      "year": 2026,
-      "released": null,
-      "firstAired": "2026-11-20",
-      "watchers": null,
-      "plays": null,
-      "rating": 7.8,
-      "votes": 28,
-      "popularity": 18.6144,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 300523
-      },
-      "aliases": [
-        "푸른길"
-      ],
-      "posterPath": "/cVbilrgtgKi7gN74KK4voyV7iDR.jpg"
-    },
-    {
-      "rank": 37,
-      "title": "Bleach",
-      "year": 2004,
-      "released": null,
-      "firstAired": "2004-10-05",
-      "watchers": null,
-      "plays": null,
-      "rating": 8.3,
-      "votes": 2352,
-      "popularity": 154.2159,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 30984
-      },
-      "aliases": [
-        "BLEACH"
-      ],
-      "posterPath": "/2EewmxXe72ogD0EaWM8gqa0ccIw.jpg"
-    },
-    {
-      "rank": 38,
-      "title": "The Story Untold",
-      "year": 2026,
-      "released": null,
-      "firstAired": "2026-11-26",
-      "watchers": null,
-      "plays": null,
-      "rating": 9.0,
-      "votes": 2,
-      "popularity": 14.9748,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 292044
-      },
-      "aliases": [
-        "不为人知的故事"
-      ],
-      "posterPath": "/a5Ee6X9jIXnRqcLttXq7hNFJw4J.jpg"
-    },
-    {
-      "rank": 39,
-      "title": "12 12 12",
-      "year": 2026,
-      "released": null,
-      "firstAired": "2026-11-12",
-      "watchers": null,
-      "plays": null,
-      "rating": 6.3,
-      "votes": 46,
-      "popularity": 33.0074,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 254630
-      },
-      "posterPath": "/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg"
-    },
-    {
-      "rank": 40,
       "title": "Live in This Moment",
       "year": 2026,
       "released": null,
@@ -897,139 +265,525 @@
       "posterPath": "/fXAGZeLTiFPr5a1aOoXQrZE2bkM.jpg"
     },
     {
-      "rank": 41,
-      "title": "Cyberpunk: Edgerunners",
+      "rank": 12,
+      "title": "Tulsa King",
       "year": 2022,
       "released": null,
-      "firstAired": "2022-09-13",
+      "firstAired": "2022-11-13",
       "watchers": null,
       "plays": null,
-      "rating": 8.496,
-      "votes": 2179,
-      "popularity": 40.4601,
+      "rating": 8.324,
+      "votes": 2989,
+      "popularity": 203.0634,
       "score": null,
       "ids": {
         "trakt": null,
         "slug": null,
         "imdb": null,
-        "tmdb": 105248
+        "tmdb": 153312
       },
-      "posterPath": "/v3JuB15WybKmxDeT1hWdK3j6eSJ.jpg"
+      "posterPath": "/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg"
     },
     {
-      "rank": 42,
-      "title": "Love in Disguise",
+      "rank": 13,
+      "title": "One Piece",
+      "year": 1999,
+      "released": null,
+      "firstAired": "1999-10-20",
+      "watchers": null,
+      "plays": null,
+      "rating": 8.8,
+      "votes": 5676,
+      "popularity": 200.9916,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 37854
+      },
+      "aliases": [
+        "ワンピース"
+      ],
+      "posterPath": "/dB4EDhre2dsC2kxYDavyKWqLQwi.jpg"
+    },
+    {
+      "rank": 14,
+      "title": "Harry Potter",
       "year": 2026,
       "released": null,
-      "firstAired": "2026-10-19",
+      "firstAired": "2026-12-25",
       "watchers": null,
       "plays": null,
-      "rating": 8.821,
-      "votes": 123,
-      "popularity": 54.9674,
+      "rating": 0.0,
+      "votes": null,
+      "popularity": 20.7212,
       "score": null,
       "ids": {
         "trakt": null,
         "slug": null,
         "imdb": null,
-        "tmdb": 303745
+        "tmdb": 224377
       },
-      "aliases": [
-        "나의 유죄인간"
-      ],
-      "posterPath": "/c9DEtqCDZBPL9i06WmbDrcndrBy.jpg"
+      "posterPath": "/6spxkjxCcog8HR3cLsDVROsjz3h.jpg"
     },
     {
-      "rank": 43,
-      "title": "NCIS",
-      "year": 2003,
+      "rank": 15,
+      "title": "Dexter: Resurrection",
+      "year": 2025,
       "released": null,
-      "firstAired": "2003-09-23",
-      "watchers": null,
-      "plays": null,
-      "rating": 7.603,
-      "votes": 2633,
-      "popularity": 322.4679,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 4614
-      },
-      "aliases": [
-        "NCIS - Unità anticrimine"
-      ],
-      "posterPath": "/y4fGncqELtnvRQuwSpuH8LncZqU.jpg"
-    },
-    {
-      "rank": 44,
-      "title": "Black Clover",
-      "year": 2017,
-      "released": null,
-      "firstAired": "2017-10-03",
+      "firstAired": "2025-07-13",
       "watchers": null,
       "plays": null,
       "rating": 8.5,
-      "votes": 2341,
-      "popularity": 43.6584,
+      "votes": 796,
+      "popularity": 81.2434,
       "score": null,
       "ids": {
         "trakt": null,
         "slug": null,
         "imdb": null,
-        "tmdb": 73223
+        "tmdb": 259909
       },
-      "aliases": [
-        "ブラッククローバー"
-      ],
-      "posterPath": "/uZUtoVChBGhNj9OfrM2LYpwBm8E.jpg"
+      "posterPath": "/o2Oyi3boT100bY5kCP4MBiTeetO.jpg"
     },
     {
-      "rank": 45,
-      "title": "House of the Dragon",
-      "year": 2022,
-      "released": null,
-      "firstAired": "2022-08-21",
-      "watchers": null,
-      "plays": null,
-      "rating": 8.372,
-      "votes": 7365,
-      "popularity": 75.6946,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 94997
-      },
-      "posterPath": "/7V0Ebks0GgpKvQ7QbLAIdX5dos4.jpg"
-    },
-    {
-      "rank": 46,
-      "title": "Rising Turbulence",
+      "rank": 16,
+      "title": "Nine to Six",
       "year": 2026,
       "released": null,
-      "firstAired": "2026-11-27",
+      "firstAired": "2026-11-25",
+      "watchers": null,
+      "plays": null,
+      "rating": 4.5,
+      "votes": 3,
+      "popularity": 22.4273,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 310209
+      },
+      "aliases": [
+        "Dalle 9 alle 18",
+        "나인 투 식스"
+      ],
+      "posterPath": "/1iVlL2Prt9Q5BWMfeZQ6d1ZAZBy.jpg"
+    },
+    {
+      "rank": 17,
+      "title": "MobLand",
+      "year": 2025,
+      "released": null,
+      "firstAired": "2025-03-30",
+      "watchers": null,
+      "plays": null,
+      "rating": 8.683,
+      "votes": 1346,
+      "popularity": 346.2211,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 247718
+      },
+      "posterPath": "/5Xc7WpWsgflfgEMoBlf9TmWhfbH.jpg"
+    },
+    {
+      "rank": 18,
+      "title": "100 Days of Deception",
+      "year": 2026,
+      "released": null,
+      "firstAired": "2026-10-10",
+      "watchers": null,
+      "plays": null,
+      "rating": 9.1,
+      "votes": 33,
+      "popularity": 57.6346,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 293607
+      },
+      "aliases": [
+        "100일의 거짓말"
+      ],
+      "posterPath": "/b1g5Swp1QsRwrx0AoHUkZvdam1m.jpg"
+    },
+    {
+      "rank": 19,
+      "title": "Fool Night",
+      "year": 2026,
+      "released": null,
+      "firstAired": "2026-11-26",
+      "watchers": null,
+      "plays": null,
+      "rating": 8.78,
+      "votes": 25,
+      "popularity": 58.4268,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 326247
+      },
+      "aliases": [
+        "フールナイト"
+      ],
+      "posterPath": "/qZb0FSpnL1vJSNl742oupBOIE3Z.jpg"
+    },
+    {
+      "rank": 20,
+      "title": "FROM",
+      "year": 2022,
+      "released": null,
+      "firstAired": "2022-02-20",
+      "watchers": null,
+      "plays": null,
+      "rating": 8.487,
+      "votes": 4496,
+      "popularity": 175.6177,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 124364
+      },
+      "posterPath": "/pRtJagIxpfODzzb0T0NAvZSzErC.jpg"
+    },
+    {
+      "rank": 21,
+      "title": "Our Blues",
+      "year": 2026,
+      "released": null,
+      "firstAired": "2026-12-03",
       "watchers": null,
       "plays": null,
       "rating": 9.0,
       "votes": 1,
-      "popularity": 7.9648,
+      "popularity": 1.545,
       "score": null,
       "ids": {
         "trakt": null,
         "slug": null,
         "imdb": null,
-        "tmdb": 339341
+        "tmdb": 335339
       },
       "aliases": [
-        "风生水起"
+        "我們的藍調時光"
       ],
-      "posterPath": "/90mUB4AMxntxB3N4OCfs6py9RJm.jpg"
+      "posterPath": "/nwyAslOZFTrrvHyEYcJljGwmNkB.jpg"
     },
     {
-      "rank": 47,
+      "rank": 22,
+      "title": "12 12 12",
+      "year": 2026,
+      "released": null,
+      "firstAired": "2026-11-12",
+      "watchers": null,
+      "plays": null,
+      "rating": 6.3,
+      "votes": 46,
+      "popularity": 33.0074,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 254630
+      },
+      "posterPath": "/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg"
+    },
+    {
+      "rank": 23,
+      "title": "I Miss You",
+      "year": 2026,
+      "released": null,
+      "firstAired": "2026-10-22",
+      "watchers": null,
+      "plays": null,
+      "rating": 9.0,
+      "votes": 2,
+      "popularity": 10.7585,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 338938
+      },
+      "aliases": [
+        "后会友期"
+      ],
+      "posterPath": "/pH1zpLMuagE8wji4kg3SEJ1RB3.jpg"
+    },
+    {
+      "rank": 24,
+      "title": "The Hunting Wives",
+      "year": 2025,
+      "released": null,
+      "firstAired": "2025-07-21",
+      "watchers": null,
+      "plays": null,
+      "rating": 6.9,
+      "votes": 131,
+      "popularity": 84.9501,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 244447
+      },
+      "aliases": [
+        "Nido di vipere"
+      ],
+      "posterPath": "/iKL02GmejLCGBJr7XHU82vvqA1C.jpg"
+    },
+    {
+      "rank": 25,
+      "title": "Percy Jackson and the Olympians",
+      "year": 2023,
+      "released": null,
+      "firstAired": "2023-12-19",
+      "watchers": null,
+      "plays": null,
+      "rating": 7.274,
+      "votes": 895,
+      "popularity": 92.2637,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 103540
+      },
+      "aliases": [
+        "Percy Jackson e gli dei dell'Olimpo"
+      ],
+      "posterPath": "/zofPiEpwCRYaezOncTlQwXebHFU.jpg"
+    },
+    {
+      "rank": 26,
+      "title": "VisionQuest",
+      "year": 2026,
+      "released": null,
+      "firstAired": "2026-10-13",
+      "watchers": null,
+      "plays": null,
+      "rating": 8.193,
+      "votes": 616,
+      "popularity": 59.6079,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 213375
+      },
+      "posterPath": "/9GYdl2JK4a8y3WfL3CA4sBPQuTq.jpg"
+    },
+    {
+      "rank": 27,
+      "title": "The Melody of Love",
+      "year": 2026,
+      "released": null,
+      "firstAired": "2026-11-29",
+      "watchers": null,
+      "plays": null,
+      "rating": 8.0,
+      "votes": 1,
+      "popularity": 24.2053,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 274660
+      },
+      "aliases": [
+        "古乐风华录"
+      ],
+      "posterPath": "/1JBzT0e6BJ4DzH4AcvvZelm6bSi.jpg"
+    },
+    {
+      "rank": 28,
+      "title": "Stick",
+      "year": 2025,
+      "released": null,
+      "firstAired": "2025-06-03",
+      "watchers": null,
+      "plays": null,
+      "rating": 7.4,
+      "votes": 155,
+      "popularity": 47.2479,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 248830
+      },
+      "posterPath": "/3zkHz1s4PpukMJRs3npzbGK10iV.jpg"
+    },
+    {
+      "rank": 29,
+      "title": "Buy My Boss",
+      "year": 2026,
+      "released": null,
+      "firstAired": "2026-12-02",
+      "watchers": null,
+      "plays": null,
+      "rating": 0.0,
+      "votes": null,
+      "popularity": 6.0502,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 275947
+      },
+      "aliases": [
+        "ฉันซื้อเจ้านายกิน"
+      ],
+      "posterPath": "/2BxV7T9supvUOoIbNZvI3XK5Gmu.jpg"
+    },
+    {
+      "rank": 30,
+      "title": "South Park",
+      "year": 1997,
+      "released": null,
+      "firstAired": "1997-08-13",
+      "watchers": null,
+      "plays": null,
+      "rating": 8.3,
+      "votes": 5307,
+      "popularity": 163.4565,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 2190
+      },
+      "posterPath": "/k7n2EVge7G77eMr3brztRGG1fFU.jpg"
+    },
+    {
+      "rank": 31,
+      "title": "Nocturne",
+      "year": 2026,
+      "released": null,
+      "firstAired": "2026-10-29",
+      "watchers": null,
+      "plays": null,
+      "rating": 7.591,
+      "votes": 77,
+      "popularity": 44.4999,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 292741
+      },
+      "posterPath": "/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg"
+    },
+    {
+      "rank": 32,
+      "title": "The Remarried Empress",
+      "year": 2026,
+      "released": null,
+      "firstAired": "2026-11-03",
+      "watchers": null,
+      "plays": null,
+      "rating": 8.825,
+      "votes": 194,
+      "popularity": 508.5919,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 279246
+      },
+      "aliases": [
+        "L’imperatrice risposata",
+        "재혼 황후"
+      ],
+      "posterPath": "/3x6c9ybt0762idyzIifUZeTD5MZ.jpg"
+    },
+    {
+      "rank": 33,
+      "title": "Scrubs",
+      "year": 2026,
+      "released": null,
+      "firstAired": "2026-02-25",
+      "watchers": null,
+      "plays": null,
+      "rating": 7.692,
+      "votes": 138,
+      "popularity": 28.3714,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 295778
+      },
+      "posterPath": "/l1EzNg0WMaoAu7oPa2oMXLizc4W.jpg"
+    },
+    {
+      "rank": 34,
+      "title": "All's Fair",
+      "year": 2025,
+      "released": null,
+      "firstAired": "2025-11-04",
+      "watchers": null,
+      "plays": null,
+      "rating": 5.1,
+      "votes": 92,
+      "popularity": 30.4822,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 258742
+      },
+      "posterPath": "/igHpitLtbzBG7EyNZhF9vPYm6PK.jpg"
+    },
+    {
+      "rank": 35,
+      "title": "The Simpsons",
+      "year": 1989,
+      "released": null,
+      "firstAired": "1989-12-17",
+      "watchers": null,
+      "plays": null,
+      "rating": 8.03,
+      "votes": 11215,
+      "popularity": 854.2792,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 456
+      },
+      "aliases": [
+        "I Simpson"
+      ],
+      "posterPath": "/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg"
+    },
+    {
+      "rank": 36,
       "title": "Lupin",
       "year": 2021,
       "released": null,
@@ -1049,67 +803,96 @@
       "posterPath": "/h6Z2oogE4mJk2uffdtIlLhb0EHx.jpg"
     },
     {
-      "rank": 48,
-      "title": "DIG",
+      "rank": 37,
+      "title": "River of No Return",
       "year": 2026,
       "released": null,
-      "firstAired": "2026-11-23",
+      "firstAired": "2026-11-20",
       "watchers": null,
       "plays": null,
-      "rating": 5.717,
-      "votes": 23,
-      "popularity": 25.7978,
+      "rating": 8.2,
+      "votes": 9,
+      "popularity": 18.9631,
       "score": null,
       "ids": {
         "trakt": null,
         "slug": null,
         "imdb": null,
-        "tmdb": 290826
+        "tmdb": 203483
       },
-      "posterPath": "/eyW6V0R0SzG3BqtYKhlZKGBaUCn.jpg"
+      "aliases": [
+        "两京十五日"
+      ],
+      "posterPath": "/7fo6B7Wm75WwIlCZP17ohjUjdLd.jpg"
     },
     {
-      "rank": 49,
-      "title": "The Rookie",
-      "year": 2018,
+      "rank": 38,
+      "title": "House of the Dragon",
+      "year": 2022,
       "released": null,
-      "firstAired": "2018-10-16",
+      "firstAired": "2022-08-21",
       "watchers": null,
       "plays": null,
-      "rating": 8.53,
-      "votes": 3647,
-      "popularity": 1156.0969,
+      "rating": 8.372,
+      "votes": 7366,
+      "popularity": 75.6946,
       "score": null,
       "ids": {
         "trakt": null,
         "slug": null,
         "imdb": null,
-        "tmdb": 79744
+        "tmdb": 94997
       },
-      "posterPath": "/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg"
+      "posterPath": "/7V0Ebks0GgpKvQ7QbLAIdX5dos4.jpg"
     },
     {
-      "rank": 50,
-      "title": "Ghosts",
-      "year": 2021,
+      "rank": 39,
+      "title": "Bleach",
+      "year": 2004,
       "released": null,
-      "firstAired": "2021-10-07",
+      "firstAired": "2004-10-05",
       "watchers": null,
       "plays": null,
-      "rating": 8.123,
-      "votes": 525,
-      "popularity": 60.5877,
+      "rating": 8.3,
+      "votes": 2352,
+      "popularity": 154.2159,
       "score": null,
       "ids": {
         "trakt": null,
         "slug": null,
         "imdb": null,
-        "tmdb": 126027
+        "tmdb": 30984
       },
-      "posterPath": "/8yBQYa6AdvMY5H9CiAv0HkvF3UE.jpg"
+      "aliases": [
+        "BLEACH"
+      ],
+      "posterPath": "/2EewmxXe72ogD0EaWM8gqa0ccIw.jpg"
     },
     {
-      "rank": 51,
+      "rank": 40,
+      "title": "Family Guy",
+      "year": 1999,
+      "released": null,
+      "firstAired": "1999-01-31",
+      "watchers": null,
+      "plays": null,
+      "rating": 7.418,
+      "votes": 5244,
+      "popularity": 352.8959,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1434
+      },
+      "aliases": [
+        "I Griffin"
+      ],
+      "posterPath": "/3PFsEuAiyLkWsP4GG6dIV37Q6gu.jpg"
+    },
+    {
+      "rank": 41,
       "title": "JoJo's Bizarre Adventure",
       "year": 2012,
       "released": null,
@@ -1133,47 +916,457 @@
       "posterPath": "/ogAWwbh3frWtiTyyXrZaVFtqCgp.jpg"
     },
     {
-      "rank": 52,
-      "title": "Where's Wanda?",
-      "year": 2024,
+      "rank": 42,
+      "title": "Natural High",
+      "year": 2023,
       "released": null,
-      "firstAired": "2024-10-02",
+      "firstAired": "2023-08-13",
       "watchers": null,
       "plays": null,
-      "rating": 6.6,
-      "votes": 45,
-      "popularity": 17.4198,
+      "rating": 6.7,
+      "votes": 7,
+      "popularity": 49.327,
       "score": null,
       "ids": {
         "trakt": null,
         "slug": null,
         "imdb": null,
-        "tmdb": 234310
+        "tmdb": 231620
       },
-      "posterPath": "/e31KF5NW91PA5ktaxqGMmx6myea.jpg"
+      "aliases": [
+        "现在就出发"
+      ],
+      "posterPath": "/oC2MuEWxnLVTyYw70XoK2HFf7nW.jpg"
+    },
+    {
+      "rank": 43,
+      "title": "The Story Untold",
+      "year": 2026,
+      "released": null,
+      "firstAired": "2026-11-26",
+      "watchers": null,
+      "plays": null,
+      "rating": 9.0,
+      "votes": 2,
+      "popularity": 14.9748,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 292044
+      },
+      "aliases": [
+        "不为人知的故事"
+      ],
+      "posterPath": "/a5Ee6X9jIXnRqcLttXq7hNFJw4J.jpg"
+    },
+    {
+      "rank": 44,
+      "title": "Sweetpea",
+      "year": 2024,
+      "released": null,
+      "firstAired": "2024-10-10",
+      "watchers": null,
+      "plays": null,
+      "rating": 7.5,
+      "votes": 329,
+      "popularity": 32.785,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 218347
+      },
+      "posterPath": "/A4A0juWk4ofqP6Q0TFY6CRhcCAa.jpg"
+    },
+    {
+      "rank": 45,
+      "title": "Tracker",
+      "year": 2024,
+      "released": null,
+      "firstAired": "2024-02-11",
+      "watchers": null,
+      "plays": null,
+      "rating": 7.601,
+      "votes": 360,
+      "popularity": 88.5046,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 211288
+      },
+      "posterPath": "/otula4h1ITZ0eV84eg7Lb8u614C.jpg"
+    },
+    {
+      "rank": 46,
+      "title": "The Rules",
+      "year": 2026,
+      "released": null,
+      "firstAired": "2026-10-28",
+      "watchers": null,
+      "plays": null,
+      "rating": 9.0,
+      "votes": 14,
+      "popularity": 207.6577,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 330613
+      },
+      "aliases": [
+        "กฎหลังเที่ยงคืน"
+      ],
+      "posterPath": "/IECgq0Hd4ezuyGhbQgQawURGKT.jpg"
+    },
+    {
+      "rank": 47,
+      "title": "Black Clover",
+      "year": 2017,
+      "released": null,
+      "firstAired": "2017-10-03",
+      "watchers": null,
+      "plays": null,
+      "rating": 8.5,
+      "votes": 2341,
+      "popularity": 43.6584,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 73223
+      },
+      "aliases": [
+        "ブラッククローバー"
+      ],
+      "posterPath": "/uZUtoVChBGhNj9OfrM2LYpwBm8E.jpg"
+    },
+    {
+      "rank": 48,
+      "title": "NCIS",
+      "year": 2003,
+      "released": null,
+      "firstAired": "2003-09-23",
+      "watchers": null,
+      "plays": null,
+      "rating": 7.604,
+      "votes": 2634,
+      "popularity": 322.4679,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 4614
+      },
+      "aliases": [
+        "NCIS - Unità anticrimine"
+      ],
+      "posterPath": "/y4fGncqELtnvRQuwSpuH8LncZqU.jpg"
+    },
+    {
+      "rank": 49,
+      "title": "Rising Turbulence",
+      "year": 2026,
+      "released": null,
+      "firstAired": "2026-11-27",
+      "watchers": null,
+      "plays": null,
+      "rating": 9.0,
+      "votes": 1,
+      "popularity": 7.9648,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 339341
+      },
+      "aliases": [
+        "风生水起"
+      ],
+      "posterPath": "/90mUB4AMxntxB3N4OCfs6py9RJm.jpg"
+    },
+    {
+      "rank": 50,
+      "title": "The Detective Is Already Dead",
+      "year": 2021,
+      "released": null,
+      "firstAired": "2021-07-04",
+      "watchers": null,
+      "plays": null,
+      "rating": 5.738,
+      "votes": 63,
+      "popularity": 18.0094,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 117061
+      },
+      "aliases": [
+        "探偵はもう、死んでいる。"
+      ],
+      "posterPath": "/8gCOlj0bXa2cQnXSl4wRX5tVIA0.jpg"
+    },
+    {
+      "rank": 51,
+      "title": "The Chosen",
+      "year": 2019,
+      "released": null,
+      "firstAired": "2019-04-21",
+      "watchers": null,
+      "plays": null,
+      "rating": 8.872,
+      "votes": 1097,
+      "popularity": 109.0858,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 85077
+      },
+      "posterPath": "/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg"
+    },
+    {
+      "rank": 52,
+      "title": "Careless",
+      "year": 2026,
+      "released": null,
+      "firstAired": "2026-12-02",
+      "watchers": null,
+      "plays": null,
+      "rating": 0.0,
+      "votes": null,
+      "popularity": 3.5559,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 343048
+      },
+      "posterPath": "/eKFo16CfDXzCPbSJcJz5Cshb7Gx.jpg"
     },
     {
       "rank": 53,
-      "title": "FBI",
-      "year": 2018,
+      "title": "Love in Disguise",
+      "year": 2026,
       "released": null,
-      "firstAired": "2018-09-25",
+      "firstAired": "2026-10-19",
       "watchers": null,
       "plays": null,
-      "rating": 7.9,
-      "votes": 979,
-      "popularity": 120.7033,
+      "rating": 8.821,
+      "votes": 123,
+      "popularity": 54.9674,
       "score": null,
       "ids": {
         "trakt": null,
         "slug": null,
         "imdb": null,
-        "tmdb": 80748
+        "tmdb": 303745
       },
-      "posterPath": "/br3xWBUu7W0dXsMev0XXVvoMxuE.jpg"
+      "aliases": [
+        "나의 유죄인간"
+      ],
+      "posterPath": "/c9DEtqCDZBPL9i06WmbDrcndrBy.jpg"
     },
     {
       "rank": 54,
+      "title": "Cunk on Cinema",
+      "year": 2026,
+      "released": null,
+      "firstAired": "2026-11-12",
+      "watchers": null,
+      "plays": null,
+      "rating": 7.5,
+      "votes": 38,
+      "popularity": 11.3733,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 335981
+      },
+      "posterPath": "/zrrRRvavkLQupkC6aEkdA8sX4E8.jpg"
+    },
+    {
+      "rank": 55,
+      "title": "Abbott Elementary",
+      "year": 2021,
+      "released": null,
+      "firstAired": "2021-12-07",
+      "watchers": null,
+      "plays": null,
+      "rating": 7.5,
+      "votes": 370,
+      "popularity": 67.8981,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 125935
+      },
+      "posterPath": "/zk2aNVIHoapdWKOcaYp7PhX9SxD.jpg"
+    },
+    {
+      "rank": 56,
+      "title": "Ghosts",
+      "year": 2021,
+      "released": null,
+      "firstAired": "2021-10-07",
+      "watchers": null,
+      "plays": null,
+      "rating": 8.123,
+      "votes": 525,
+      "popularity": 60.5877,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 126027
+      },
+      "posterPath": "/8yBQYa6AdvMY5H9CiAv0HkvF3UE.jpg"
+    },
+    {
+      "rank": 57,
+      "title": "Only Murders in the Building",
+      "year": 2021,
+      "released": null,
+      "firstAired": "2021-08-31",
+      "watchers": null,
+      "plays": null,
+      "rating": 8.382,
+      "votes": 2356,
+      "popularity": 60.5779,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 107113
+      },
+      "posterPath": "/tvdmO28R440JQVdThrNPrOl5vBm.jpg"
+    },
+    {
+      "rank": 58,
+      "title": "The Walking Dead: Dead City",
+      "year": 2023,
+      "released": null,
+      "firstAired": "2023-06-18",
+      "watchers": null,
+      "plays": null,
+      "rating": 7.894,
+      "votes": 826,
+      "popularity": 25.637,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 194583
+      },
+      "posterPath": "/wq3vuQzQgbS83zX3malAFWMsSwX.jpg"
+    },
+    {
+      "rank": 59,
+      "title": "American Horror Story",
+      "year": 2011,
+      "released": null,
+      "firstAired": "2011-10-05",
+      "watchers": null,
+      "plays": null,
+      "rating": 8.1,
+      "votes": 6328,
+      "popularity": 1102.9506,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1413
+      },
+      "posterPath": "/yCkPLQ10qKIUgRBXmQVVMF1h96d.jpg"
+    },
+    {
+      "rank": 60,
+      "title": "The Boy Who Stole Billions",
+      "year": 2026,
+      "released": null,
+      "firstAired": "2026-11-30",
+      "watchers": null,
+      "plays": null,
+      "rating": 3.2,
+      "votes": 2,
+      "popularity": 7.3259,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 337600
+      },
+      "posterPath": "/hyeUQX6kwouMca3BY6afqbFkTwr.jpg"
+    },
+    {
+      "rank": 61,
+      "title": "A Returner's Magic Should Be Special",
+      "year": 2023,
+      "released": null,
+      "firstAired": "2023-10-08",
+      "watchers": null,
+      "plays": null,
+      "rating": 7.1,
+      "votes": 56,
+      "popularity": 12.5826,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 230050
+      },
+      "aliases": [
+        "帰還者の魔法は特別です"
+      ],
+      "posterPath": "/svwCvfLCUqc5tn85lijkKqTXQLF.jpg"
+    },
+    {
+      "rank": 62,
+      "title": "Blossom in Darkness",
+      "year": 2026,
+      "released": null,
+      "firstAired": "2026-11-15",
+      "watchers": null,
+      "plays": null,
+      "rating": 9.2,
+      "votes": 5,
+      "popularity": 18.8065,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 261315
+      },
+      "aliases": [
+        "十万狂花入梦来"
+      ],
+      "posterPath": "/yIud4feVA01sazmOSVRZLwNoeBu.jpg"
+    },
+    {
+      "rank": 63,
       "title": "The Apothecary Diaries",
       "year": 2023,
       "released": null,
@@ -1197,190 +1390,120 @@
       "posterPath": "/sJZcy8QsOPuRPiCfoCWVB3r9Ohg.jpg"
     },
     {
-      "rank": 55,
-      "title": "YAGA",
+      "rank": 64,
+      "title": "Fool in Love",
       "year": 2026,
       "released": null,
-      "firstAired": "2026-10-23",
+      "firstAired": "2026-10-08",
       "watchers": null,
       "plays": null,
-      "rating": 6.8,
-      "votes": 44,
-      "popularity": 21.8139,
+      "rating": 9.8,
+      "votes": 5,
+      "popularity": 16.8097,
       "score": null,
       "ids": {
         "trakt": null,
         "slug": null,
         "imdb": null,
-        "tmdb": 314360
-      },
-      "posterPath": "/kp8xgZ8SrikHQrPn2lC3hb50KD5.jpg"
-    },
-    {
-      "rank": 56,
-      "title": "Law & Order: Special Victims Unit",
-      "year": 1999,
-      "released": null,
-      "firstAired": "1999-09-20",
-      "watchers": null,
-      "plays": null,
-      "rating": 8.0,
-      "votes": 4433,
-      "popularity": 442.1968,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 2734
-      },
-      "posterPath": "/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg"
-    },
-    {
-      "rank": 57,
-      "title": "The Detective Is Already Dead",
-      "year": 2021,
-      "released": null,
-      "firstAired": "2021-07-04",
-      "watchers": null,
-      "plays": null,
-      "rating": 5.738,
-      "votes": 63,
-      "popularity": 18.0094,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 117061
+        "tmdb": 317326
       },
       "aliases": [
-        "探偵はもう、死んでいる。"
+        "คนโง่รักเข(ล)า"
       ],
-      "posterPath": "/8gCOlj0bXa2cQnXSl4wRX5tVIA0.jpg"
+      "posterPath": "/tE5gpl1mUEnyyGS0KpaOqs042Z9.jpg"
     },
     {
-      "rank": 58,
-      "title": "Slow Horses",
-      "year": 2022,
+      "rank": 65,
+      "title": "Rick and Morty",
+      "year": 2013,
       "released": null,
-      "firstAired": "2022-04-01",
+      "firstAired": "2013-12-02",
       "watchers": null,
       "plays": null,
-      "rating": 8.1,
-      "votes": 1169,
-      "popularity": 982.3544,
+      "rating": 8.678,
+      "votes": 11646,
+      "popularity": 132.8431,
       "score": null,
       "ids": {
         "trakt": null,
         "slug": null,
         "imdb": null,
-        "tmdb": 95480
+        "tmdb": 60625
       },
-      "posterPath": "/AdYr4DjOgXvDUMwu6vEhZy1Rnxk.jpg"
+      "posterPath": "/owhkU6KRqdXoUQpjV8uyZGPtX58.jpg"
     },
     {
-      "rank": 59,
-      "title": "The Chosen",
-      "year": 2019,
-      "released": null,
-      "firstAired": "2019-04-21",
-      "watchers": null,
-      "plays": null,
-      "rating": 8.872,
-      "votes": 1097,
-      "popularity": 109.0858,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 85077
-      },
-      "posterPath": "/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg"
-    },
-    {
-      "rank": 60,
-      "title": "Best Medicine",
-      "year": 2026,
-      "released": null,
-      "firstAired": "2026-01-04",
-      "watchers": null,
-      "plays": null,
-      "rating": 7.214,
-      "votes": 42,
-      "popularity": 23.9375,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 291084
-      },
-      "posterPath": "/gRf2g2iR8j2uMlClrNTaiHbrZ6c.jpg"
-    },
-    {
-      "rank": 61,
-      "title": "Abbott Elementary",
-      "year": 2021,
-      "released": null,
-      "firstAired": "2021-12-07",
-      "watchers": null,
-      "plays": null,
-      "rating": 7.518,
-      "votes": 370,
-      "popularity": 67.8981,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 125935
-      },
-      "posterPath": "/zk2aNVIHoapdWKOcaYp7PhX9SxD.jpg"
-    },
-    {
-      "rank": 62,
-      "title": "THE ONE PIECE",
-      "year": 2027,
-      "released": null,
-      "firstAired": "2027-02-04",
-      "watchers": null,
-      "plays": null,
-      "rating": 0.0,
-      "votes": null,
-      "popularity": 4.0765,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 241709
-      },
-      "posterPath": "/mZDu3SebpFEgsgrMKFhPVWfVrai.jpg"
-    },
-    {
-      "rank": 63,
-      "title": "Black Doves",
+      "rank": 66,
+      "title": "Where's Wanda?",
       "year": 2024,
       "released": null,
-      "firstAired": "2024-12-05",
+      "firstAired": "2024-10-02",
       "watchers": null,
       "plays": null,
-      "rating": 7.066,
-      "votes": 513,
-      "popularity": 32.2687,
+      "rating": 6.6,
+      "votes": 45,
+      "popularity": 17.4198,
       "score": null,
       "ids": {
         "trakt": null,
         "slug": null,
         "imdb": null,
-        "tmdb": 225385
+        "tmdb": 234310
       },
-      "posterPath": "/srlsyEfIBz2MNWBndVc3opOaNGS.jpg"
+      "aliases": [
+        "Dov’è Wanda?"
+      ],
+      "posterPath": "/e31KF5NW91PA5ktaxqGMmx6myea.jpg"
     },
     {
-      "rank": 64,
+      "rank": 67,
+      "title": "The Blue Road",
+      "year": 2026,
+      "released": null,
+      "firstAired": "2026-11-20",
+      "watchers": null,
+      "plays": null,
+      "rating": 7.897,
+      "votes": 29,
+      "popularity": 18.6144,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 300523
+      },
+      "aliases": [
+        "푸른길"
+      ],
+      "posterPath": "/cVbilrgtgKi7gN74KK4voyV7iDR.jpg"
+    },
+    {
+      "rank": 68,
+      "title": "Toos: The Van der Valk Kidnapping",
+      "year": 2026,
+      "released": null,
+      "firstAired": "2026-11-26",
+      "watchers": null,
+      "plays": null,
+      "rating": 7.7,
+      "votes": 6,
+      "popularity": 16.9988,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 302837
+      },
+      "aliases": [
+        "Toos - Il rapimento Van der Valk",
+        "Toos: De van der valk ontvoering"
+      ],
+      "posterPath": "/wVMnb4zWFeLGUJF7y6SqNbXSgV6.jpg"
+    },
+    {
+      "rank": 69,
       "title": "Chitose Is in the Ramune Bottle",
       "year": 2025,
       "released": null,
@@ -1404,70 +1527,50 @@
       "posterPath": "/7tpcFkOpLcWkJU6mV5ooJyHA3DR.jpg"
     },
     {
-      "rank": 65,
-      "title": "Careless",
+      "rank": 70,
+      "title": "Dragon Ball Super: Beerus",
       "year": 2026,
       "released": null,
-      "firstAired": "2026-12-02",
+      "firstAired": "2026-10-11",
       "watchers": null,
       "plays": null,
-      "rating": 0.0,
-      "votes": null,
-      "popularity": 3.5559,
+      "rating": 9.604,
+      "votes": 441,
+      "popularity": 36.7308,
       "score": null,
       "ids": {
         "trakt": null,
         "slug": null,
         "imdb": null,
-        "tmdb": 343048
-      },
-      "posterPath": "/eKFo16CfDXzCPbSJcJz5Cshb7Gx.jpg"
-    },
-    {
-      "rank": 66,
-      "title": "A Returner's Magic Should Be Special",
-      "year": 2023,
-      "released": null,
-      "firstAired": "2023-10-08",
-      "watchers": null,
-      "plays": null,
-      "rating": 7.1,
-      "votes": 56,
-      "popularity": 12.5826,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 230050
+        "tmdb": 312359
       },
       "aliases": [
-        "帰還者の魔法は特別です"
+        "ドラゴンボール超 ビルス"
       ],
-      "posterPath": "/svwCvfLCUqc5tn85lijkKqTXQLF.jpg"
+      "posterPath": "/AojgldgsOlzZV8ahyOzaiAjJWvV.jpg"
     },
     {
-      "rank": 67,
-      "title": "The Rainmaker",
-      "year": 2025,
+      "rank": 71,
+      "title": "Stranger Things",
+      "year": 2016,
       "released": null,
-      "firstAired": "2025-08-15",
+      "firstAired": "2016-07-15",
       "watchers": null,
       "plays": null,
-      "rating": 7.779,
-      "votes": 68,
-      "popularity": 30.0435,
+      "rating": 8.538,
+      "votes": 22227,
+      "popularity": 105.8283,
       "score": null,
       "ids": {
         "trakt": null,
         "slug": null,
         "imdb": null,
-        "tmdb": 256711
+        "tmdb": 66732
       },
-      "posterPath": "/tXN1uatHjXMHS3y3phXS5DDG0dd.jpg"
+      "posterPath": "/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg"
     },
     {
-      "rank": 68,
+      "rank": 72,
       "title": "Taming the Husband",
       "year": 2026,
       "released": null,
@@ -1490,47 +1593,179 @@
       "posterPath": "/tKiA7awp9iF9gGCedaMq6uHKehT.jpg"
     },
     {
-      "rank": 69,
-      "title": "Stranger Things",
+      "rank": 73,
+      "title": "The Rookie",
+      "year": 2018,
+      "released": null,
+      "firstAired": "2018-10-16",
+      "watchers": null,
+      "plays": null,
+      "rating": 8.53,
+      "votes": 3647,
+      "popularity": 1156.0969,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 79744
+      },
+      "posterPath": "/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg"
+    },
+    {
+      "rank": 74,
+      "title": "The Terminal List",
+      "year": 2022,
+      "released": null,
+      "firstAired": "2022-06-30",
+      "watchers": null,
+      "plays": null,
+      "rating": 7.988,
+      "votes": 1365,
+      "popularity": 59.3483,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 120911
+      },
+      "posterPath": "/xyFAzP7RKK8cARCSalIZ9A9T0jV.jpg"
+    },
+    {
+      "rank": 75,
+      "title": "What a Boss Wants",
+      "year": 2026,
+      "released": null,
+      "firstAired": "2026-11-11",
+      "watchers": null,
+      "plays": null,
+      "rating": 4.0,
+      "votes": 1,
+      "popularity": 12.9206,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 326975
+      },
+      "aliases": [
+        "보스의 노골적 취향"
+      ],
+      "posterPath": "/1lrHuB1zHomAa4CIbfIrgkmftBA.jpg"
+    },
+    {
+      "rank": 76,
+      "title": "The Institute",
+      "year": 2025,
+      "released": null,
+      "firstAired": "2025-07-13",
+      "watchers": null,
+      "plays": null,
+      "rating": 7.5,
+      "votes": 234,
+      "popularity": 22.72,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 253372
+      },
+      "aliases": [
+        "L'Istituto"
+      ],
+      "posterPath": "/4MwXkOAMd9ObxdacasPFM32n9dZ.jpg"
+    },
+    {
+      "rank": 77,
+      "title": "Caldas: El último barco",
+      "year": 2026,
+      "released": null,
+      "firstAired": "2026-12-02",
+      "watchers": null,
+      "plays": null,
+      "rating": 10.0,
+      "votes": 1,
+      "popularity": 3.8603,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 322961
+      },
+      "posterPath": "/vEwWCE6kuThzWLO4yQ8tduFGzMY.jpg"
+    },
+    {
+      "rank": 78,
+      "title": "Merry Berry Love",
+      "year": 2026,
+      "released": null,
+      "firstAired": "2026-10-07",
+      "watchers": null,
+      "plays": null,
+      "rating": 7.2,
+      "votes": 12,
+      "popularity": 16.8153,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 305551
+      },
+      "aliases": [
+        "メリーベリーラブ"
+      ],
+      "posterPath": "/aOz2lRcVTkYZpz1dGIGtJsirvsu.jpg"
+    },
+    {
+      "rank": 79,
+      "title": "Lanterns",
+      "year": 2026,
+      "released": null,
+      "firstAired": "2026-08-16",
+      "watchers": null,
+      "plays": null,
+      "rating": 8.157,
+      "votes": 907,
+      "popularity": 38.1658,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 95350
+      },
+      "posterPath": "/rb94rKVIzLyfWufIN7WqLvadBDH.jpg"
+    },
+    {
+      "rank": 80,
+      "title": "Signal",
       "year": 2016,
       "released": null,
-      "firstAired": "2016-07-15",
+      "firstAired": "2016-01-22",
       "watchers": null,
       "plays": null,
-      "rating": 8.5,
-      "votes": 22226,
-      "popularity": 105.8283,
+      "rating": 8.2,
+      "votes": 209,
+      "popularity": 15.8177,
       "score": null,
       "ids": {
         "trakt": null,
         "slug": null,
         "imdb": null,
-        "tmdb": 66732
+        "tmdb": 64840
       },
-      "posterPath": "/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg"
+      "aliases": [
+        "시그널"
+      ],
+      "posterPath": "/p1fqIybadWTit2iFfcpV5amMhJb.jpg"
     },
     {
-      "rank": 70,
-      "title": "The Walking Dead: Dead City",
-      "year": 2023,
-      "released": null,
-      "firstAired": "2023-06-18",
-      "watchers": null,
-      "plays": null,
-      "rating": 7.894,
-      "votes": 826,
-      "popularity": 25.637,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 194583
-      },
-      "posterPath": "/wq3vuQzQgbS83zX3malAFWMsSwX.jpg"
-    },
-    {
-      "rank": 71,
+      "rank": 81,
       "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
       "year": 2026,
       "released": null,
@@ -1553,73 +1788,53 @@
       "posterPath": "/rncb111IIBmIIO9I9ENW0Xc8mca.jpg"
     },
     {
-      "rank": 72,
-      "title": "Ranma1/2",
-      "year": 2024,
-      "released": null,
-      "firstAired": "2024-10-06",
-      "watchers": null,
-      "plays": null,
-      "rating": 8.068,
-      "votes": 206,
-      "popularity": 44.0476,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 259140
-      },
-      "aliases": [
-        "らんま1/2"
-      ],
-      "posterPath": "/cDThx8yRYbdPOSgHbjihS4q7GYc.jpg"
-    },
-    {
-      "rank": 73,
-      "title": "Blue Box",
-      "year": 2024,
-      "released": null,
-      "firstAired": "2024-10-03",
-      "watchers": null,
-      "plays": null,
-      "rating": 7.9,
-      "votes": 114,
-      "popularity": 39.6846,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 207347
-      },
-      "aliases": [
-        "アオのハコ"
-      ],
-      "posterPath": "/mVAWCCNBxPX3EUf9XhcFff4wW5V.jpg"
-    },
-    {
-      "rank": 74,
-      "title": "Caldas: El último barco",
+      "rank": 82,
+      "title": "Sunshine through the Rain",
       "year": 2026,
       "released": null,
-      "firstAired": "2026-12-02",
+      "firstAired": "2026-11-06",
       "watchers": null,
       "plays": null,
-      "rating": 10.0,
-      "votes": 1,
-      "popularity": 3.8603,
+      "rating": 8.6,
+      "votes": 25,
+      "popularity": 21.9374,
       "score": null,
       "ids": {
         "trakt": null,
         "slug": null,
         "imdb": null,
-        "tmdb": 322961
+        "tmdb": 307853
       },
-      "posterPath": "/vEwWCE6kuThzWLO4yQ8tduFGzMY.jpg"
+      "aliases": [
+        "今天是太阳雨"
+      ],
+      "posterPath": "/pG00jI2UCm0Q6U9SDonIlvy3M3i.jpg"
     },
     {
-      "rank": 75,
+      "rank": 83,
+      "title": "Where the Mask Ends",
+      "year": 2026,
+      "released": null,
+      "firstAired": "2026-10-16",
+      "watchers": null,
+      "plays": null,
+      "rating": 7.656,
+      "votes": 32,
+      "popularity": 22.1429,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 300146
+      },
+      "aliases": [
+        "嫁金钗"
+      ],
+      "posterPath": "/lneFeeibBiJu7NpPlD3XUUb1pgI.jpg"
+    },
+    {
+      "rank": 84,
       "title": "The Lowdown",
       "year": 2025,
       "released": null,
@@ -1639,50 +1854,116 @@
       "posterPath": "/jgfHT7oLJtBDlRABiTTEp2AEret.jpg"
     },
     {
-      "rank": 76,
-      "title": "SpongeBob SquarePants",
-      "year": 1999,
-      "released": null,
-      "firstAired": "1999-05-01",
-      "watchers": null,
-      "plays": null,
-      "rating": 7.7,
-      "votes": 3323,
-      "popularity": 117.9232,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 387
-      },
-      "aliases": [
-        "SpongeBob"
-      ],
-      "posterPath": "/5h0EU2lqBb03dp5vtRuUHJwqzem.jpg"
-    },
-    {
-      "rank": 77,
-      "title": "The Studio",
+      "rank": 85,
+      "title": "The Rainmaker",
       "year": 2025,
       "released": null,
-      "firstAired": "2025-03-25",
+      "firstAired": "2025-08-15",
       "watchers": null,
       "plays": null,
-      "rating": 7.8,
-      "votes": 464,
-      "popularity": 25.1042,
+      "rating": 7.779,
+      "votes": 68,
+      "popularity": 30.0435,
       "score": null,
       "ids": {
         "trakt": null,
         "slug": null,
         "imdb": null,
-        "tmdb": 247767
+        "tmdb": 256711
       },
-      "posterPath": "/2c6ofLTa5CRfeQjVA1bWiYBdxQN.jpg"
+      "posterPath": "/tXN1uatHjXMHS3y3phXS5DDG0dd.jpg"
     },
     {
-      "rank": 78,
+      "rank": 86,
+      "title": "Reacher",
+      "year": 2022,
+      "released": null,
+      "firstAired": "2022-02-03",
+      "watchers": null,
+      "plays": null,
+      "rating": 8.125,
+      "votes": 3645,
+      "popularity": 145.1452,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 108978
+      },
+      "posterPath": "/f1VCQIG2iCyOookdgOzwtUpwWC0.jpg"
+    },
+    {
+      "rank": 87,
+      "title": "A Record of a Mortal's Journey to Immortality",
+      "year": 2020,
+      "released": null,
+      "firstAired": "2020-07-25",
+      "watchers": null,
+      "plays": null,
+      "rating": 8.5,
+      "votes": 95,
+      "popularity": 59.3667,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 106449
+      },
+      "aliases": [
+        "凡人修仙传"
+      ],
+      "posterPath": "/rXX12X3Lx7jmlvfUc3glIwJVLCH.jpg"
+    },
+    {
+      "rank": 88,
+      "title": "Detective Conan",
+      "year": 1996,
+      "released": null,
+      "firstAired": "1996-01-08",
+      "watchers": null,
+      "plays": null,
+      "rating": 8.0,
+      "votes": 805,
+      "popularity": 146.7464,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 30983
+      },
+      "aliases": [
+        "名探偵コナン"
+      ],
+      "posterPath": "/iHfA63x7rFaWbP2C832uCe2r0zy.jpg"
+    },
+    {
+      "rank": 89,
+      "title": "Firefly Wedding",
+      "year": 2026,
+      "released": null,
+      "firstAired": "2026-10-09",
+      "watchers": null,
+      "plays": null,
+      "rating": 8.846,
+      "votes": 39,
+      "popularity": 37.4983,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 320909
+      },
+      "aliases": [
+        "ホタルの嫁入り"
+      ],
+      "posterPath": "/954dt0dTqoUhIW0EvMFZ0KvVQmk.jpg"
+    },
+    {
+      "rank": 90,
       "title": "Final Table",
       "year": 2026,
       "released": null,
@@ -1706,262 +1987,30 @@
       "posterPath": "/uaMjtALuvZC7dGkYllGKKWEWW1J.jpg"
     },
     {
-      "rank": 79,
-      "title": "The Good Daughter",
-      "year": 2026,
-      "released": null,
-      "firstAired": "2026-11-12",
-      "watchers": null,
-      "plays": null,
-      "rating": 7.8,
-      "votes": 44,
-      "popularity": 13.3879,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 249565
-      },
-      "posterPath": "/qJPvyo9Pxz3MQndd3tKSocLz1Nt.jpg"
-    },
-    {
-      "rank": 80,
-      "title": "Blue Planet III",
-      "year": 2026,
-      "released": null,
-      "firstAired": "2026-11-01",
-      "watchers": null,
-      "plays": null,
-      "rating": 9.2,
-      "votes": 4,
-      "popularity": 7.0552,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 208929
-      },
-      "posterPath": "/3K7dHJvcGy8RJNh46xZJcLmwfSJ.jpg"
-    },
-    {
-      "rank": 81,
-      "title": "Emily in Paris",
-      "year": 2020,
-      "released": null,
-      "firstAired": "2020-10-02",
-      "watchers": null,
-      "plays": null,
-      "rating": 7.527,
-      "votes": 1619,
-      "popularity": 40.0851,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 82596
-      },
-      "posterPath": "/c0bkO416OU7YGdOFktk45H8REgL.jpg"
-    },
-    {
-      "rank": 82,
-      "title": "NCIS: New York",
-      "year": 2026,
-      "released": null,
-      "firstAired": "2026-10-06",
-      "watchers": null,
-      "plays": null,
-      "rating": 6.269,
-      "votes": 13,
-      "popularity": 11.4603,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 319800
-      },
-      "posterPath": "/ifmi1Rr9v2qckSsxhNiQIVLE51p.jpg"
-    },
-    {
-      "rank": 83,
-      "title": "Suikoden: The Anime",
-      "year": 2026,
-      "released": null,
-      "firstAired": "2026-10-03",
-      "watchers": null,
-      "plays": null,
-      "rating": 7.7,
-      "votes": 3,
-      "popularity": 6.365,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 285710
-      },
-      "aliases": [
-        "幻想水滸伝"
-      ],
-      "posterPath": "/wxBOOumDhgoW3d2t0DuFg2cLhFy.jpg"
-    },
-    {
-      "rank": 84,
-      "title": "Tokyo Revengers",
-      "year": 2021,
-      "released": null,
-      "firstAired": "2021-04-11",
-      "watchers": null,
-      "plays": null,
-      "rating": 8.409,
-      "votes": 1392,
-      "popularity": 49.7747,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 105009
-      },
-      "aliases": [
-        "東京リベンジャーズ"
-      ],
-      "posterPath": "/arB3L9pZZBSzUPSC8BEv8c3X0bF.jpg"
-    },
-    {
-      "rank": 85,
-      "title": "The Pitt",
-      "year": 2025,
-      "released": null,
-      "firstAired": "2025-01-09",
-      "watchers": null,
-      "plays": null,
-      "rating": 8.7,
-      "votes": 1104,
-      "popularity": 73.8142,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 250307
-      },
-      "posterPath": "/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg"
-    },
-    {
-      "rank": 86,
-      "title": "Yellowjackets",
-      "year": 2021,
-      "released": null,
-      "firstAired": "2021-11-14",
-      "watchers": null,
-      "plays": null,
-      "rating": 7.429,
-      "votes": 1092,
-      "popularity": 66.4815,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 117488
-      },
-      "posterPath": "/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg"
-    },
-    {
-      "rank": 87,
-      "title": "Monogatari",
-      "year": 2009,
-      "released": null,
-      "firstAired": "2009-07-03",
-      "watchers": null,
-      "plays": null,
-      "rating": 8.1,
-      "votes": 541,
-      "popularity": 87.205,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 46195
-      },
-      "aliases": [
-        "化物語"
-      ],
-      "posterPath": "/zCEjjb1NH3LLsWeZx47wOeqkezf.jpg"
-    },
-    {
-      "rank": 88,
-      "title": "The Institute",
-      "year": 2025,
-      "released": null,
-      "firstAired": "2025-07-13",
-      "watchers": null,
-      "plays": null,
-      "rating": 7.5,
-      "votes": 234,
-      "popularity": 22.72,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 253372
-      },
-      "aliases": [
-        "L'Istituto"
-      ],
-      "posterPath": "/4MwXkOAMd9ObxdacasPFM32n9dZ.jpg"
-    },
-    {
-      "rank": 89,
-      "title": "Marshals",
-      "year": 2026,
-      "released": null,
-      "firstAired": "2026-03-01",
-      "watchers": null,
-      "plays": null,
-      "rating": 7.979,
-      "votes": 452,
-      "popularity": 59.0602,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 290856
-      },
-      "posterPath": "/zV1MRb6eqx6Uj3NSXquZFfz75pa.jpg"
-    },
-    {
-      "rank": 90,
-      "title": "Blossom in Darkness",
-      "year": 2026,
-      "released": null,
-      "firstAired": "2026-11-15",
-      "watchers": null,
-      "plays": null,
-      "rating": 9.2,
-      "votes": 5,
-      "popularity": 18.8065,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 261315
-      },
-      "aliases": [
-        "十万狂花入梦来"
-      ],
-      "posterPath": "/yIud4feVA01sazmOSVRZLwNoeBu.jpg"
-    },
-    {
       "rank": 91,
+      "title": "Overgeared",
+      "year": 2026,
+      "released": null,
+      "firstAired": "2026-10-02",
+      "watchers": null,
+      "plays": null,
+      "rating": 7.9,
+      "votes": 16,
+      "popularity": 25.7535,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 324502
+      },
+      "aliases": [
+        "テムパル～アイテムの力～"
+      ],
+      "posterPath": "/94GLmulA9qVGsuo9kLpVKi01E2Z.jpg"
+    },
+    {
+      "rank": 92,
       "title": "Dad's house",
       "year": 2026,
       "released": null,
@@ -1984,194 +2033,179 @@
       "posterPath": "/vVBaOytNtuZHqzoOSxH2xorBEyN.jpg"
     },
     {
-      "rank": 92,
-      "title": "Nia Liston: The Merciless Maiden",
-      "year": 2026,
-      "released": null,
-      "firstAired": "2026-10-06",
-      "watchers": null,
-      "plays": null,
-      "rating": 7.692,
-      "votes": 13,
-      "popularity": 10.5085,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 312850
-      },
-      "aliases": [
-        "Nia Liston, la spietata nobildonna - Cronache delle grandiose gesta dell'impareggiabile guerriera ammazzadèi reincarnatasi in una giovane nobildonna cagionevole di salute",
-        "凶乱令嬢ニア‧リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録"
-      ],
-      "posterPath": "/vsEJaex0keh3dmBC9sVymiKfSwA.jpg"
-    },
-    {
       "rank": 93,
-      "title": "Reacher",
-      "year": 2022,
+      "title": "Dance Moms: A New Era",
+      "year": 2024,
       "released": null,
-      "firstAired": "2022-02-03",
+      "firstAired": "2024-08-07",
       "watchers": null,
       "plays": null,
-      "rating": 8.125,
-      "votes": 3645,
-      "popularity": 145.1452,
+      "rating": 8.943,
+      "votes": 35,
+      "popularity": 2.0254,
       "score": null,
       "ids": {
         "trakt": null,
         "slug": null,
         "imdb": null,
-        "tmdb": 108978
+        "tmdb": 258866
       },
-      "posterPath": "/f1VCQIG2iCyOookdgOzwtUpwWC0.jpg"
+      "posterPath": "/jZRHmcdq8ssHeAY2NLPHSAzHgYN.jpg"
     },
     {
       "rank": 94,
-      "title": "Westend Girl",
+      "title": "Marshals",
       "year": 2026,
       "released": null,
-      "firstAired": "2026-12-03",
+      "firstAired": "2026-03-01",
       "watchers": null,
       "plays": null,
-      "rating": 0.0,
-      "votes": null,
-      "popularity": 0.397,
+      "rating": 7.979,
+      "votes": 452,
+      "popularity": 59.0602,
       "score": null,
       "ids": {
         "trakt": null,
         "slug": null,
         "imdb": null,
-        "tmdb": 283437
+        "tmdb": 290856
       },
-      "posterPath": "/hIcXmSejGRDJa4542kVSi0YWXOX.jpg"
+      "aliases": [
+        "Marshals: A Yellowstone Story"
+      ],
+      "posterPath": "/zV1MRb6eqx6Uj3NSXquZFfz75pa.jpg"
     },
     {
       "rank": 95,
-      "title": "NCIS: Origins",
-      "year": 2024,
+      "title": "Suikoden: The Anime",
+      "year": 2026,
       "released": null,
-      "firstAired": "2024-10-14",
+      "firstAired": "2026-10-03",
       "watchers": null,
       "plays": null,
-      "rating": 7.5,
-      "votes": 73,
-      "popularity": 29.9763,
+      "rating": 7.7,
+      "votes": 3,
+      "popularity": 6.365,
       "score": null,
       "ids": {
         "trakt": null,
         "slug": null,
         "imdb": null,
-        "tmdb": 243006
+        "tmdb": 285710
       },
-      "posterPath": "/rntvbFEFReEHTkFwbSHhsLwilpO.jpg"
+      "aliases": [
+        "幻想水滸伝"
+      ],
+      "posterPath": "/wxBOOumDhgoW3d2t0DuFg2cLhFy.jpg"
     },
     {
       "rank": 96,
-      "title": "The Terminal List",
-      "year": 2022,
+      "title": "Tokyo Revengers",
+      "year": 2021,
       "released": null,
-      "firstAired": "2022-06-30",
+      "firstAired": "2021-04-11",
       "watchers": null,
       "plays": null,
-      "rating": 7.988,
-      "votes": 1365,
-      "popularity": 59.3483,
+      "rating": 8.409,
+      "votes": 1392,
+      "popularity": 49.7747,
       "score": null,
       "ids": {
         "trakt": null,
         "slug": null,
         "imdb": null,
-        "tmdb": 120911
+        "tmdb": 105009
       },
-      "posterPath": "/xyFAzP7RKK8cARCSalIZ9A9T0jV.jpg"
+      "aliases": [
+        "東京リベンジャーズ"
+      ],
+      "posterPath": "/arB3L9pZZBSzUPSC8BEv8c3X0bF.jpg"
     },
     {
       "rank": 97,
-      "title": "PSYREN",
-      "year": 2026,
+      "title": "Reincarnated as a Sword",
+      "year": 2022,
       "released": null,
-      "firstAired": "2026-10-05",
+      "firstAired": "2022-10-05",
       "watchers": null,
       "plays": null,
-      "rating": 7.3,
-      "votes": 5,
-      "popularity": 5.9667,
+      "rating": 7.272,
+      "votes": 101,
+      "popularity": 19.8731,
       "score": null,
       "ids": {
         "trakt": null,
         "slug": null,
         "imdb": null,
-        "tmdb": 297903
+        "tmdb": 134667
       },
       "aliases": [
-        "PSYREN -サイレン-"
+        "転生したら剣でした"
       ],
-      "posterPath": "/3imj2VLU77bLOyJ4aPnEUlpJZDX.jpg"
+      "posterPath": "/yZ3VZVc7iyF7KtIjERBGEedVXqA.jpg"
     },
     {
       "rank": 98,
-      "title": "Cunk on Cinema",
-      "year": 2026,
+      "title": "Yellowjackets",
+      "year": 2021,
       "released": null,
-      "firstAired": "2026-11-12",
+      "firstAired": "2021-11-14",
       "watchers": null,
       "plays": null,
-      "rating": 7.5,
-      "votes": 38,
-      "popularity": 11.3733,
+      "rating": 7.429,
+      "votes": 1092,
+      "popularity": 66.4815,
       "score": null,
       "ids": {
         "trakt": null,
         "slug": null,
         "imdb": null,
-        "tmdb": 335981
+        "tmdb": 117488
       },
-      "posterPath": "/zrrRRvavkLQupkC6aEkdA8sX4E8.jpg"
+      "posterPath": "/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg"
     },
     {
       "rank": 99,
-      "title": "A Record of a Mortal's Journey to Immortality",
-      "year": 2020,
+      "title": "Chicago Fire",
+      "year": 2012,
       "released": null,
-      "firstAired": "2020-07-25",
+      "firstAired": "2012-10-10",
       "watchers": null,
       "plays": null,
-      "rating": 8.5,
-      "votes": 95,
-      "popularity": 59.3667,
+      "rating": 8.408,
+      "votes": 2478,
+      "popularity": 157.2417,
       "score": null,
       "ids": {
         "trakt": null,
         "slug": null,
         "imdb": null,
-        "tmdb": 106449
+        "tmdb": 44006
       },
-      "aliases": [
-        "凡人修仙传"
-      ],
-      "posterPath": "/rXX12X3Lx7jmlvfUc3glIwJVLCH.jpg"
+      "posterPath": "/mqwUwexSSiBGC9qGgu38tKczFn.jpg"
     },
     {
       "rank": 100,
-      "title": "Kiska Kasoor",
-      "year": 2026,
+      "title": "Portraits of Delusion",
+      "year": 2027,
       "released": null,
-      "firstAired": "2026-12-02",
+      "firstAired": "2027-01-06",
       "watchers": null,
       "plays": null,
       "rating": 0.0,
       "votes": null,
-      "popularity": 0.8539,
+      "popularity": 5.2164,
       "score": null,
       "ids": {
         "trakt": null,
         "slug": null,
         "imdb": null,
-        "tmdb": 344424
+        "tmdb": 248334
       },
-      "posterPath": "/xrsg03tHQybXYHuhimvWOc140vG.jpg"
+      "aliases": [
+        "현혹"
+      ],
+      "posterPath": "/pOBcDKY0zUbLzz323iAfGm00fLK.jpg"
     }
   ]
 }
