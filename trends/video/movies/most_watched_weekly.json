@@ -15,13 +15,33 @@
   },
   "mediaType": "movie",
   "section": "most_watched_weekly",
-  "generatedAt": "2026-12-05T21:56:31Z",
+  "generatedAt": "2026-12-05T22:51:41Z",
   "sourceUpdatedAt": null,
   "ttlSeconds": 43200,
   "itemCount": 100,
   "items": [
     {
       "rank": 1,
+      "title": "Clayface",
+      "year": 2026,
+      "released": "2026-10-19",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 7.55,
+      "votes": 635,
+      "popularity": 136.3109,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1400940
+      },
+      "posterPath": "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg"
+    },
+    {
+      "rank": 2,
       "title": "Avengers: Doomsday",
       "year": 2026,
       "released": "2026-12-16",
@@ -41,26 +61,6 @@
       "posterPath": "/sLYCyO58UvBuBtbHTQjPCCgJ4dG.jpg"
     },
     {
-      "rank": 2,
-      "title": "Clayface",
-      "year": 2026,
-      "released": "2026-10-19",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 7.5,
-      "votes": 629,
-      "popularity": 136.3109,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1400940
-      },
-      "posterPath": "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg"
-    },
-    {
       "rank": 3,
       "title": "The Man with the Bag",
       "year": 2026,
@@ -68,8 +68,8 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 6.228,
-      "votes": 147,
+      "rating": 6.282,
+      "votes": 154,
       "popularity": 169.1086,
       "score": null,
       "ids": {
@@ -85,6 +85,29 @@
     },
     {
       "rank": 4,
+      "title": "Whalefall",
+      "year": 2026,
+      "released": "2026-10-14",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 7.139,
+      "votes": 357,
+      "popularity": 151.6861,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1255833
+      },
+      "aliases": [
+        "Whalefall - Nella balena"
+      ],
+      "posterPath": "/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg"
+    },
+    {
+      "rank": 5,
       "title": "Dune: Part Three",
       "year": 2026,
       "released": "2026-12-15",
@@ -107,38 +130,35 @@
       "posterPath": "/gknAq4pAuToh1Aq5CJfVkGQkExT.jpg"
     },
     {
-      "rank": 5,
-      "title": "Whalefall",
+      "rank": 6,
+      "title": "Spider-Man: Brand New Day",
       "year": 2026,
-      "released": "2026-10-14",
+      "released": "2026-07-29",
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 7.15,
-      "votes": 351,
-      "popularity": 151.6861,
+      "rating": 8.441,
+      "votes": 7363,
+      "popularity": 229.6636,
       "score": null,
       "ids": {
         "trakt": null,
         "slug": null,
         "imdb": null,
-        "tmdb": 1255833
+        "tmdb": 969681
       },
-      "aliases": [
-        "Whalefall - Nella balena"
-      ],
-      "posterPath": "/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg"
+      "posterPath": "/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "The Odyssey",
       "year": 2026,
       "released": "2026-07-15",
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 8.0,
-      "votes": 5821,
+      "rating": 8.038,
+      "votes": 5824,
       "popularity": 169.6436,
       "score": null,
       "ids": {
@@ -153,55 +173,15 @@
       "posterPath": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg"
     },
     {
-      "rank": 7,
-      "title": "Spider-Man: Brand New Day",
-      "year": 2026,
-      "released": "2026-07-29",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 8.441,
-      "votes": 7360,
-      "popularity": 229.6636,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 969681
-      },
-      "posterPath": "/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg"
-    },
-    {
       "rank": 8,
-      "title": "The Gallerist",
-      "year": 2026,
-      "released": "2026-12-04",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 6.3,
-      "votes": 37,
-      "popularity": 74.22,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1379537
-      },
-      "posterPath": "/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg"
-    },
-    {
-      "rank": 9,
       "title": "Street Fighter",
       "year": 2026,
       "released": "2026-10-13",
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 6.439,
-      "votes": 540,
+      "rating": 6.438,
+      "votes": 543,
       "popularity": 181.5094,
       "score": null,
       "ids": {
@@ -213,6 +193,26 @@
       "posterPath": "/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg"
     },
     {
+      "rank": 9,
+      "title": "The Gallerist",
+      "year": 2026,
+      "released": "2026-12-04",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 6.402,
+      "votes": 41,
+      "popularity": 74.22,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1379537
+      },
+      "posterPath": "/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg"
+    },
+    {
       "rank": 10,
       "title": "The Hunger Games: Sunrise on the Reaping",
       "year": 2026,
@@ -220,8 +220,8 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 7.7,
-      "votes": 584,
+      "rating": 7.647,
+      "votes": 588,
       "popularity": 248.8097,
       "score": null,
       "ids": {
@@ -237,6 +237,49 @@
     },
     {
       "rank": 11,
+      "title": "You Can See Everything",
+      "year": 2026,
+      "released": "2026-10-16",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 8.403,
+      "votes": 401,
+      "popularity": 99.5759,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1765072
+      },
+      "posterPath": "/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg"
+    },
+    {
+      "rank": 12,
+      "title": "In a Holidaze",
+      "year": 2026,
+      "released": "2026-12-02",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 6.694,
+      "votes": 49,
+      "popularity": 53.3716,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1588626
+      },
+      "aliases": [
+        "In a Holidaze - Un Natale tutto da rifare"
+      ],
+      "posterPath": "/7B4pJ0sZNJgIdFn4q5SiRnOIflZ.jpg"
+    },
+    {
+      "rank": 13,
       "title": "Violent Night 2",
       "year": 2026,
       "released": "2026-12-02",
@@ -259,58 +302,38 @@
       "posterPath": "/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg"
     },
     {
-      "rank": 12,
-      "title": "In a Holidaze",
+      "rank": 14,
+      "title": "Hope",
       "year": 2026,
-      "released": "2026-12-02",
+      "released": "2026-07-15",
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 6.75,
-      "votes": 48,
-      "popularity": 53.3716,
+      "rating": 6.939,
+      "votes": 874,
+      "popularity": 68.9745,
       "score": null,
       "ids": {
         "trakt": null,
         "slug": null,
         "imdb": null,
-        "tmdb": 1588626
+        "tmdb": 1058424
       },
       "aliases": [
-        "In a Holidaze - Un Natale tutto da rifare"
+        "호프"
       ],
-      "posterPath": "/7B4pJ0sZNJgIdFn4q5SiRnOIflZ.jpg"
+      "posterPath": "/6VY1ZKgpsc8CfGsQcCGiYEgHdH0.jpg"
     },
     {
-      "rank": 13,
-      "title": "You Can See Everything",
-      "year": 2026,
-      "released": "2026-10-16",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 8.4,
-      "votes": 399,
-      "popularity": 99.5759,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1765072
-      },
-      "posterPath": "/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg"
-    },
-    {
-      "rank": 14,
+      "rank": 15,
       "title": "Hexed",
       "year": 2026,
       "released": "2026-11-25",
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 6.522,
-      "votes": 91,
+      "rating": 6.516,
+      "votes": 92,
       "popularity": 80.0834,
       "score": null,
       "ids": {
@@ -325,15 +348,15 @@
       "posterPath": "/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg"
     },
     {
-      "rank": 15,
+      "rank": 16,
       "title": "The Hunchback, Soul of Paris",
       "year": 2026,
       "released": "2026-11-27",
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 6.696,
-      "votes": 135,
+      "rating": 6.691,
+      "votes": 136,
       "popularity": 63.6866,
       "score": null,
       "ids": {
@@ -347,29 +370,6 @@
         "Quasimodo, l'âme de Paris"
       ],
       "posterPath": "/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg"
-    },
-    {
-      "rank": 16,
-      "title": "Hope",
-      "year": 2026,
-      "released": "2026-07-15",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 6.941,
-      "votes": 870,
-      "popularity": 68.9745,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1058424
-      },
-      "aliases": [
-        "호프"
-      ],
-      "posterPath": "/6VY1ZKgpsc8CfGsQcCGiYEgHdH0.jpg"
     },
     {
       "rank": 17,
@@ -396,26 +396,23 @@
     },
     {
       "rank": 18,
-      "title": "Way of the Warrior Kid",
+      "title": "Resident Evil",
       "year": 2026,
-      "released": "2026-11-24",
+      "released": "2026-09-16",
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 7.838,
-      "votes": 157,
-      "popularity": 69.4635,
+      "rating": 7.523,
+      "votes": 2784,
+      "popularity": 82.4663,
       "score": null,
       "ids": {
         "trakt": null,
         "slug": null,
         "imdb": null,
-        "tmdb": 1280115
+        "tmdb": 1423191
       },
-      "aliases": [
-        "Scuola per guerrieri coraggiosi"
-      ],
-      "posterPath": "/atI81xXKNVah7PJFBo3aXqQKtnG.jpg"
+      "posterPath": "/gAgWJhUSQWCgtKR8170nMkYlBda.jpg"
     },
     {
       "rank": 19,
@@ -425,8 +422,8 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 7.8,
-      "votes": 290,
+      "rating": 7.821,
+      "votes": 291,
       "popularity": 40.0805,
       "score": null,
       "ids": {
@@ -442,74 +439,34 @@
     },
     {
       "rank": 20,
-      "title": "Resident Evil",
+      "title": "Way of the Warrior Kid",
       "year": 2026,
-      "released": "2026-09-16",
+      "released": "2026-11-24",
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 7.524,
-      "votes": 2781,
-      "popularity": 82.4663,
+      "rating": 7.84,
+      "votes": 159,
+      "popularity": 69.4635,
       "score": null,
       "ids": {
         "trakt": null,
         "slug": null,
         "imdb": null,
-        "tmdb": 1423191
+        "tmdb": 1280115
       },
-      "posterPath": "/gAgWJhUSQWCgtKR8170nMkYlBda.jpg"
+      "posterPath": "/atI81xXKNVah7PJFBo3aXqQKtnG.jpg"
     },
     {
       "rank": 21,
-      "title": "The Mosquito Bowl",
-      "year": 2026,
-      "released": "2026-10-29",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 7.505,
-      "votes": 185,
-      "popularity": 57.8995,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1458300
-      },
-      "posterPath": "/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg"
-    },
-    {
-      "rank": 22,
-      "title": "Breeder",
-      "year": 2026,
-      "released": "2026-10-28",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 7.088,
-      "votes": 80,
-      "popularity": 46.0906,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1496696
-      },
-      "posterPath": "/alsb3UC17kxIcytLWvwkmL0STgU.jpg"
-    },
-    {
-      "rank": 23,
       "title": "Godzilla Minus Zero",
       "year": 2026,
       "released": "2026-11-03",
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 7.635,
-      "votes": 340,
+      "rating": 7.642,
+      "votes": 341,
       "popularity": 45.4344,
       "score": null,
       "ids": {
@@ -522,6 +479,49 @@
         "ゴジラ-0.0"
       ],
       "posterPath": "/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg"
+    },
+    {
+      "rank": 22,
+      "title": "The Mosquito Bowl",
+      "year": 2026,
+      "released": "2026-10-29",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 7.5,
+      "votes": 186,
+      "popularity": 57.8995,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1458300
+      },
+      "posterPath": "/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg"
+    },
+    {
+      "rank": 23,
+      "title": "Diary of a Wimpy Kid Christmas: The Getaway",
+      "year": 2026,
+      "released": "2026-12-04",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 6.3,
+      "votes": 6,
+      "popularity": 18.9639,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1519780
+      },
+      "aliases": [
+        "Diario di una schiappa a Natale: Una vacanza da panico"
+      ],
+      "posterPath": "/aHHIMSaXLnHZlWW15cZx9bBc0kq.jpg"
     },
     {
       "rank": 24,
@@ -545,57 +545,14 @@
     },
     {
       "rank": 25,
-      "title": "Steps",
-      "year": 2026,
-      "released": "2026-11-20",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 7.243,
-      "votes": 183,
-      "popularity": 76.8308,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1595124
-      },
-      "posterPath": "/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg"
-    },
-    {
-      "rank": 26,
-      "title": "Diary of a Wimpy Kid Christmas: The Getaway",
-      "year": 2026,
-      "released": "2026-12-04",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 6.3,
-      "votes": 6,
-      "popularity": 18.9639,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1519780
-      },
-      "aliases": [
-        "Diario di una schiappa a Natale: Una vacanza da panico"
-      ],
-      "posterPath": "/aHHIMSaXLnHZlWW15cZx9bBc0kq.jpg"
-    },
-    {
-      "rank": 27,
       "title": "Obsession",
       "year": 2026,
       "released": "2026-05-13",
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 8.2,
-      "votes": 6875,
+      "rating": 8.151,
+      "votes": 6877,
       "popularity": 63.3195,
       "score": null,
       "ids": {
@@ -607,99 +564,7 @@
       "posterPath": "/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg"
     },
     {
-      "rank": 28,
-      "title": "Behemoth!",
-      "year": 2026,
-      "released": "2026-12-02",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 7.067,
-      "votes": 15,
-      "popularity": 23.0469,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1452168
-      },
-      "aliases": [
-        "Behemoth! - Una vita. Da ricomporre."
-      ],
-      "posterPath": "/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg"
-    },
-    {
-      "rank": 29,
-      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-      "year": 2026,
-      "released": "2026-11-25",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 7.8,
-      "votes": 42,
-      "popularity": 32.0301,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1457866
-      },
-      "aliases": [
-        "Le nuove disavventure di Cliff Booth"
-      ],
-      "posterPath": "/1IbNzY948HqujIr2D3GXnygzU0P.jpg"
-    },
-    {
-      "rank": 30,
-      "title": "Focker In-Law",
-      "year": 2026,
-      "released": "2026-11-21",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 7.125,
-      "votes": 96,
-      "popularity": 54.153,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1400336
-      },
-      "aliases": [
-        "Ti presento i Fotter"
-      ],
-      "posterPath": "/iHJhSfqFpDMOyeMc6h6BOeHxse2.jpg"
-    },
-    {
-      "rank": 31,
-      "title": "The Dog Stars",
-      "year": 2026,
-      "released": "2026-08-26",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 7.166,
-      "votes": 1149,
-      "popularity": 36.2423,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1384216
-      },
-      "aliases": [
-        "The Dog Stars - Le stelle dopo la fine"
-      ],
-      "posterPath": "/5O616X9vmRzQdB68PHzBewPittd.jpg"
-    },
-    {
-      "rank": 32,
+      "rank": 26,
       "title": "Wildwood",
       "year": 2026,
       "released": "2026-10-22",
@@ -722,15 +587,58 @@
       "posterPath": "/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg"
     },
     {
-      "rank": 33,
+      "rank": 27,
+      "title": "Behemoth!",
+      "year": 2026,
+      "released": "2026-12-02",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 7.0,
+      "votes": 16,
+      "popularity": 23.0469,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1452168
+      },
+      "aliases": [
+        "Behemoth! - Una vita. Da ricomporre."
+      ],
+      "posterPath": "/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg"
+    },
+    {
+      "rank": 28,
+      "title": "Steps",
+      "year": 2026,
+      "released": "2026-11-20",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 7.243,
+      "votes": 183,
+      "popularity": 76.8308,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1595124
+      },
+      "posterPath": "/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg"
+    },
+    {
+      "rank": 29,
       "title": "The Social Reckoning",
       "year": 2026,
       "released": "2026-10-07",
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 6.784,
-      "votes": 255,
+      "rating": 6.785,
+      "votes": 256,
       "popularity": 29.1357,
       "score": null,
       "ids": {
@@ -745,6 +653,98 @@
       "posterPath": "/vWbEuI3LuFOGYZIxESLAmwFwtvr.jpg"
     },
     {
+      "rank": 30,
+      "title": "The Dog Stars",
+      "year": 2026,
+      "released": "2026-08-26",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 7.168,
+      "votes": 1150,
+      "popularity": 36.2423,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1384216
+      },
+      "aliases": [
+        "The Dog Stars - Le stelle dopo la fine"
+      ],
+      "posterPath": "/5O616X9vmRzQdB68PHzBewPittd.jpg"
+    },
+    {
+      "rank": 31,
+      "title": "Project Hail Mary",
+      "year": 2026,
+      "released": "2026-03-15",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 8.61,
+      "votes": 9151,
+      "popularity": 63.3422,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 687163
+      },
+      "aliases": [
+        "L'ultima missione: Project Hail Mary"
+      ],
+      "posterPath": "/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg"
+    },
+    {
+      "rank": 32,
+      "title": "Focker In-Law",
+      "year": 2026,
+      "released": "2026-11-21",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 7.1,
+      "votes": 97,
+      "popularity": 54.153,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1400336
+      },
+      "aliases": [
+        "Ti presento i Fotter"
+      ],
+      "posterPath": "/iHJhSfqFpDMOyeMc6h6BOeHxse2.jpg"
+    },
+    {
+      "rank": 33,
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "year": 2026,
+      "released": "2026-11-25",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 7.8,
+      "votes": 42,
+      "popularity": 32.0301,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1457866
+      },
+      "aliases": [
+        "Le nuove disavventure di Cliff Booth"
+      ],
+      "posterPath": "/1IbNzY948HqujIr2D3GXnygzU0P.jpg"
+    },
+    {
       "rank": 34,
       "title": "Other Mommy",
       "year": 2026,
@@ -752,8 +752,8 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 6.6,
-      "votes": 732,
+      "rating": 6.592,
+      "votes": 733,
       "popularity": 60.9436,
       "score": null,
       "ids": {
@@ -769,26 +769,23 @@
     },
     {
       "rank": 35,
-      "title": "My Crazy Feminist Girlfriend",
+      "title": "Club Kid",
       "year": 2026,
-      "released": "2026-12-03",
+      "released": "2026-11-04",
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 6.214,
-      "votes": 7,
-      "popularity": 25.6228,
+      "rating": 8.0,
+      "votes": 67,
+      "popularity": 18.5769,
       "score": null,
       "ids": {
         "trakt": null,
         "slug": null,
         "imdb": null,
-        "tmdb": 1591961
+        "tmdb": 1585239
       },
-      "aliases": [
-        "僕の狂ったフェミ彼女"
-      ],
-      "posterPath": "/wifnHZrBBmCdV3qlnFNQVoOV2su.jpg"
+      "posterPath": "/ptH5lwGqaXwCVgcQ5RIBHYL4QpO.jpg"
     },
     {
       "rank": 36,
@@ -812,26 +809,69 @@
     },
     {
       "rank": 37,
-      "title": "Club Kid",
+      "title": "Coyote vs. Acme",
       "year": 2026,
-      "released": "2026-11-04",
+      "released": "2026-08-20",
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 8.0,
-      "votes": 67,
-      "popularity": 18.5769,
+      "rating": 8.144,
+      "votes": 1626,
+      "popularity": 32.7997,
       "score": null,
       "ids": {
         "trakt": null,
         "slug": null,
         "imdb": null,
-        "tmdb": 1585239
+        "tmdb": 1204680
       },
-      "posterPath": "/ptH5lwGqaXwCVgcQ5RIBHYL4QpO.jpg"
+      "posterPath": "/kYDCl2y0VPvhT5eYWbMRInPoB03.jpg"
     },
     {
       "rank": 38,
+      "title": "My Crazy Feminist Girlfriend",
+      "year": 2026,
+      "released": "2026-12-03",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 6.214,
+      "votes": 7,
+      "popularity": 25.6228,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1591961
+      },
+      "aliases": [
+        "僕の狂ったフェミ彼女"
+      ],
+      "posterPath": "/wifnHZrBBmCdV3qlnFNQVoOV2su.jpg"
+    },
+    {
+      "rank": 39,
+      "title": "Ray Gunn",
+      "year": 2026,
+      "released": "2026-12-02",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 9.1,
+      "votes": 6,
+      "popularity": 18.3399,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 940009
+      },
+      "posterPath": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg"
+    },
+    {
+      "rank": 40,
       "title": "The Angry Birds Movie 3",
       "year": 2026,
       "released": "2026-12-23",
@@ -852,49 +892,6 @@
         "Angry Birds 3 - Terremoto in famiglia"
       ],
       "posterPath": "/xyml31x5gu23tOMIFJ43XO4aTD6.jpg"
-    },
-    {
-      "rank": 39,
-      "title": "Coyote vs. Acme",
-      "year": 2026,
-      "released": "2026-08-20",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 8.146,
-      "votes": 1625,
-      "popularity": 32.7997,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1204680
-      },
-      "posterPath": "/kYDCl2y0VPvhT5eYWbMRInPoB03.jpg"
-    },
-    {
-      "rank": 40,
-      "title": "Clashing Through the Snow",
-      "year": 2026,
-      "released": "2026-11-11",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 6.224,
-      "votes": 145,
-      "popularity": 24.9689,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1611767
-      },
-      "aliases": [
-        "Scontrarsi a Natale"
-      ],
-      "posterPath": "/95K1Y96ELBDL3M8kyTVb5wocCtX.jpg"
     },
     {
       "rank": 41,
@@ -921,6 +918,29 @@
     },
     {
       "rank": 42,
+      "title": "Clashing Through the Snow",
+      "year": 2026,
+      "released": "2026-11-11",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 6.219,
+      "votes": 146,
+      "popularity": 24.9689,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1611767
+      },
+      "aliases": [
+        "Scontrarsi a Natale"
+      ],
+      "posterPath": "/95K1Y96ELBDL3M8kyTVb5wocCtX.jpg"
+    },
+    {
+      "rank": 43,
       "title": "Heart of the Beast",
       "year": 2026,
       "released": "2026-09-23",
@@ -941,26 +961,6 @@
         "Heart of the Beast - Nel profondo selvaggio"
       ],
       "posterPath": "/6sYemVUn79UPKz1ZsSG6kPU4RVy.jpg"
-    },
-    {
-      "rank": 43,
-      "title": "Ray Gunn",
-      "year": 2026,
-      "released": "2026-12-02",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 9.1,
-      "votes": 6,
-      "popularity": 18.3399,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 940009
-      },
-      "posterPath": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg"
     },
     {
       "rank": 44,
@@ -1262,9 +1262,6 @@
         "imdb": null,
         "tmdb": 1284046
       },
-      "aliases": [
-        "Onslaught - Assalto finale"
-      ],
       "posterPath": "/eAs7G3yFaULpfwfVdGvPo5HmFJS.jpg"
     },
     {
@@ -1289,46 +1286,6 @@
     },
     {
       "rank": 59,
-      "title": "The Cycle",
-      "year": 2026,
-      "released": "2026-09-24",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 6.77,
-      "votes": 191,
-      "popularity": 9.8527,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1290418
-      },
-      "posterPath": "/n5gSNf55KWfDc9hqP4H1KCCSutE.jpg"
-    },
-    {
-      "rank": 60,
-      "title": "Secrets",
-      "year": 2026,
-      "released": "2026-11-29",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 5.5,
-      "votes": 7,
-      "popularity": 24.667,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1616675
-      },
-      "posterPath": "/pyfRUmKa0m74Te86Cem5tJk1GM6.jpg"
-    },
-    {
-      "rank": 61,
       "title": "Possible Love",
       "year": 2026,
       "released": "2026-09-23",
@@ -1351,73 +1308,30 @@
       "posterPath": "/pkDKSTElSxp1lDksHElwlrnRQcf.jpg"
     },
     {
-      "rank": 62,
-      "title": "The Mandalorian and Grogu",
+      "rank": 60,
+      "title": "Mutiny",
       "year": 2026,
-      "released": "2026-05-20",
+      "released": "2026-08-19",
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 7.426,
-      "votes": 2076,
-      "popularity": 27.0309,
+      "rating": 7.548,
+      "votes": 1173,
+      "popularity": 34.3692,
       "score": null,
       "ids": {
         "trakt": null,
         "slug": null,
         "imdb": null,
-        "tmdb": 1228710
+        "tmdb": 1288445
       },
       "aliases": [
-        "Star Wars: The Mandalorian and Grogu"
+        "Mutiny - Inverti la rotta"
       ],
-      "posterPath": "/uwMKWjcNID0D9jjplsjkQS2OrB4.jpg"
+      "posterPath": "/pu2VxGlpGwffOx292w18b1tv96j.jpg"
     },
     {
-      "rank": 63,
-      "title": "Ghost Soldier",
-      "year": 2026,
-      "released": "2026-11-04",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 8.59,
-      "votes": 50,
-      "popularity": 66.912,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1562642
-      },
-      "aliases": [
-        "Soldato fantasma"
-      ],
-      "posterPath": "/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg"
-    },
-    {
-      "rank": 64,
-      "title": "Guarding Stars",
-      "year": 2026,
-      "released": "2026-11-18",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 6.681,
-      "votes": 221,
-      "popularity": 50.3781,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1551025
-      },
-      "posterPath": "/5bsXFYXOlbzHBpl9mPaxmOPIQJ9.jpg"
-    },
-    {
-      "rank": 65,
+      "rank": 61,
       "title": "Spider-Man: Beyond the Spider-Verse",
       "year": 2027,
       "released": "2027-06-16",
@@ -1437,156 +1351,7 @@
       "posterPath": "/vhmHrWUrUKoctCwXhYTJzLGy0t9.jpg"
     },
     {
-      "rank": 66,
-      "title": "Man of War",
-      "year": 2026,
-      "released": "2026-07-03",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 6.5,
-      "votes": 48,
-      "popularity": 9.3037,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1705729
-      },
-      "posterPath": "/vt0RqHlqfUzeiBEVQvp43yY2076.jpg"
-    },
-    {
-      "rank": 67,
-      "title": "Dasher",
-      "year": 2026,
-      "released": "2026-11-27",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 5.8,
-      "votes": 6,
-      "popularity": 14.9403,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1817736
-      },
-      "aliases": [
-        "Fulmine, una renna speciale"
-      ],
-      "posterPath": "/c2Pr9BIfRkzAbjeTJlkCMJvqhfK.jpg"
-    },
-    {
-      "rank": 68,
-      "title": "Toy Story 5",
-      "year": 2026,
-      "released": "2026-06-17",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 8.225,
-      "votes": 2961,
-      "popularity": 38.0621,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1084244
-      },
-      "posterPath": "/sfQtVlIHljToOwYjhe21KPGzZWK.jpg"
-    },
-    {
-      "rank": 69,
-      "title": "The Cat in the Hat",
-      "year": 2026,
-      "released": "2026-10-31",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 7.415,
-      "votes": 41,
-      "popularity": 28.0838,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1117898
-      },
-      "aliases": [
-        "Il gatto col cappello"
-      ],
-      "posterPath": "/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg"
-    },
-    {
-      "rank": 70,
-      "title": "Artificial",
-      "year": 2026,
-      "released": "2026-12-25",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 0.0,
-      "votes": null,
-      "popularity": 12.8063,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1492198
-      },
-      "posterPath": "/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg"
-    },
-    {
-      "rank": 71,
-      "title": "Ghosts: The Possession of Button House",
-      "year": 2026,
-      "released": "2026-10-23",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 7.2,
-      "votes": 37,
-      "popularity": 11.7095,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1643567
-      },
-      "posterPath": "/2gpk2qdgMGCvju44Lp04rTBT86G.jpg"
-    },
-    {
-      "rank": 72,
-      "title": "Fraggle Rock: A Holiday Gift",
-      "year": 2026,
-      "released": "2026-12-03",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 10.0,
-      "votes": 1,
-      "popularity": 11.6629,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1801852
-      },
-      "aliases": [
-        "Fraggle Rock: Un regalo per le feste"
-      ],
-      "posterPath": "/5u4JvPjA7Uv4ArGtVQ5XiOGBAoq.jpg"
-    },
-    {
-      "rank": 73,
+      "rank": 62,
       "title": "Mickey's Home Alone",
       "year": 2026,
       "released": "2026-11-26",
@@ -1609,30 +1374,93 @@
       "posterPath": "/tqep7mO0VRatflWDmYLTh8iYawy.jpg"
     },
     {
-      "rank": 74,
-      "title": "The Debut",
+      "rank": 63,
+      "title": "Insidious: Out of the Further",
       "year": 2026,
-      "released": "2026-12-10",
+      "released": "2026-08-19",
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 6.5,
-      "votes": 2,
-      "popularity": 12.6382,
+      "rating": 7.629,
+      "votes": 1148,
+      "popularity": 26.301,
       "score": null,
       "ids": {
         "trakt": null,
         "slug": null,
         "imdb": null,
-        "tmdb": 1391239
+        "tmdb": 1291595
       },
       "aliases": [
-        "The Debut - La grande occasione"
+        "Insidious - Fuori dall’Altrove"
       ],
-      "posterPath": "/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg"
+      "posterPath": "/4tTrW9dXCByS5wt2pXVWb58zNjz.jpg"
     },
     {
-      "rank": 75,
+      "rank": 64,
+      "title": "The Cat in the Hat",
+      "year": 2026,
+      "released": "2026-10-31",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 7.415,
+      "votes": 41,
+      "popularity": 28.0838,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1117898
+      },
+      "aliases": [
+        "Il gatto col cappello"
+      ],
+      "posterPath": "/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg"
+    },
+    {
+      "rank": 65,
+      "title": "Artificial",
+      "year": 2026,
+      "released": "2026-12-25",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 0.0,
+      "votes": null,
+      "popularity": 12.8063,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1492198
+      },
+      "posterPath": "/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg"
+    },
+    {
+      "rank": 66,
+      "title": "Secrets",
+      "year": 2026,
+      "released": "2026-11-29",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 5.5,
+      "votes": 7,
+      "popularity": 24.667,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1616675
+      },
+      "posterPath": "/pyfRUmKa0m74Te86Cem5tJk1GM6.jpg"
+    },
+    {
+      "rank": 67,
       "title": "The End of Oak Street",
       "year": 2026,
       "released": "2026-08-12",
@@ -1655,47 +1483,113 @@
       "posterPath": "/7DmtuAK5gYGlMFA45Oxkl1bEpIC.jpg"
     },
     {
-      "rank": 76,
-      "title": "Fatherland",
+      "rank": 68,
+      "title": "Fraggle Rock: A Holiday Gift",
       "year": 2026,
-      "released": "2026-06-19",
+      "released": "2026-12-03",
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 6.995,
-      "votes": 97,
-      "popularity": 13.1463,
+      "rating": 10.0,
+      "votes": 1,
+      "popularity": 11.6629,
       "score": null,
       "ids": {
         "trakt": null,
         "slug": null,
         "imdb": null,
-        "tmdb": 1437696
+        "tmdb": 1801852
       },
-      "posterPath": "/oNejN1l69nBF8LdQwy5FkAQZT44.jpg"
+      "aliases": [
+        "Fraggle Rock: Un regalo per le feste"
+      ],
+      "posterPath": "/5u4JvPjA7Uv4ArGtVQ5XiOGBAoq.jpg"
     },
     {
-      "rank": 77,
-      "title": "Moana",
+      "rank": 69,
+      "title": "Dasher",
       "year": 2026,
-      "released": "2026-07-08",
+      "released": "2026-11-27",
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 7.4,
-      "votes": 1113,
-      "popularity": 24.0601,
+      "rating": 5.8,
+      "votes": 6,
+      "popularity": 14.9403,
       "score": null,
       "ids": {
         "trakt": null,
         "slug": null,
         "imdb": null,
-        "tmdb": 1108427
+        "tmdb": 1817736
       },
-      "posterPath": "/gaet1xQ2nxrG0V1Ep9T20ZMNEIC.jpg"
+      "aliases": [
+        "Fulmine, una renna speciale"
+      ],
+      "posterPath": "/c2Pr9BIfRkzAbjeTJlkCMJvqhfK.jpg"
     },
     {
-      "rank": 78,
+      "rank": 70,
+      "title": "Man of War",
+      "year": 2026,
+      "released": "2026-07-03",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 6.5,
+      "votes": 48,
+      "popularity": 9.3037,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1705729
+      },
+      "posterPath": "/vt0RqHlqfUzeiBEVQvp43yY2076.jpg"
+    },
+    {
+      "rank": 71,
+      "title": "The Cycle",
+      "year": 2026,
+      "released": "2026-09-24",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 6.76,
+      "votes": 192,
+      "popularity": 9.8527,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1290418
+      },
+      "posterPath": "/n5gSNf55KWfDc9hqP4H1KCCSutE.jpg"
+    },
+    {
+      "rank": 72,
+      "title": "Ghosts: The Possession of Button House",
+      "year": 2026,
+      "released": "2026-10-23",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 7.2,
+      "votes": 37,
+      "popularity": 11.7095,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1643567
+      },
+      "posterPath": "/2gpk2qdgMGCvju44Lp04rTBT86G.jpg"
+    },
+    {
+      "rank": 73,
       "title": "Fall 2: Deadpoint",
       "year": 2026,
       "released": "2026-09-01",
@@ -1715,47 +1609,70 @@
       "posterPath": "/fgSm5ylwiXbIHn8UbUXDjk9RRu4.jpg"
     },
     {
-      "rank": 79,
-      "title": "The Beast",
+      "rank": 74,
+      "title": "Michael",
       "year": 2026,
-      "released": "2026-10-08",
+      "released": "2026-04-22",
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 5.4,
-      "votes": 73,
-      "popularity": 19.086,
+      "rating": 8.553,
+      "votes": 4845,
+      "popularity": 31.978,
       "score": null,
       "ids": {
         "trakt": null,
         "slug": null,
         "imdb": null,
-        "tmdb": 1185344
+        "tmdb": 936075
       },
-      "posterPath": "/ocg5JfJP19fodcv5uQUApkmZMdI.jpg"
+      "posterPath": "/dueFqKLvjftnELZaGYwY7xinfaI.jpg"
     },
     {
-      "rank": 80,
-      "title": "Disclosure Day",
+      "rank": 75,
+      "title": "Ghost Soldier",
       "year": 2026,
-      "released": "2026-06-10",
+      "released": "2026-11-04",
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 7.394,
-      "votes": 4141,
-      "popularity": 30.8397,
+      "rating": 8.6,
+      "votes": 50,
+      "popularity": 66.912,
       "score": null,
       "ids": {
         "trakt": null,
         "slug": null,
         "imdb": null,
-        "tmdb": 1275779
+        "tmdb": 1562642
       },
-      "posterPath": "/AnJ8IQJI23hNpYXVNaythu061Ru.jpg"
+      "aliases": [
+        "Soldato fantasma"
+      ],
+      "posterPath": "/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg"
     },
     {
-      "rank": 81,
+      "rank": 76,
+      "title": "Guarding Stars",
+      "year": 2026,
+      "released": "2026-11-18",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 6.681,
+      "votes": 221,
+      "popularity": 50.3781,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1551025
+      },
+      "posterPath": "/5bsXFYXOlbzHBpl9mPaxmOPIQJ9.jpg"
+    },
+    {
+      "rank": 77,
       "title": "Paper Tiger",
       "year": 2026,
       "released": "2026-11-13",
@@ -1775,7 +1692,153 @@
       "posterPath": "/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg"
     },
     {
+      "rank": 78,
+      "title": "The Debut",
+      "year": 2026,
+      "released": "2026-12-10",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 6.5,
+      "votes": 2,
+      "popularity": 12.6382,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1391239
+      },
+      "aliases": [
+        "The Debut - La grande occasione"
+      ],
+      "posterPath": "/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg"
+    },
+    {
+      "rank": 79,
+      "title": "Disclosure Day",
+      "year": 2026,
+      "released": "2026-06-10",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 7.394,
+      "votes": 4142,
+      "popularity": 30.8397,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1275779
+      },
+      "posterPath": "/AnJ8IQJI23hNpYXVNaythu061Ru.jpg"
+    },
+    {
+      "rank": 80,
+      "title": "The Beast",
+      "year": 2026,
+      "released": "2026-10-08",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 5.39,
+      "votes": 74,
+      "popularity": 19.086,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1185344
+      },
+      "posterPath": "/ocg5JfJP19fodcv5uQUApkmZMdI.jpg"
+    },
+    {
+      "rank": 81,
+      "title": "Fatherland",
+      "year": 2026,
+      "released": "2026-06-19",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 7.005,
+      "votes": 98,
+      "popularity": 13.1463,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1437696
+      },
+      "posterPath": "/oNejN1l69nBF8LdQwy5FkAQZT44.jpg"
+    },
+    {
       "rank": 82,
+      "title": "Moana",
+      "year": 2026,
+      "released": "2026-07-08",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 7.404,
+      "votes": 1114,
+      "popularity": 24.0601,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1108427
+      },
+      "aliases": [
+        "Oceania"
+      ],
+      "posterPath": "/gaet1xQ2nxrG0V1Ep9T20ZMNEIC.jpg"
+    },
+    {
+      "rank": 83,
+      "title": "Supergirl",
+      "year": 2026,
+      "released": "2026-06-24",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 6.621,
+      "votes": 2804,
+      "popularity": 22.544,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1081003
+      },
+      "posterPath": "/uhzRnTW4DM13UQBvZP3eVNzQTuz.jpg"
+    },
+    {
+      "rank": 84,
+      "title": "DreamQuil",
+      "year": 2026,
+      "released": "2026-10-16",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 5.7,
+      "votes": 6,
+      "popularity": 10.7366,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1125627
+      },
+      "posterPath": "/jiTZ0Ti3p7jfI80h6ppGSdqIuBt.jpg"
+    },
+    {
+      "rank": 85,
       "title": "Avatar: Fire and Ash",
       "year": 2025,
       "released": "2025-12-17",
@@ -1783,7 +1846,7 @@
       "watchers": null,
       "plays": null,
       "rating": 7.635,
-      "votes": 4779,
+      "votes": 4780,
       "popularity": 31.4293,
       "score": null,
       "ids": {
@@ -1798,15 +1861,75 @@
       "posterPath": "/bRBeSHfGHwkEpImlhxPmOcUsaeg.jpg"
     },
     {
-      "rank": 83,
+      "rank": 86,
+      "title": "Buddy",
+      "year": 2026,
+      "released": "2026-08-27",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 6.674,
+      "votes": 344,
+      "popularity": 27.2581,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1514026
+      },
+      "posterPath": "/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg"
+    },
+    {
+      "rank": 87,
+      "title": "The Night Driver",
+      "year": 2026,
+      "released": "2026-10-06",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 7.958,
+      "votes": 12,
+      "popularity": 15.8495,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1547905
+      },
+      "posterPath": "/56zHwAljfyon2gQk2q1Ha3p8LsT.jpg"
+    },
+    {
+      "rank": 88,
+      "title": "Thunderbolts*",
+      "year": 2025,
+      "released": "2025-04-30",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 7.288,
+      "votes": 4404,
+      "popularity": 33.3258,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 986056
+      },
+      "posterPath": "/hqcexYHbiTBfDIdDWxrxPtVndBX.jpg"
+    },
+    {
+      "rank": 89,
       "title": "Ramayana: Rise of a Legend",
       "year": 2026,
       "released": "2026-11-05",
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 7.451,
-      "votes": 82,
+      "rating": 7.47,
+      "votes": 83,
       "popularity": 53.7845,
       "score": null,
       "ids": {
@@ -1822,7 +1945,27 @@
       "posterPath": "/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg"
     },
     {
-      "rank": 84,
+      "rank": 90,
+      "title": "Elsinore",
+      "year": 2026,
+      "released": "2026-11-20",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 8.0,
+      "votes": 5,
+      "popularity": 10.1014,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1599230
+      },
+      "posterPath": "/kohUtEueIVyDXC30MaOdi36aAwn.jpg"
+    },
+    {
+      "rank": 91,
       "title": "Verity",
       "year": 2026,
       "released": "2026-09-30",
@@ -1842,7 +1985,7 @@
       "posterPath": "/rmaNMA1seHqpjtnYKzyynFAr1g8.jpg"
     },
     {
-      "rank": 85,
+      "rank": 92,
       "title": "Panic Carefully",
       "year": 2026,
       "released": "2026-12-08",
@@ -1865,7 +2008,54 @@
       "posterPath": "/lDUakE6o8tIjWfuu7QkqGGZNBi4.jpg"
     },
     {
-      "rank": 86,
+      "rank": 93,
+      "title": "14TH",
+      "year": 2026,
+      "released": "2026-11-27",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 5.1,
+      "votes": 5,
+      "popularity": 8.8098,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1732479
+      },
+      "aliases": [
+        "XIV emendamento"
+      ],
+      "posterPath": "/r40Ez6NORhNfjzcnsbpb1xDycuF.jpg"
+    },
+    {
+      "rank": 94,
+      "title": "The Fantastic 4: First Steps",
+      "year": 2025,
+      "released": "2025-07-23",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 6.921,
+      "votes": 4260,
+      "popularity": 38.2745,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 617126
+      },
+      "aliases": [
+        "I Fantastici 4 - Gli inizi",
+        "I Fantastici Quattro - Gli inizi"
+      ],
+      "posterPath": "/nf5qaSEvyYSNeFH0YhSs5EsBLX9.jpg"
+    },
+    {
+      "rank": 95,
       "title": "Maatrubhumi:  May War Rest in Peace",
       "year": 2026,
       "released": "2026-12-04",
@@ -1888,27 +2078,7 @@
       "posterPath": "/si4RdbdCGZSy39N2EzN8dabszim.jpg"
     },
     {
-      "rank": 87,
-      "title": "Michael",
-      "year": 2026,
-      "released": "2026-04-22",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 8.553,
-      "votes": 4845,
-      "popularity": 31.978,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 936075
-      },
-      "posterPath": "/dueFqKLvjftnELZaGYwY7xinfaI.jpg"
-    },
-    {
-      "rank": 88,
+      "rank": 96,
       "title": "Sense and Sensibility",
       "year": 2026,
       "released": "2026-09-23",
@@ -1925,243 +2095,30 @@
         "imdb": null,
         "tmdb": 1503762
       },
-      "aliases": [
-        "Ragione e sentimento"
-      ],
       "posterPath": "/ySkfsMQxSVokn5zYavQByFDrzsy.jpg"
     },
     {
-      "rank": 89,
-      "title": "The Night Driver",
-      "year": 2026,
-      "released": "2026-10-06",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 7.958,
-      "votes": 12,
-      "popularity": 15.8495,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1547905
-      },
-      "posterPath": "/56zHwAljfyon2gQk2q1Ha3p8LsT.jpg"
-    },
-    {
-      "rank": 90,
-      "title": "Runner",
-      "year": 2026,
-      "released": "2026-09-07",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 8.103,
-      "votes": 920,
-      "popularity": 22.0086,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1377237
-      },
-      "aliases": [
-        "The Rush - Corsa contro il tempo"
-      ],
-      "posterPath": "/vJk2TW1QZAmBiD7oj9ZF9EPTYY1.jpg"
-    },
-    {
-      "rank": 91,
-      "title": "Crawlers",
-      "year": 2026,
-      "released": "2026-09-24",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 6.139,
-      "votes": 72,
-      "popularity": 9.3952,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1376400
-      },
-      "aliases": [
-        "Arachnid - Ragnatela letale"
-      ],
-      "posterPath": "/lNXeEpg4yLSRwXwOeR5lbPgwbqL.jpg"
-    },
-    {
-      "rank": 92,
-      "title": "DreamQuil",
-      "year": 2026,
-      "released": "2026-10-16",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 5.7,
-      "votes": 6,
-      "popularity": 10.7366,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1125627
-      },
-      "posterPath": "/jiTZ0Ti3p7jfI80h6ppGSdqIuBt.jpg"
-    },
-    {
-      "rank": 93,
-      "title": "Supergirl",
-      "year": 2026,
-      "released": "2026-06-24",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 6.621,
-      "votes": 2803,
-      "popularity": 22.544,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1081003
-      },
-      "posterPath": "/uhzRnTW4DM13UQBvZP3eVNzQTuz.jpg"
-    },
-    {
-      "rank": 94,
-      "title": "The Fantastic 4: First Steps",
-      "year": 2025,
-      "released": "2025-07-23",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 6.921,
-      "votes": 4259,
-      "popularity": 38.2745,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 617126
-      },
-      "aliases": [
-        "I Fantastici 4 - Gli inizi",
-        "I Fantastici Quattro - Gli inizi"
-      ],
-      "posterPath": "/nf5qaSEvyYSNeFH0YhSs5EsBLX9.jpg"
-    },
-    {
-      "rank": 95,
-      "title": "Just Play Dead",
-      "year": 2026,
-      "released": "2026-08-28",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 5.728,
-      "votes": 81,
-      "popularity": 7.7702,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1480574
-      },
-      "posterPath": "/e0WaDBrrBAMcq2stAXCR7rXEsiw.jpg"
-    },
-    {
-      "rank": 96,
-      "title": "Thunderbolts*",
-      "year": 2025,
-      "released": "2025-04-30",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 7.288,
-      "votes": 4402,
-      "popularity": 33.3258,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 986056
-      },
-      "posterPath": "/hqcexYHbiTBfDIdDWxrxPtVndBX.jpg"
-    },
-    {
       "rank": 97,
-      "title": "14TH",
+      "title": "The Drama",
       "year": 2026,
-      "released": "2026-11-27",
+      "released": "2026-04-01",
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 4.625,
-      "votes": 4,
-      "popularity": 8.8098,
+      "rating": 6.913,
+      "votes": 2161,
+      "popularity": 15.6509,
       "score": null,
       "ids": {
         "trakt": null,
         "slug": null,
         "imdb": null,
-        "tmdb": 1732479
+        "tmdb": 1325734
       },
-      "posterPath": "/r40Ez6NORhNfjzcnsbpb1xDycuF.jpg"
+      "posterPath": "/rnIOUhzwJDfgQakx8EjoNyItKgs.jpg"
     },
     {
       "rank": 98,
-      "title": "The Take",
-      "year": 2027,
-      "released": "2027-01-15",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 0.0,
-      "votes": null,
-      "popularity": 10.5733,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 701244
-      },
-      "posterPath": "/vxmYx1ehoLIf6E8KiY3xlXTezce.jpg"
-    },
-    {
-      "rank": 99,
-      "title": "Buddy",
-      "year": 2026,
-      "released": "2026-08-27",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 6.674,
-      "votes": 344,
-      "popularity": 27.2581,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1514026
-      },
-      "posterPath": "/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg"
-    },
-    {
-      "rank": 100,
       "title": "Zero A.D.: The Birth of Christ",
       "year": 2026,
       "released": "2026-12-03",
@@ -2179,6 +2136,49 @@
         "tmdb": 1408207
       },
       "posterPath": "/dUeEofJFpp04OjRr2hatZGCFrlR.jpg"
+    },
+    {
+      "rank": 99,
+      "title": "Just Play Dead",
+      "year": 2026,
+      "released": "2026-08-28",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 5.683,
+      "votes": 82,
+      "popularity": 7.7702,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1480574
+      },
+      "posterPath": "/e0WaDBrrBAMcq2stAXCR7rXEsiw.jpg"
+    },
+    {
+      "rank": 100,
+      "title": "Never Surrender",
+      "year": 2026,
+      "released": "2026-11-11",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 6.9,
+      "votes": 96,
+      "popularity": 25.057,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1616687
+      },
+      "aliases": [
+        "Serangan Balik"
+      ],
+      "posterPath": "/hKROmLddpzpjkxKKVFYFRAOXX1b.jpg"
     }
   ]
 }
