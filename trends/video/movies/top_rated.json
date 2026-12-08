@@ -15,7 +15,7 @@
   },
   "mediaType": "movie",
   "section": "top_rated",
-  "generatedAt": "2026-12-08T18:53:02Z",
+  "generatedAt": "2026-12-08T22:06:38Z",
   "sourceUpdatedAt": null,
   "ttlSeconds": 86400,
   "itemCount": 100,
@@ -29,7 +29,7 @@
       "watchers": null,
       "plays": null,
       "rating": 9.056,
-      "votes": 525,
+      "votes": 526,
       "popularity": 20.649,
       "score": null,
       "ids": {
@@ -48,8 +48,8 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 8.928,
-      "votes": 1508,
+      "rating": 8.926,
+      "votes": 1509,
       "popularity": 35.7263,
       "score": null,
       "ids": {
@@ -72,7 +72,7 @@
       "watchers": null,
       "plays": null,
       "rating": 8.811,
-      "votes": 2342,
+      "votes": 2343,
       "popularity": 23.5044,
       "score": null,
       "ids": {
@@ -95,7 +95,7 @@
       "watchers": null,
       "plays": null,
       "rating": 8.795,
-      "votes": 2423,
+      "votes": 2424,
       "popularity": 27.8477,
       "score": null,
       "ids": {
@@ -188,7 +188,7 @@
       "watchers": null,
       "plays": null,
       "rating": 8.69,
-      "votes": 24132,
+      "votes": 24134,
       "popularity": 50.5262,
       "score": null,
       "ids": {
@@ -210,8 +210,8 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 8.6,
-      "votes": 9193,
+      "rating": 8.606,
+      "votes": 9197,
       "popularity": 70.9023,
       "score": null,
       "ids": {
@@ -234,7 +234,7 @@
       "watchers": null,
       "plays": null,
       "rating": 8.58,
-      "votes": 10689,
+      "votes": 10691,
       "popularity": 27.0472,
       "score": null,
       "ids": {
@@ -280,7 +280,7 @@
       "watchers": null,
       "plays": null,
       "rating": 8.571,
-      "votes": 18294,
+      "votes": 18295,
       "popularity": 30.1629,
       "score": null,
       "ids": {
@@ -319,8 +319,8 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 8.55,
-      "votes": 1358,
+      "rating": 8.552,
+      "votes": 1360,
       "popularity": 29.3184,
       "score": null,
       "ids": {
@@ -344,7 +344,7 @@
       "watchers": null,
       "plays": null,
       "rating": 8.55,
-      "votes": 4859,
+      "votes": 4861,
       "popularity": 32.4037,
       "score": null,
       "ids": {
@@ -363,8 +363,8 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 8.541,
-      "votes": 37601,
+      "rating": 8.542,
+      "votes": 37605,
       "popularity": 55.4547,
       "score": null,
       "ids": {
@@ -387,7 +387,7 @@
       "watchers": null,
       "plays": null,
       "rating": 8.5,
-      "votes": 19361,
+      "votes": 19363,
       "popularity": 48.4561,
       "score": null,
       "ids": {
@@ -434,7 +434,7 @@
       "watchers": null,
       "plays": null,
       "rating": 8.509,
-      "votes": 28003,
+      "votes": 28006,
       "popularity": 44.1045,
       "score": null,
       "ids": {
@@ -457,7 +457,7 @@
       "watchers": null,
       "plays": null,
       "rating": 8.504,
-      "votes": 20267,
+      "votes": 20268,
       "popularity": 40.2412,
       "score": null,
       "ids": {
@@ -1809,10 +1809,36 @@
         "imdb": null,
         "tmdb": 1585
       },
+      "aliases": [
+        "La vita è meravigliosa"
+      ],
       "posterPath": "/bSqt9rhDZx1Q7UZ86dBPKdNomp2.jpg"
     },
     {
       "rank": 81,
+      "title": "The Great Dictator",
+      "year": 1940,
+      "released": "1940-10-15",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 8.28,
+      "votes": 3909,
+      "popularity": 7.681,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 914
+      },
+      "aliases": [
+        "Il grande dittatore"
+      ],
+      "posterPath": "/nhMXB8GTdswYMCL9nepDZymJCOr.jpg"
+    },
+    {
+      "rank": 82,
       "title": "The Intouchables",
       "year": 2011,
       "released": "2011-11-02",
@@ -1820,7 +1846,7 @@
       "watchers": null,
       "plays": null,
       "rating": 8.275,
-      "votes": 19173,
+      "votes": 19175,
       "popularity": 22.0452,
       "score": null,
       "ids": {
@@ -1836,7 +1862,7 @@
       "posterPath": "/1QU7HKgsQbGpzsJbJK4pAVQV9F5.jpg"
     },
     {
-      "rank": 82,
+      "rank": 83,
       "title": "We All Loved Each Other So Much",
       "year": 1974,
       "released": "1974-12-21",
@@ -1859,7 +1885,7 @@
       "posterPath": "/zGGWYpiKNwjpKxelPxOMqJnUgDs.jpg"
     },
     {
-      "rank": 83,
+      "rank": 84,
       "title": "Sunset Boulevard",
       "year": 1950,
       "released": "1950-08-10",
@@ -1880,29 +1906,6 @@
         "Viale del tramonto"
       ],
       "posterPath": "/zt8aQ6ksqK6p1AopC5zVTDS9pKT.jpg"
-    },
-    {
-      "rank": 84,
-      "title": "The Matrix",
-      "year": 1999,
-      "released": "1999-03-31",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 8.266,
-      "votes": 29459,
-      "popularity": 45.9823,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 603
-      },
-      "aliases": [
-        "Matrix"
-      ],
-      "posterPath": "/dXNAPwY7VrqMAo51EKhhCJfaGb5.jpg"
     },
     {
       "rank": 85,
@@ -1930,6 +1933,29 @@
     },
     {
       "rank": 86,
+      "title": "The Matrix",
+      "year": 1999,
+      "released": "1999-03-31",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 8.266,
+      "votes": 29462,
+      "popularity": 45.9823,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 603
+      },
+      "aliases": [
+        "Matrix"
+      ],
+      "posterPath": "/dXNAPwY7VrqMAo51EKhhCJfaGb5.jpg"
+    },
+    {
+      "rank": 87,
       "title": "Counterattack",
       "year": 2025,
       "released": "2025-02-27",
@@ -1951,29 +1977,6 @@
         "Contraataque"
       ],
       "posterPath": "/kxnFdLJhi37ZVFDCL1ka0yeQVU5.jpg"
-    },
-    {
-      "rank": 87,
-      "title": "Voicemails for Isabelle",
-      "year": 2026,
-      "released": "2026-06-20",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 8.26,
-      "votes": 1082,
-      "popularity": 9.9176,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 614945
-      },
-      "aliases": [
-        "Messaggi per Isabelle"
-      ],
-      "posterPath": "/canZTWSxACSnAluir3dCtMxKpA1.jpg"
     },
     {
       "rank": 88,
@@ -2023,6 +2026,29 @@
     },
     {
       "rank": 90,
+      "title": "Voicemails for Isabelle",
+      "year": 2026,
+      "released": "2026-06-20",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 8.26,
+      "votes": 1082,
+      "popularity": 9.9176,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 614945
+      },
+      "aliases": [
+        "Messaggi per Isabelle"
+      ],
+      "posterPath": "/canZTWSxACSnAluir3dCtMxKpA1.jpg"
+    },
+    {
+      "rank": 91,
       "title": "Once Upon a Time in the West",
       "year": 1968,
       "released": "1968-12-21",
@@ -2045,7 +2071,7 @@
       "posterPath": "/qbYgqOczabWNn2XKwgMtVrntD6P.jpg"
     },
     {
-      "rank": 91,
+      "rank": 92,
       "title": "I Want to Eat Your Pancreas",
       "year": 2018,
       "released": "2018-09-01",
@@ -2069,7 +2095,7 @@
       "posterPath": "/qpV8kvRfAntV7D4aOOsLIz7OdPc.jpg"
     },
     {
-      "rank": 92,
+      "rank": 93,
       "title": "Apocalypse Now",
       "year": 1979,
       "released": "1979-05-19",
@@ -2089,7 +2115,7 @@
       "posterPath": "/gQB8Y5RCMkv2zwzFHbUJX3kAhvA.jpg"
     },
     {
-      "rank": 93,
+      "rank": 94,
       "title": "Neon Genesis Evangelion: The End of Evangelion",
       "year": 1997,
       "released": "1997-07-19",
@@ -2097,7 +2123,7 @@
       "watchers": null,
       "plays": null,
       "rating": 8.254,
-      "votes": 2026,
+      "votes": 2027,
       "popularity": 11.1941,
       "score": null,
       "ids": {
@@ -2112,7 +2138,7 @@
       "posterPath": "/j6G24dqI4WgUtChhWjfnI4lnmiK.jpg"
     },
     {
-      "rank": 94,
+      "rank": 95,
       "title": "Paths of Glory",
       "year": 1957,
       "released": "1957-10-25",
@@ -2135,7 +2161,7 @@
       "posterPath": "/hGg1UCQSHlXfv2HI9bDHT2OQBam.jpg"
     },
     {
-      "rank": 95,
+      "rank": 96,
       "title": "To Live",
       "year": 1994,
       "released": "1994-05-18",
@@ -2159,7 +2185,7 @@
       "posterPath": "/bv0qREWTw8TPAtgt22ELp1UlKVl.jpg"
     },
     {
-      "rank": 96,
+      "rank": 97,
       "title": "The Lion King",
       "year": 1994,
       "released": "1994-06-15",
@@ -2167,7 +2193,7 @@
       "watchers": null,
       "plays": null,
       "rating": 8.25,
-      "votes": 20528,
+      "votes": 20529,
       "popularity": 30.7606,
       "score": null,
       "ids": {
@@ -2182,7 +2208,7 @@
       "posterPath": "/sKCr78MXSLixwmZ8DyJLrpMsd15.jpg"
     },
     {
-      "rank": 97,
+      "rank": 98,
       "title": "Once Upon a Studio",
       "year": 2023,
       "released": "2023-09-24",
@@ -2202,7 +2228,7 @@
       "posterPath": "/aiy3G1cYWV3LgKZHY6a3jL8bjYL.jpg"
     },
     {
-      "rank": 98,
+      "rank": 99,
       "title": "Miracle in Cell No. 7",
       "year": 2019,
       "released": "2019-10-10",
@@ -2225,7 +2251,7 @@
       "posterPath": "/bOth4QmNyEkalwahfPCfiXjNh1r.jpg"
     },
     {
-      "rank": 99,
+      "rank": 100,
       "title": "Avengers: Endgame",
       "year": 2019,
       "released": "2019-04-24",
@@ -2233,7 +2259,7 @@
       "watchers": null,
       "plays": null,
       "rating": 8.2,
-      "votes": 29645,
+      "votes": 29648,
       "popularity": 48.8361,
       "score": null,
       "ids": {
@@ -2243,26 +2269,6 @@
         "tmdb": 299534
       },
       "posterPath": "/jtDv3lCnST0fZRvdYFwR5CVwK2x.jpg"
-    },
-    {
-      "rank": 100,
-      "title": "Avengers: Infinity War",
-      "year": 2018,
-      "released": "2018-04-25",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 8.246,
-      "votes": 33587,
-      "popularity": 49.5081,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 299536
-      },
-      "posterPath": "/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg"
     }
   ]
 }
