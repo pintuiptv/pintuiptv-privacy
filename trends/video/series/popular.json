@@ -15,7 +15,7 @@
   },
   "mediaType": "show",
   "section": "popular",
-  "generatedAt": "2026-12-11T08:14:21Z",
+  "generatedAt": "2026-12-11T10:34:16Z",
   "sourceUpdatedAt": null,
   "ttlSeconds": 43200,
   "itemCount": 100,
@@ -29,7 +29,7 @@
       "watchers": null,
       "plays": null,
       "rating": 7.96,
-      "votes": 4441,
+      "votes": 4442,
       "popularity": 2097.2695,
       "score": null,
       "ids": {
@@ -45,6 +45,29 @@
     },
     {
       "rank": 2,
+      "title": "The Simpsons",
+      "year": 1989,
+      "released": null,
+      "firstAired": "1989-12-17",
+      "watchers": null,
+      "plays": null,
+      "rating": 8.031,
+      "votes": 11239,
+      "popularity": 684.3162,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 456
+      },
+      "aliases": [
+        "I Simpson"
+      ],
+      "posterPath": "/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg"
+    },
+    {
+      "rank": 3,
       "title": "Watch What Happens Live with Andy Cohen",
       "year": 2009,
       "released": null,
@@ -64,29 +87,6 @@
       "posterPath": "/onSD9UXfJwrMXWhq7UY7hGF2S1h.jpg"
     },
     {
-      "rank": 3,
-      "title": "The Simpsons",
-      "year": 1989,
-      "released": null,
-      "firstAired": "1989-12-17",
-      "watchers": null,
-      "plays": null,
-      "rating": 8.031,
-      "votes": 11238,
-      "popularity": 684.3162,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 456
-      },
-      "aliases": [
-        "I Simpson"
-      ],
-      "posterPath": "/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg"
-    },
-    {
       "rank": 4,
       "title": "Running Man",
       "year": 2010,
@@ -94,8 +94,8 @@
       "firstAired": "2010-07-11",
       "watchers": null,
       "plays": null,
-      "rating": 8.148,
-      "votes": 229,
+      "rating": 8.121,
+      "votes": 231,
       "popularity": 786.4249,
       "score": null,
       "ids": {
@@ -198,7 +198,7 @@
       "watchers": null,
       "plays": null,
       "rating": 8.536,
-      "votes": 22277,
+      "votes": 22278,
       "popularity": 545.8793,
       "score": null,
       "ids": {
@@ -321,7 +321,7 @@
       "watchers": null,
       "plays": null,
       "rating": 8.076,
-      "votes": 18447,
+      "votes": 18448,
       "popularity": 499.3587,
       "score": null,
       "ids": {
@@ -400,7 +400,7 @@
       "firstAired": "2005-03-26",
       "watchers": null,
       "plays": null,
-      "rating": 7.637,
+      "rating": 7.6,
       "votes": 3542,
       "popularity": 255.4048,
       "score": null,
