@@ -15,7 +15,7 @@
   },
   "mediaType": "movie",
   "section": "popular",
-  "generatedAt": "2026-12-16T07:47:22Z",
+  "generatedAt": "2026-12-16T09:18:30Z",
   "sourceUpdatedAt": null,
   "ttlSeconds": 43200,
   "itemCount": 100,
@@ -2140,15 +2140,58 @@
     },
     {
       "rank": 98,
+      "title": "Shang-Chi and the Legend of the Ten Rings",
+      "year": 2021,
+      "released": "2021-09-01",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 7.47,
+      "votes": 11118,
+      "popularity": 31.5264,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 566525
+      },
+      "posterPath": "/9f2Q0U3IOsLgrI2HkvldwSABZy5.jpg"
+    },
+    {
+      "rank": 99,
+      "title": "Avatar: Fire and Ash",
+      "year": 2025,
+      "released": "2025-12-17",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 7.628,
+      "votes": 4835,
+      "popularity": 29.9869,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 83533
+      },
+      "aliases": [
+        "Avatar: Fuoco e cenere"
+      ],
+      "posterPath": "/bRBeSHfGHwkEpImlhxPmOcUsaeg.jpg"
+    },
+    {
+      "rank": 100,
       "title": "Wicker",
       "year": 2026,
       "released": "2026-01-21",
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 7.506,
-      "votes": 172,
-      "popularity": 31.5549,
+      "rating": 7.469,
+      "votes": 175,
+      "popularity": 29.938,
       "score": null,
       "ids": {
         "trakt": null,
@@ -2157,52 +2200,6 @@
         "tmdb": 1195803
       },
       "posterPath": "/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg"
-    },
-    {
-      "rank": 99,
-      "title": "Se7en",
-      "year": 1995,
-      "released": "1995-09-22",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 8.383,
-      "votes": 24449,
-      "popularity": 31.3503,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 807
-      },
-      "aliases": [
-        "Seven"
-      ],
-      "posterPath": "/191nKfP0ehp3uIvWqgPbFmI4lv9.jpg"
-    },
-    {
-      "rank": 100,
-      "title": "The Hunger Games: Catching Fire",
-      "year": 2013,
-      "released": "2013-11-15",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 7.43,
-      "votes": 19314,
-      "popularity": 31.3451,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 101299
-      },
-      "aliases": [
-        "Hunger Games: La ragazza di fuoco"
-      ],
-      "posterPath": "/vrQHDXjVmbYzadOXQ0UaObunoy2.jpg"
     }
   ]
 }
