@@ -15,22 +15,42 @@
   },
   "mediaType": "movie",
   "section": "popular",
-  "generatedAt": "2026-12-17T01:33:29Z",
+  "generatedAt": "2026-12-17T13:35:03Z",
   "sourceUpdatedAt": null,
   "ttlSeconds": 43200,
   "itemCount": 100,
   "items": [
     {
       "rank": 1,
+      "title": "Avengers: Doomsday",
+      "year": 2026,
+      "released": "2026-12-16",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 6.8,
+      "votes": 260,
+      "popularity": 1326.3147,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1003596
+      },
+      "posterPath": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg"
+    },
+    {
+      "rank": 2,
       "title": "Recep Ivedik 8 - Part 1: On Tab",
       "year": 2026,
       "released": "2026-12-11",
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 5.281,
+      "rating": 5.3,
       "votes": 16,
-      "popularity": 988.8029,
+      "popularity": 892.9818,
       "score": null,
       "ids": {
         "trakt": null,
@@ -44,26 +64,6 @@
       "posterPath": "/ceBi43r8lBssQ59hFqWxzN1tJ0s.jpg"
     },
     {
-      "rank": 2,
-      "title": "Avengers: Doomsday",
-      "year": 2026,
-      "released": "2026-12-16",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 6.912,
-      "votes": 188,
-      "popularity": 707.2722,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1003596
-      },
-      "posterPath": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg"
-    },
-    {
       "rank": 3,
       "title": "Dune: Part Three",
       "year": 2026,
@@ -71,9 +71,9 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 7.0,
-      "votes": 158,
-      "popularity": 313.0291,
+      "rating": 7.134,
+      "votes": 175,
+      "popularity": 358.3777,
       "score": null,
       "ids": {
         "trakt": null,
@@ -84,7 +84,7 @@
       "aliases": [
         "Dune - Parte tre"
       ],
-      "posterPath": "/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg"
+      "posterPath": "/glt0v4I89rMWstDNCaFXc5SNyO1.jpg"
     },
     {
       "rank": 4,
@@ -94,9 +94,9 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 8.4,
-      "votes": 7635,
-      "popularity": 203.7176,
+      "rating": 8.416,
+      "votes": 7640,
+      "popularity": 214.2501,
       "score": null,
       "ids": {
         "trakt": null,
@@ -114,9 +114,9 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 6.122,
-      "votes": 164,
-      "popularity": 191.029,
+      "rating": 6.1,
+      "votes": 165,
+      "popularity": 187.2454,
       "score": null,
       "ids": {
         "trakt": null,
@@ -128,35 +128,15 @@
     },
     {
       "rank": 6,
-      "title": "Clayface",
-      "year": 2026,
-      "released": "2026-10-19",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 7.714,
-      "votes": 1109,
-      "popularity": 190.823,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1400940
-      },
-      "posterPath": "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg"
-    },
-    {
-      "rank": 7,
       "title": "Proxies",
       "year": 2026,
       "released": "2026-12-11",
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 7.937,
-      "votes": 158,
-      "popularity": 160.3378,
+      "rating": 7.9,
+      "votes": 161,
+      "popularity": 180.9952,
       "score": null,
       "ids": {
         "trakt": null,
@@ -171,6 +151,26 @@
       "posterPath": "/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg"
     },
     {
+      "rank": 7,
+      "title": "Clayface",
+      "year": 2026,
+      "released": "2026-10-19",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 7.72,
+      "votes": 1118,
+      "popularity": 166.6677,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1400940
+      },
+      "posterPath": "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg"
+    },
+    {
       "rank": 8,
       "title": "The Hunger Games: Sunrise on the Reaping",
       "year": 2026,
@@ -178,9 +178,9 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 7.601,
-      "votes": 756,
-      "popularity": 156.8072,
+      "rating": 7.595,
+      "votes": 758,
+      "popularity": 151.2361,
       "score": null,
       "ids": {
         "trakt": null,
@@ -201,9 +201,9 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 8.0,
-      "votes": 6104,
-      "popularity": 154.6557,
+      "rating": 8.044,
+      "votes": 6106,
+      "popularity": 145.7406,
       "score": null,
       "ids": {
         "trakt": null,
@@ -225,8 +225,8 @@
       "watchers": null,
       "plays": null,
       "rating": 7.482,
-      "votes": 13344,
-      "popularity": 110.9563,
+      "votes": 13346,
+      "popularity": 112.065,
       "score": null,
       "ids": {
         "trakt": null,
@@ -241,29 +241,6 @@
     },
     {
       "rank": 11,
-      "title": "Operation Kabul",
-      "year": 2025,
-      "released": "2025-11-20",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 7.038,
-      "votes": 13,
-      "popularity": 105.257,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1481600
-      },
-      "aliases": [
-        "Sárkányok Kabul felett"
-      ],
-      "posterPath": "/p7OeCkNKNjaTvQud5YV1jdIqiwK.jpg"
-    },
-    {
-      "rank": 12,
       "title": "Dune: Part Two",
       "year": 2024,
       "released": "2024-02-27",
@@ -271,8 +248,8 @@
       "watchers": null,
       "plays": null,
       "rating": 8.143,
-      "votes": 9302,
-      "popularity": 100.9477,
+      "votes": 9306,
+      "popularity": 106.8797,
       "score": null,
       "ids": {
         "trakt": null,
@@ -286,16 +263,16 @@
       "posterPath": "/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "title": "Between 2 Families",
       "year": 2026,
       "released": "2026-12-03",
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 6.833,
-      "votes": 12,
-      "popularity": 97.9688,
+      "rating": 6.769,
+      "votes": 13,
+      "popularity": 81.2055,
       "score": null,
       "ids": {
         "trakt": null,
@@ -309,39 +286,16 @@
       "posterPath": "/IBJ6cot7bAAsq1TTnJmKMDffBT.jpg"
     },
     {
-      "rank": 14,
-      "title": "Wildwood",
-      "year": 2026,
-      "released": "2026-10-22",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 8.285,
-      "votes": 500,
-      "popularity": 97.3873,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 791523
-      },
-      "aliases": [
-        "Wildwood - I segreti del bosco proibito"
-      ],
-      "posterPath": "/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg"
-    },
-    {
-      "rank": 15,
+      "rank": 13,
       "title": "How to Rob a Bank",
       "year": 2026,
       "released": "2026-11-10",
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 6.727,
-      "votes": 242,
-      "popularity": 94.2111,
+      "rating": 6.731,
+      "votes": 245,
+      "popularity": 76.1376,
       "score": null,
       "ids": {
         "trakt": null,
@@ -355,6 +309,52 @@
       "posterPath": "/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg"
     },
     {
+      "rank": 14,
+      "title": "Operation Kabul",
+      "year": 2025,
+      "released": "2025-11-20",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 6.667,
+      "votes": 15,
+      "popularity": 90.6673,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1481600
+      },
+      "aliases": [
+        "Sárkányok Kabul felett"
+      ],
+      "posterPath": "/p7OeCkNKNjaTvQud5YV1jdIqiwK.jpg"
+    },
+    {
+      "rank": 15,
+      "title": "Wildwood",
+      "year": 2026,
+      "released": "2026-10-22",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 8.289,
+      "votes": 504,
+      "popularity": 87.2178,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 791523
+      },
+      "aliases": [
+        "Wildwood - I segreti del bosco proibito"
+      ],
+      "posterPath": "/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg"
+    },
+    {
       "rank": 16,
       "title": "Dune",
       "year": 2021,
@@ -362,9 +362,9 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 7.787,
-      "votes": 16297,
-      "popularity": 86.9919,
+      "rating": 7.788,
+      "votes": 16301,
+      "popularity": 93.7508,
       "score": null,
       "ids": {
         "trakt": null,
@@ -376,6 +376,29 @@
     },
     {
       "rank": 17,
+      "title": "I Play Rocky",
+      "year": 2026,
+      "released": "2026-11-06",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 8.219,
+      "votes": 183,
+      "popularity": 85.8964,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1286656
+      },
+      "aliases": [
+        "Rocky sono io"
+      ],
+      "posterPath": "/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg"
+    },
+    {
+      "rank": 18,
       "title": "War of the Worlds",
       "year": 2025,
       "released": "2025-07-29",
@@ -384,7 +407,7 @@
       "plays": null,
       "rating": 4.037,
       "votes": 1245,
-      "popularity": 81.7677,
+      "popularity": 81.3736,
       "score": null,
       "ids": {
         "trakt": null,
@@ -398,29 +421,6 @@
       "posterPath": "/yvirUYrva23IudARHn3mMGVxWqM.jpg"
     },
     {
-      "rank": 18,
-      "title": "The Man with the Bag",
-      "year": 2026,
-      "released": "2026-12-02",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 6.584,
-      "votes": 410,
-      "popularity": 81.1314,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1137888
-      },
-      "aliases": [
-        "Missione: salvare il Natale"
-      ],
-      "posterPath": "/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg"
-    },
-    {
       "rank": 19,
       "title": "Prasert",
       "year": 2026,
@@ -430,7 +430,7 @@
       "plays": null,
       "rating": 2.0,
       "votes": 1,
-      "popularity": 77.0692,
+      "popularity": 73.1731,
       "score": null,
       "ids": {
         "trakt": null,
@@ -451,9 +451,9 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 7.702,
-      "votes": 47,
-      "popularity": 74.6543,
+      "rating": 7.75,
+      "votes": 48,
+      "popularity": 63.8928,
       "score": null,
       "ids": {
         "trakt": null,
@@ -468,58 +468,35 @@
     },
     {
       "rank": 21,
-      "title": "You Can See Everything",
+      "title": "Paper Tiger",
       "year": 2026,
-      "released": "2026-10-16",
+      "released": "2026-11-13",
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 8.333,
-      "votes": 561,
-      "popularity": 73.2123,
+      "rating": 7.039,
+      "votes": 127,
+      "popularity": 72.2955,
       "score": null,
       "ids": {
         "trakt": null,
         "slug": null,
         "imdb": null,
-        "tmdb": 1765072
+        "tmdb": 1381273
       },
-      "posterPath": "/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg"
+      "posterPath": "/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg"
     },
     {
       "rank": 22,
-      "title": "I Play Rocky",
-      "year": 2026,
-      "released": "2026-11-06",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 8.3,
-      "votes": 173,
-      "popularity": 72.833,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1286656
-      },
-      "aliases": [
-        "Rocky sono io"
-      ],
-      "posterPath": "/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg"
-    },
-    {
-      "rank": 23,
       "title": "Resident Evil",
       "year": 2026,
       "released": "2026-09-16",
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 7.518,
-      "votes": 2965,
-      "popularity": 71.8281,
+      "rating": 7.521,
+      "votes": 2972,
+      "popularity": 68.236,
       "score": null,
       "ids": {
         "trakt": null,
@@ -530,16 +507,16 @@
       "posterPath": "/gAgWJhUSQWCgtKR8170nMkYlBda.jpg"
     },
     {
-      "rank": 24,
+      "rank": 23,
       "title": "Interstellar",
       "year": 2014,
       "released": "2014-11-04",
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 8.495,
-      "votes": 42292,
-      "popularity": 70.4042,
+      "rating": 8.5,
+      "votes": 42293,
+      "popularity": 74.152,
       "score": null,
       "ids": {
         "trakt": null,
@@ -550,6 +527,26 @@
       "posterPath": "/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg"
     },
     {
+      "rank": 24,
+      "title": "You Can See Everything",
+      "year": 2026,
+      "released": "2026-10-16",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 8.335,
+      "votes": 564,
+      "popularity": 69.3832,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1765072
+      },
+      "posterPath": "/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg"
+    },
+    {
       "rank": 25,
       "title": "Oppenheimer",
       "year": 2023,
@@ -558,8 +555,8 @@
       "watchers": null,
       "plays": null,
       "rating": 8.023,
-      "votes": 13161,
-      "popularity": 68.5209,
+      "votes": 13165,
+      "popularity": 67.9123,
       "score": null,
       "ids": {
         "trakt": null,
@@ -577,9 +574,9 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 8.601,
-      "votes": 9305,
-      "popularity": 67.6241,
+      "rating": 8.6,
+      "votes": 9309,
+      "popularity": 67.4002,
       "score": null,
       "ids": {
         "trakt": null,
@@ -594,15 +591,35 @@
     },
     {
       "rank": 27,
+      "title": "Batman: Knightfall Part 2: Knightquest",
+      "year": 2026,
+      "released": "2026-12-15",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 8.083,
+      "votes": 30,
+      "popularity": 67.4196,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1389765
+      },
+      "posterPath": "/rS1v2H1q78oW5Q4oyudbvFmTWxx.jpg"
+    },
+    {
+      "rank": 28,
       "title": "Avengers: Infinity War",
       "year": 2018,
       "released": "2018-04-25",
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 8.246,
-      "votes": 33666,
-      "popularity": 64.8408,
+      "rating": 8.2,
+      "votes": 33670,
+      "popularity": 70.6002,
       "score": null,
       "ids": {
         "trakt": null,
@@ -613,16 +630,16 @@
       "posterPath": "/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg"
     },
     {
-      "rank": 28,
+      "rank": 29,
       "title": "Ghost Soldier",
       "year": 2026,
       "released": "2026-11-04",
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 8.363,
+      "rating": 8.355,
       "votes": 62,
-      "popularity": 64.64,
+      "popularity": 59.3801,
       "score": null,
       "ids": {
         "trakt": null,
@@ -636,7 +653,7 @@
       "posterPath": "/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg"
     },
     {
-      "rank": 29,
+      "rank": 30,
       "title": "Inception",
       "year": 2010,
       "released": "2010-07-15",
@@ -644,8 +661,8 @@
       "watchers": null,
       "plays": null,
       "rating": 8.373,
-      "votes": 41035,
-      "popularity": 63.2471,
+      "votes": 41038,
+      "popularity": 66.301,
       "score": null,
       "ids": {
         "trakt": null,
@@ -656,26 +673,6 @@
       "posterPath": "/ljsZTbVsrQSqZgWeep2B1QiDKuh.jpg"
     },
     {
-      "rank": 30,
-      "title": "Batman: Knightfall Part 2: Knightquest",
-      "year": 2026,
-      "released": "2026-12-15",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 8.179,
-      "votes": 28,
-      "popularity": 62.9179,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1389765
-      },
-      "posterPath": "/rS1v2H1q78oW5Q4oyudbvFmTWxx.jpg"
-    },
-    {
       "rank": 31,
       "title": "Street Fighter",
       "year": 2026,
@@ -683,9 +680,9 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 6.552,
-      "votes": 697,
-      "popularity": 59.1466,
+      "rating": 6.553,
+      "votes": 702,
+      "popularity": 56.3453,
       "score": null,
       "ids": {
         "trakt": null,
@@ -704,8 +701,8 @@
       "watchers": null,
       "plays": null,
       "rating": 8.542,
-      "votes": 37693,
-      "popularity": 58.7152,
+      "votes": 37694,
+      "popularity": 57.2206,
       "score": null,
       "ids": {
         "trakt": null,
@@ -720,26 +717,6 @@
     },
     {
       "rank": 33,
-      "title": "Paper Tiger",
-      "year": 2026,
-      "released": "2026-11-13",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 7.026,
-      "votes": 116,
-      "popularity": 58.0669,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1381273
-      },
-      "posterPath": "/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg"
-    },
-    {
-      "rank": 34,
       "title": "The Avengers",
       "year": 2012,
       "released": "2012-04-25",
@@ -747,8 +724,8 @@
       "watchers": null,
       "plays": null,
       "rating": 8.088,
-      "votes": 40701,
-      "popularity": 57.7741,
+      "votes": 40704,
+      "popularity": 62.1209,
       "score": null,
       "ids": {
         "trakt": null,
@@ -759,7 +736,7 @@
       "posterPath": "/RYMX2wcKCBAr24UyPD7xwmjaTn.jpg"
     },
     {
-      "rank": 35,
+      "rank": 34,
       "title": "The Shawshank Redemption",
       "year": 1994,
       "released": "1994-09-23",
@@ -767,8 +744,8 @@
       "watchers": null,
       "plays": null,
       "rating": 8.736,
-      "votes": 32120,
-      "popularity": 56.2963,
+      "votes": 32121,
+      "popularity": 58.4772,
       "score": null,
       "ids": {
         "trakt": null,
@@ -782,6 +759,26 @@
       "posterPath": "/9cqNxx0GxF0bflZmeSMuL5tnGzr.jpg"
     },
     {
+      "rank": 35,
+      "title": "The Only Living Pickpocket in New York",
+      "year": 2026,
+      "released": "2026-10-16",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 7.267,
+      "votes": 58,
+      "popularity": 55.689,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1458099
+      },
+      "posterPath": "/pNdB9va2AEPQe9UfhKAdIt8nus9.jpg"
+    },
+    {
       "rank": 36,
       "title": "Obsession",
       "year": 2026,
@@ -789,9 +786,9 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 8.143,
-      "votes": 7010,
-      "popularity": 54.5932,
+      "rating": 8.1,
+      "votes": 7015,
+      "popularity": 54.6957,
       "score": null,
       "ids": {
         "trakt": null,
@@ -809,9 +806,9 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 7.917,
-      "votes": 1550,
-      "popularity": 54.446,
+      "rating": 7.918,
+      "votes": 1552,
+      "popularity": 52.1615,
       "score": null,
       "ids": {
         "trakt": null,
@@ -833,8 +830,8 @@
       "watchers": null,
       "plays": null,
       "rating": 8.691,
-      "votes": 24201,
-      "popularity": 54.0413,
+      "votes": 24202,
+      "popularity": 56.6842,
       "score": null,
       "ids": {
         "trakt": null,
@@ -857,7 +854,7 @@
       "plays": null,
       "rating": 6.56,
       "votes": 91,
-      "popularity": 53.419,
+      "popularity": 49.884,
       "score": null,
       "ids": {
         "trakt": null,
@@ -879,8 +876,8 @@
       "watchers": null,
       "plays": null,
       "rating": 7.4,
-      "votes": 95,
-      "popularity": 51.3731,
+      "votes": 96,
+      "popularity": 52.5436,
       "score": null,
       "ids": {
         "trakt": null,
@@ -902,9 +899,9 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 6.917,
-      "votes": 4333,
-      "popularity": 51.2754,
+      "rating": 6.9,
+      "votes": 4340,
+      "popularity": 53.7246,
       "score": null,
       "ids": {
         "trakt": null,
@@ -926,9 +923,9 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 8.2,
-      "votes": 29729,
-      "popularity": 51.1106,
+      "rating": 8.245,
+      "votes": 29736,
+      "popularity": 56.1086,
       "score": null,
       "ids": {
         "trakt": null,
@@ -946,9 +943,9 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 6.0,
-      "votes": 2,
-      "popularity": 50.8673,
+      "rating": 7.333,
+      "votes": 3,
+      "popularity": 58.8959,
       "score": null,
       "ids": {
         "trakt": null,
@@ -969,9 +966,9 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 7.6,
-      "votes": 369,
-      "popularity": 49.8642,
+      "rating": 7.629,
+      "votes": 371,
+      "popularity": 45.6195,
       "score": null,
       "ids": {
         "trakt": null,
@@ -992,9 +989,9 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 6.454,
-      "votes": 120,
-      "popularity": 49.6576,
+      "rating": 6.463,
+      "votes": 121,
+      "popularity": 46.4722,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1016,8 +1013,8 @@
       "watchers": null,
       "plays": null,
       "rating": 7.903,
-      "votes": 30838,
-      "popularity": 49.1979,
+      "votes": 30841,
+      "popularity": 48.6899,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1038,9 +1035,9 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 7.1,
-      "votes": 1051,
-      "popularity": 49.1205,
+      "rating": 7.097,
+      "votes": 1054,
+      "popularity": 48.1982,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1061,9 +1058,9 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 6.675,
-      "votes": 40,
-      "popularity": 49.0213,
+      "rating": 6.714,
+      "votes": 42,
+      "popularity": 43.6134,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1082,8 +1079,8 @@
       "watchers": null,
       "plays": null,
       "rating": 8.453,
-      "votes": 29135,
-      "popularity": 46.7882,
+      "votes": 29139,
+      "popularity": 48.3765,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1104,9 +1101,9 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 8.267,
-      "votes": 29530,
-      "popularity": 46.2459,
+      "rating": 8.268,
+      "votes": 29534,
+      "popularity": 49.7522,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1128,8 +1125,8 @@
       "watchers": null,
       "plays": null,
       "rating": 8.537,
-      "votes": 19421,
-      "popularity": 45.9116,
+      "votes": 19423,
+      "popularity": 49.3556,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1151,9 +1148,9 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 6.158,
-      "votes": 19,
-      "popularity": 45.2973,
+      "rating": 5.643,
+      "votes": 21,
+      "popularity": 44.2851,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1172,8 +1169,8 @@
       "watchers": null,
       "plays": null,
       "rating": 8.438,
-      "votes": 33610,
-      "popularity": 45.1719,
+      "votes": 33612,
+      "popularity": 44.8655,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1192,8 +1189,8 @@
       "watchers": null,
       "plays": null,
       "rating": 6.8,
-      "votes": 11203,
-      "popularity": 44.1028,
+      "votes": 11208,
+      "popularity": 44.4979,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1215,8 +1212,8 @@
       "watchers": null,
       "plays": null,
       "rating": 8.489,
-      "votes": 21961,
-      "popularity": 43.4412,
+      "votes": 21965,
+      "popularity": 46.3718,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1237,9 +1234,9 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 7.9,
-      "votes": 23790,
-      "popularity": 43.2602,
+      "rating": 7.943,
+      "votes": 23793,
+      "popularity": 45.35,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1257,9 +1254,9 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 7.199,
-      "votes": 509,
-      "popularity": 42.7516,
+      "rating": 7.201,
+      "votes": 515,
+      "popularity": 39.6579,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1280,9 +1277,9 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 6.792,
-      "votes": 12,
-      "popularity": 41.5009,
+      "rating": 7.038,
+      "votes": 13,
+      "popularity": 36.9132,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1300,9 +1297,9 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 8.3,
-      "votes": 9706,
-      "popularity": 41.0311,
+      "rating": 8.343,
+      "votes": 9709,
+      "popularity": 38.0629,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1320,9 +1317,9 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 7.28,
-      "votes": 4491,
-      "popularity": 40.1629,
+      "rating": 7.281,
+      "votes": 4500,
+      "popularity": 42.4184,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1342,7 +1339,7 @@
       "plays": null,
       "rating": 7.276,
       "votes": 25547,
-      "popularity": 40.1594,
+      "popularity": 40.9277,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1362,7 +1359,7 @@
       "plays": null,
       "rating": 0.0,
       "votes": null,
-      "popularity": 40.0316,
+      "popularity": 32.4488,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1383,9 +1380,9 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 8.376,
-      "votes": 17601,
-      "popularity": 39.4812,
+      "rating": 8.4,
+      "votes": 17602,
+      "popularity": 38.6916,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1405,7 +1402,7 @@
       "plays": null,
       "rating": 8.043,
       "votes": 13280,
-      "popularity": 39.2263,
+      "popularity": 36.9339,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1428,7 +1425,7 @@
       "plays": null,
       "rating": 4.218,
       "votes": 1814,
-      "popularity": 38.7935,
+      "popularity": 40.4567,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1451,7 +1448,7 @@
       "plays": null,
       "rating": 8.51,
       "votes": 28082,
-      "popularity": 38.7497,
+      "popularity": 40.6433,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1472,9 +1469,9 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 7.581,
-      "votes": 10032,
-      "popularity": 38.3962,
+      "rating": 7.6,
+      "votes": 10034,
+      "popularity": 40.2698,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1492,9 +1489,9 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 7.425,
-      "votes": 246,
-      "popularity": 38.3912,
+      "rating": 7.415,
+      "votes": 247,
+      "popularity": 35.443,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1512,9 +1509,9 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 7.497,
-      "votes": 333,
-      "popularity": 38.3134,
+      "rating": 7.496,
+      "votes": 334,
+      "popularity": 38.2934,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1525,33 +1522,10 @@
       "aliases": [
         "Scrooge e gli spiriti del Natale"
       ],
-      "posterPath": "/qkaHqrtTois7OdnBDQ79q1aqeml.jpg"
+      "posterPath": "/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg"
     },
     {
       "rank": 70,
-      "title": "How the Grinch Stole Christmas",
-      "year": 2000,
-      "released": "2000-11-17",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 6.785,
-      "votes": 8692,
-      "popularity": 37.5101,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 8871
-      },
-      "aliases": [
-        "Il Grinch"
-      ],
-      "posterPath": "/8Cb5eOuidzi2l3oBA093WazikHR.jpg"
-    },
-    {
-      "rank": 71,
       "title": "LA BOLA NEGRA",
       "year": 2026,
       "released": "2026-09-25",
@@ -1559,8 +1533,8 @@
       "watchers": null,
       "plays": null,
       "rating": 7.8,
-      "votes": 365,
-      "popularity": 37.509,
+      "votes": 367,
+      "popularity": 37.8405,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1574,6 +1548,29 @@
       "posterPath": "/jT5SR5qc9KvVg7HUEmjMWEUYMce.jpg"
     },
     {
+      "rank": 71,
+      "title": "How the Grinch Stole Christmas",
+      "year": 2000,
+      "released": "2000-11-17",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 6.8,
+      "votes": 8692,
+      "popularity": 37.8876,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 8871
+      },
+      "aliases": [
+        "Il Grinch"
+      ],
+      "posterPath": "/8Cb5eOuidzi2l3oBA093WazikHR.jpg"
+    },
+    {
       "rank": 72,
       "title": "Digger",
       "year": 2026,
@@ -1583,7 +1580,7 @@
       "plays": null,
       "rating": 7.462,
       "votes": 574,
-      "popularity": 37.1188,
+      "popularity": 34.33,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1602,8 +1599,8 @@
       "watchers": null,
       "plays": null,
       "rating": 7.669,
-      "votes": 29479,
-      "popularity": 36.9655,
+      "votes": 29480,
+      "popularity": 39.6054,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1623,7 +1620,7 @@
       "plays": null,
       "rating": 0.0,
       "votes": null,
-      "popularity": 36.7931,
+      "popularity": 28.6066,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1646,7 +1643,7 @@
       "plays": null,
       "rating": 7.617,
       "votes": 16247,
-      "popularity": 36.7402,
+      "popularity": 38.5936,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1666,7 +1663,7 @@
       "plays": null,
       "rating": 7.009,
       "votes": 164,
-      "popularity": 36.256,
+      "popularity": 33.3849,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1689,7 +1686,7 @@
       "plays": null,
       "rating": 7.7,
       "votes": 12,
-      "popularity": 36.1126,
+      "popularity": 35.2999,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1708,8 +1705,8 @@
       "watchers": null,
       "plays": null,
       "rating": 7.9,
-      "votes": 28272,
-      "popularity": 36.0207,
+      "votes": 28273,
+      "popularity": 36.7793,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1729,7 +1726,7 @@
       "plays": null,
       "rating": 7.1,
       "votes": 5941,
-      "popularity": 35.271,
+      "popularity": 37.0819,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1750,9 +1747,9 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 6.301,
-      "votes": 108,
-      "popularity": 34.8921,
+      "rating": 6.3,
+      "votes": 109,
+      "popularity": 30.5127,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1773,8 +1770,8 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 8.205,
-      "votes": 3025,
+      "rating": 8.206,
+      "votes": 3026,
       "popularity": 33.982,
       "score": null,
       "ids": {
@@ -1787,13 +1784,33 @@
     },
     {
       "rank": 82,
+      "title": "Victorian Psycho",
+      "year": 2026,
+      "released": "2026-11-11",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 6.7,
+      "votes": 22,
+      "popularity": 34.5187,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1379486
+      },
+      "posterPath": "/9LHVZevgdsdbjJdkFr6bk9EwX7q.jpg"
+    },
+    {
+      "rank": 83,
       "title": "Pulp Fiction",
       "year": 1994,
       "released": "1994-09-10",
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 8.48,
+      "rating": 8.5,
       "votes": 31578,
       "popularity": 36.2356,
       "score": null,
@@ -1806,14 +1823,14 @@
       "posterPath": "/vQWk5YBFWF4bZaofAbv0tShwBvQ.jpg"
     },
     {
-      "rank": 83,
+      "rank": 84,
       "title": "The Batman",
       "year": 2022,
       "released": "2022-03-01",
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 7.677,
+      "rating": 7.7,
       "votes": 13096,
       "popularity": 34.5188,
       "score": null,
@@ -1826,14 +1843,14 @@
       "posterPath": "/74xTEgt7R36Fpooo50r9T25onhq.jpg"
     },
     {
-      "rank": 84,
+      "rank": 85,
       "title": "Other Mommy",
       "year": 2026,
       "released": "2026-10-07",
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 6.585,
+      "rating": 6.6,
       "votes": 802,
       "popularity": 33.578,
       "score": null,
@@ -1849,26 +1866,6 @@
       "posterPath": "/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg"
     },
     {
-      "rank": 85,
-      "title": "The Only Living Pickpocket in New York",
-      "year": 2026,
-      "released": "2026-10-16",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 7.404,
-      "votes": 52,
-      "popularity": 55.689,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1458099
-      },
-      "posterPath": "/pNdB9va2AEPQe9UfhKAdIt8nus9.jpg"
-    },
-    {
       "rank": 86,
       "title": "Doctor Strange in the Multiverse of Madness",
       "year": 2022,
@@ -1876,8 +1873,8 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 7.213,
-      "votes": 11319,
+      "rating": 7.2,
+      "votes": 11322,
       "popularity": 35.1581,
       "score": null,
       "ids": {
@@ -1942,8 +1939,8 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 6.9,
-      "votes": 2778,
+      "rating": 6.944,
+      "votes": 2779,
       "popularity": 32.1896,
       "score": null,
       "ids": {
@@ -1988,8 +1985,8 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 8.404,
-      "votes": 18454,
+      "rating": 8.4,
+      "votes": 18455,
       "popularity": 32.5165,
       "score": null,
       "ids": {
@@ -2011,7 +2008,7 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 6.869,
+      "rating": 6.9,
       "votes": 4644,
       "popularity": 32.7329,
       "score": null,
@@ -2034,7 +2031,7 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 6.883,
+      "rating": 6.9,
       "votes": 90,
       "popularity": 29.4982,
       "score": null,
@@ -2047,7 +2044,7 @@
       "aliases": [
         "Un'altra notte violenta e silenziosa"
       ],
-      "posterPath": "/7HPvgItDw9NgW3iy4tFRRuGNbuN.jpg"
+      "posterPath": "/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg"
     },
     {
       "rank": 94,
@@ -2104,7 +2101,7 @@
       "watchers": null,
       "plays": null,
       "rating": 8.901,
-      "votes": 1523,
+      "votes": 1524,
       "popularity": 30.4298,
       "score": null,
       "ids": {
@@ -2126,7 +2123,7 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 8.976,
+      "rating": 9.0,
       "votes": 553,
       "popularity": 32.0107,
       "score": null,
@@ -2160,34 +2157,14 @@
     },
     {
       "rank": 99,
-      "title": "Mad Max: Fury Road",
-      "year": 2015,
-      "released": "2015-05-13",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 7.644,
-      "votes": 25130,
-      "popularity": 31.8782,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 76341
-      },
-      "posterPath": "/ulcAi4dKpAjHwYGS08vNyx9H6I9.jpg"
-    },
-    {
-      "rank": 100,
       "title": "Star Wars",
       "year": 1977,
       "released": "1977-05-25",
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 8.2,
-      "votes": 23359,
+      "rating": 8.207,
+      "votes": 23360,
       "popularity": 32.9509,
       "score": null,
       "ids": {
@@ -2200,6 +2177,29 @@
         "Guerre stellari"
       ],
       "posterPath": "/fai0rspsNeJCS69wHNjOdWxcI7P.jpg"
+    },
+    {
+      "rank": 100,
+      "title": "Shang-Chi and the Legend of the Ten Rings",
+      "year": 2021,
+      "released": "2021-09-01",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 7.471,
+      "votes": 11123,
+      "popularity": 33.4392,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 566525
+      },
+      "aliases": [
+        "Shang-Chi e la leggenda dei dieci anelli"
+      ],
+      "posterPath": "/9f2Q0U3IOsLgrI2HkvldwSABZy5.jpg"
     }
   ]
 }
