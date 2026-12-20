@@ -15,7 +15,7 @@
   },
   "mediaType": "movie",
   "section": "popular",
-  "generatedAt": "2026-12-20T20:18:36Z",
+  "generatedAt": "2026-12-20T23:47:28Z",
   "sourceUpdatedAt": null,
   "ttlSeconds": 43200,
   "itemCount": 100,
@@ -28,8 +28,8 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 6.7,
-      "votes": 772,
+      "rating": 6.665,
+      "votes": 845,
       "popularity": 1780.7001,
       "score": null,
       "ids": {
@@ -48,8 +48,8 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 5.2,
-      "votes": 20,
+      "rating": 5.048,
+      "votes": 21,
       "popularity": 444.2834,
       "score": null,
       "ids": {
@@ -72,8 +72,8 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 7.413,
-      "votes": 401,
+      "rating": 7.4,
+      "votes": 447,
       "popularity": 414.7741,
       "score": null,
       "ids": {
@@ -95,8 +95,8 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 8.411,
-      "votes": 7727,
+      "rating": 8.409,
+      "votes": 7747,
       "popularity": 246.5561,
       "score": null,
       "ids": {
@@ -115,8 +115,8 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 7.909,
-      "votes": 242,
+      "rating": 7.878,
+      "votes": 267,
       "popularity": 175.2142,
       "score": null,
       "ids": {
@@ -133,23 +133,26 @@
     },
     {
       "rank": 6,
-      "title": "Bad Day",
+      "title": "The Odyssey",
       "year": 2026,
-      "released": "2026-12-11",
+      "released": "2026-07-15",
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 6.191,
-      "votes": 202,
-      "popularity": 116.535,
+      "rating": 8.045,
+      "votes": 6194,
+      "popularity": 137.3762,
       "score": null,
       "ids": {
         "trakt": null,
         "slug": null,
         "imdb": null,
-        "tmdb": 1515392
+        "tmdb": 1368337
       },
-      "posterPath": "/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg"
+      "aliases": [
+        "Odissea"
+      ],
+      "posterPath": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg"
     },
     {
       "rank": 7,
@@ -159,8 +162,8 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 7.573,
-      "votes": 777,
+      "rating": 7.6,
+      "votes": 778,
       "popularity": 136.3284,
       "score": null,
       "ids": {
@@ -182,8 +185,8 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 7.921,
-      "votes": 121,
+      "rating": 7.891,
+      "votes": 142,
       "popularity": 136.2251,
       "score": null,
       "ids": {
@@ -196,57 +199,14 @@
     },
     {
       "rank": 9,
-      "title": "The Odyssey",
-      "year": 2026,
-      "released": "2026-07-15",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 8.0,
-      "votes": 6178,
-      "popularity": 137.3762,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1368337
-      },
-      "aliases": [
-        "Odissea"
-      ],
-      "posterPath": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg"
-    },
-    {
-      "rank": 10,
-      "title": "Clayface",
-      "year": 2026,
-      "released": "2026-10-19",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 7.734,
-      "votes": 1184,
-      "popularity": 122.6972,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1400940
-      },
-      "posterPath": "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg"
-    },
-    {
-      "rank": 11,
       "title": "Dune: Part Two",
       "year": 2024,
       "released": "2024-02-27",
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 8.1,
-      "votes": 9357,
+      "rating": 8.143,
+      "votes": 9370,
       "popularity": 124.1527,
       "score": null,
       "ids": {
@@ -261,6 +221,46 @@
       "posterPath": "/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg"
     },
     {
+      "rank": 10,
+      "title": "Clayface",
+      "year": 2026,
+      "released": "2026-10-19",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 7.728,
+      "votes": 1192,
+      "popularity": 122.6972,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1400940
+      },
+      "posterPath": "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg"
+    },
+    {
+      "rank": 11,
+      "title": "Bad Day",
+      "year": 2026,
+      "released": "2026-12-11",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 6.2,
+      "votes": 208,
+      "popularity": 116.535,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1515392
+      },
+      "posterPath": "/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg"
+    },
+    {
       "rank": 12,
       "title": "Home Alone",
       "year": 1990,
@@ -268,8 +268,8 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 7.484,
-      "votes": 13384,
+      "rating": 7.485,
+      "votes": 13389,
       "popularity": 115.0704,
       "score": null,
       "ids": {
@@ -292,7 +292,7 @@
       "watchers": null,
       "plays": null,
       "rating": 7.789,
-      "votes": 16349,
+      "votes": 16362,
       "popularity": 106.3675,
       "score": null,
       "ids": {
@@ -305,76 +305,6 @@
     },
     {
       "rank": 14,
-      "title": "Ramayana: Rise of a Legend",
-      "year": 2026,
-      "released": "2026-11-05",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 7.346,
-      "votes": 104,
-      "popularity": 104.1353,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 656908
-      },
-      "aliases": [
-        "Ramayana - La nascita di una leggenda",
-        "रामायणम्"
-      ],
-      "posterPath": "/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg"
-    },
-    {
-      "rank": 15,
-      "title": "I Play Rocky",
-      "year": 2026,
-      "released": "2026-11-06",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 8.117,
-      "votes": 235,
-      "popularity": 96.2025,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1286656
-      },
-      "aliases": [
-        "Rocky sono io"
-      ],
-      "posterPath": "/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg"
-    },
-    {
-      "rank": 16,
-      "title": "War of the Worlds",
-      "year": 2025,
-      "released": "2025-07-29",
-      "firstAired": null,
-      "watchers": null,
-      "plays": null,
-      "rating": 4.034,
-      "votes": 1249,
-      "popularity": 90.0206,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 755898
-      },
-      "aliases": [
-        "La guerra dei mondi"
-      ],
-      "posterPath": "/yvirUYrva23IudARHn3mMGVxWqM.jpg"
-    },
-    {
-      "rank": 17,
       "title": "Avengers: Secret Wars",
       "year": 2027,
       "released": "2027-12-15",
@@ -394,6 +324,76 @@
       "posterPath": "/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg"
     },
     {
+      "rank": 15,
+      "title": "Ramayana: Rise of a Legend",
+      "year": 2026,
+      "released": "2026-11-05",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 7.335,
+      "votes": 106,
+      "popularity": 104.1353,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 656908
+      },
+      "aliases": [
+        "Ramayana - La nascita di una leggenda",
+        "रामायणम्"
+      ],
+      "posterPath": "/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg"
+    },
+    {
+      "rank": 16,
+      "title": "I Play Rocky",
+      "year": 2026,
+      "released": "2026-11-06",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 8.113,
+      "votes": 243,
+      "popularity": 96.2025,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1286656
+      },
+      "aliases": [
+        "Rocky sono io"
+      ],
+      "posterPath": "/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg"
+    },
+    {
+      "rank": 17,
+      "title": "War of the Worlds",
+      "year": 2025,
+      "released": "2025-07-29",
+      "firstAired": null,
+      "watchers": null,
+      "plays": null,
+      "rating": 4.03,
+      "votes": 1251,
+      "popularity": 90.0206,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 755898
+      },
+      "aliases": [
+        "La guerra dei mondi"
+      ],
+      "posterPath": "/yvirUYrva23IudARHn3mMGVxWqM.jpg"
+    },
+    {
       "rank": 18,
       "title": "Avengers: Infinity War",
       "year": 2018,
@@ -402,7 +402,7 @@
       "watchers": null,
       "plays": null,
       "rating": 8.245,
-      "votes": 33706,
+      "votes": 33709,
       "popularity": 85.7167,
       "score": null,
       "ids": {
@@ -421,8 +421,8 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 7.989,
-      "votes": 45,
+      "rating": 8.0,
+      "votes": 46,
       "popularity": 78.5326,
       "score": null,
       "ids": {
@@ -442,7 +442,7 @@
       "watchers": null,
       "plays": null,
       "rating": 8.5,
-      "votes": 42336,
+      "votes": 42341,
       "popularity": 74.4965,
       "score": null,
       "ids": {
@@ -1340,7 +1340,7 @@
       "watchers": null,
       "plays": null,
       "rating": 8.438,
-      "votes": 33641,
+      "votes": 33643,
       "popularity": 41.1346,
       "score": null,
       "ids": {
@@ -1379,8 +1379,8 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 6.484,
-      "votes": 124,
+      "rating": 6.488,
+      "votes": 126,
       "popularity": 40.5328,
       "score": null,
       "ids": {
@@ -1426,7 +1426,7 @@
       "watchers": null,
       "plays": null,
       "rating": 7.617,
-      "votes": 16272,
+      "votes": 16274,
       "popularity": 39.8466,
       "score": null,
       "ids": {
@@ -1445,8 +1445,8 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 7.617,
-      "votes": 30,
+      "rating": 7.737,
+      "votes": 38,
       "popularity": 39.8134,
       "score": null,
       "ids": {
@@ -1466,7 +1466,7 @@
       "watchers": null,
       "plays": null,
       "rating": 6.784,
-      "votes": 8707,
+      "votes": 8708,
       "popularity": 39.1271,
       "score": null,
       "ids": {
@@ -1488,8 +1488,8 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 7.6,
-      "votes": 373,
+      "rating": 7.648,
+      "votes": 374,
       "popularity": 38.6616,
       "score": null,
       "ids": {
@@ -1511,8 +1511,8 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 8.342,
-      "votes": 9728,
+      "rating": 8.3,
+      "votes": 9731,
       "popularity": 38.2938,
       "score": null,
       "ids": {
@@ -1532,7 +1532,7 @@
       "watchers": null,
       "plays": null,
       "rating": 8.51,
-      "votes": 28112,
+      "votes": 28115,
       "popularity": 37.8928,
       "score": null,
       "ids": {
@@ -1554,8 +1554,8 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 7.8,
-      "votes": 391,
+      "rating": 7.758,
+      "votes": 395,
       "popularity": 37.3317,
       "score": null,
       "ids": {
@@ -1578,7 +1578,7 @@
       "watchers": null,
       "plays": null,
       "rating": 7.47,
-      "votes": 11141,
+      "votes": 11144,
       "popularity": 36.9172,
       "score": null,
       "ids": {
@@ -1601,7 +1601,7 @@
       "watchers": null,
       "plays": null,
       "rating": 8.375,
-      "votes": 17622,
+      "votes": 17623,
       "popularity": 36.8025,
       "score": null,
       "ids": {
@@ -1621,7 +1621,7 @@
       "watchers": null,
       "plays": null,
       "rating": 7.9,
-      "votes": 28288,
+      "votes": 28290,
       "popularity": 36.6838,
       "score": null,
       "ids": {
@@ -1641,7 +1641,7 @@
       "watchers": null,
       "plays": null,
       "rating": 7.213,
-      "votes": 11340,
+      "votes": 11343,
       "popularity": 36.5857,
       "score": null,
       "ids": {
@@ -1664,7 +1664,7 @@
       "watchers": null,
       "plays": null,
       "rating": 8.479,
-      "votes": 31610,
+      "votes": 31614,
       "popularity": 35.5828,
       "score": null,
       "ids": {
@@ -1684,7 +1684,7 @@
       "watchers": null,
       "plays": null,
       "rating": 6.87,
-      "votes": 4657,
+      "votes": 4660,
       "popularity": 34.647,
       "score": null,
       "ids": {
@@ -1730,7 +1730,7 @@
       "watchers": null,
       "plays": null,
       "rating": 7.644,
-      "votes": 25154,
+      "votes": 25157,
       "popularity": 34.1848,
       "score": null,
       "ids": {
@@ -1749,8 +1749,8 @@
       "firstAired": null,
       "watchers": null,
       "plays": null,
-      "rating": 7.1,
-      "votes": 59,
+      "rating": 7.058,
+      "votes": 60,
       "popularity": 33.7473,
       "score": null,
       "ids": {
