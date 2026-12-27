@@ -15,7 +15,7 @@
   },
   "mediaType": "show",
   "section": "popular",
-  "generatedAt": "2026-12-26T23:56:44Z",
+  "generatedAt": "2026-12-27T13:45:13Z",
   "sourceUpdatedAt": null,
   "ttlSeconds": 43200,
   "itemCount": 100,
@@ -28,9 +28,9 @@
       "firstAired": "2026-12-15",
       "watchers": null,
       "plays": null,
-      "rating": 8.8,
-      "votes": 52,
-      "popularity": 1592.7237,
+      "rating": 8.889,
+      "votes": 54,
+      "popularity": 1487.2142,
       "score": null,
       "ids": {
         "trakt": null,
@@ -51,9 +51,9 @@
       "firstAired": "2026-12-25",
       "watchers": null,
       "plays": null,
-      "rating": 7.594,
-      "votes": 217,
-      "popularity": 519.2916,
+      "rating": 7.751,
+      "votes": 269,
+      "popularity": 598.3824,
       "score": null,
       "ids": {
         "trakt": null,
@@ -73,7 +73,7 @@
       "plays": null,
       "rating": 8.051,
       "votes": 235,
-      "popularity": 480.7423,
+      "popularity": 449.5506,
       "score": null,
       "ids": {
         "trakt": null,
@@ -96,7 +96,7 @@
       "plays": null,
       "rating": 6.745,
       "votes": 257,
-      "popularity": 439.5205,
+      "popularity": 361.1996,
       "score": null,
       "ids": {
         "trakt": null,
@@ -116,7 +116,7 @@
       "plays": null,
       "rating": 4.8,
       "votes": 26,
-      "popularity": 356.8209,
+      "popularity": 324.3585,
       "score": null,
       "ids": {
         "trakt": null,
@@ -128,35 +128,15 @@
     },
     {
       "rank": 6,
-      "title": "Watch What Happens Live with Andy Cohen",
-      "year": 2009,
-      "released": null,
-      "firstAired": "2009-07-16",
-      "watchers": null,
-      "plays": null,
-      "rating": 4.869,
-      "votes": 107,
-      "popularity": 293.8399,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 22980
-      },
-      "posterPath": "/onSD9UXfJwrMXWhq7UY7hGF2S1h.jpg"
-    },
-    {
-      "rank": 7,
       "title": "Law & Order: Special Victims Unit",
       "year": 1999,
       "released": null,
       "firstAired": "1999-09-20",
       "watchers": null,
       "plays": null,
-      "rating": 7.959,
-      "votes": 4456,
-      "popularity": 288.6742,
+      "rating": 7.96,
+      "votes": 4457,
+      "popularity": 296.8886,
       "score": null,
       "ids": {
         "trakt": null,
@@ -170,16 +150,16 @@
       "posterPath": "/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "Doraemon",
       "year": 2005,
       "released": null,
       "firstAired": "2005-04-22",
       "watchers": null,
       "plays": null,
-      "rating": 8.068,
-      "votes": 280,
-      "popularity": 283.7752,
+      "rating": 8.064,
+      "votes": 281,
+      "popularity": 288.4928,
       "score": null,
       "ids": {
         "trakt": null,
@@ -193,7 +173,96 @@
       "posterPath": "/9ZN1P32SHviL3SV51qLivxycvcx.jpg"
     },
     {
+      "rank": 8,
+      "title": "Kamen Rider",
+      "year": 1971,
+      "released": null,
+      "firstAired": "1971-04-03",
+      "watchers": null,
+      "plays": null,
+      "rating": 6.442,
+      "votes": 113,
+      "popularity": 268.1697,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 2661
+      },
+      "aliases": [
+        "仮面ライダー"
+      ],
+      "posterPath": "/lv3OlrXyTNg4Dz0JrtopOmMziNs.jpg"
+    },
+    {
       "rank": 9,
+      "title": "Game of Thrones",
+      "year": 2011,
+      "released": null,
+      "firstAired": "2011-04-17",
+      "watchers": null,
+      "plays": null,
+      "rating": 8.477,
+      "votes": 28436,
+      "popularity": 267.0112,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1399
+      },
+      "aliases": [
+        "Il Trono di Spade"
+      ],
+      "posterPath": "/1XS1oqL89opfnbLl8WnZY1O1uJx.jpg"
+    },
+    {
+      "rank": 10,
+      "title": "Watch What Happens Live with Andy Cohen",
+      "year": 2009,
+      "released": null,
+      "firstAired": "2009-07-16",
+      "watchers": null,
+      "plays": null,
+      "rating": 4.869,
+      "votes": 107,
+      "popularity": 257.4317,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 22980
+      },
+      "posterPath": "/onSD9UXfJwrMXWhq7UY7hGF2S1h.jpg"
+    },
+    {
+      "rank": 11,
+      "title": "Law & Order",
+      "year": 1990,
+      "released": null,
+      "firstAired": "1990-09-13",
+      "watchers": null,
+      "plays": null,
+      "rating": 7.278,
+      "votes": 755,
+      "popularity": 257.2213,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 549
+      },
+      "aliases": [
+        "Law & Order - I due volti della giustizia"
+      ],
+      "posterPath": "/hmd2tEtjolLWpNLCTvXS2PO5VCi.jpg"
+    },
+    {
+      "rank": 12,
       "title": "Tomorrow Is Ours",
       "year": 2017,
       "released": null,
@@ -202,7 +271,7 @@
       "plays": null,
       "rating": 6.089,
       "votes": 79,
-      "popularity": 273.8494,
+      "popularity": 255.4837,
       "score": null,
       "ids": {
         "trakt": null,
@@ -217,162 +286,7 @@
       "posterPath": "/n6LIjlzlTFbowOik0EghVJUTysA.jpg"
     },
     {
-      "rank": 10,
-      "title": "Game of Thrones",
-      "year": 2011,
-      "released": null,
-      "firstAired": "2011-04-17",
-      "watchers": null,
-      "plays": null,
-      "rating": 8.476,
-      "votes": 28430,
-      "popularity": 271.8591,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1399
-      },
-      "aliases": [
-        "Il Trono di Spade"
-      ],
-      "posterPath": "/1XS1oqL89opfnbLl8WnZY1O1uJx.jpg"
-    },
-    {
-      "rank": 11,
-      "title": "Gute Zeiten, schlechte Zeiten",
-      "year": 1992,
-      "released": null,
-      "firstAired": "1992-05-11",
-      "watchers": null,
-      "plays": null,
-      "rating": 5.385,
-      "votes": 52,
-      "popularity": 249.2856,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 13945
-      },
-      "posterPath": "/qujVFLAlBnPU9mZElV4NZgL8iXT.jpg"
-    },
-    {
-      "rank": 12,
-      "title": "Kamen Rider",
-      "year": 1971,
-      "released": null,
-      "firstAired": "1971-04-03",
-      "watchers": null,
-      "plays": null,
-      "rating": 6.442,
-      "votes": 113,
-      "popularity": 241.3924,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 2661
-      },
-      "aliases": [
-        "仮面ライダー"
-      ],
-      "posterPath": "/lv3OlrXyTNg4Dz0JrtopOmMziNs.jpg"
-    },
-    {
       "rank": 13,
-      "title": "Law & Order",
-      "year": 1990,
-      "released": null,
-      "firstAired": "1990-09-13",
-      "watchers": null,
-      "plays": null,
-      "rating": 7.277,
-      "votes": 754,
-      "popularity": 237.4628,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 549
-      },
-      "aliases": [
-        "Law & Order - I due volti della giustizia"
-      ],
-      "posterPath": "/hmd2tEtjolLWpNLCTvXS2PO5VCi.jpg"
-    },
-    {
-      "rank": 14,
-      "title": "The Tonight Show Starring Jimmy Fallon",
-      "year": 2014,
-      "released": null,
-      "firstAired": "2014-02-17",
-      "watchers": null,
-      "plays": null,
-      "rating": 5.8,
-      "votes": 416,
-      "popularity": 237.0397,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 59941
-      },
-      "posterPath": "/1N4o5PmmqhlVDrcdJ2RlCFWbLGX.jpg"
-    },
-    {
-      "rank": 15,
-      "title": "Among Friends",
-      "year": 1998,
-      "released": null,
-      "firstAired": "1998-10-26",
-      "watchers": null,
-      "plays": null,
-      "rating": 3.786,
-      "votes": 21,
-      "popularity": 228.1869,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 50821
-      },
-      "aliases": [
-        "Barátok közt"
-      ],
-      "posterPath": "/mT6VFzwGPddwGjWGxzNOy4JVL8.jpg"
-    },
-    {
-      "rank": 16,
-      "title": "The Simpsons",
-      "year": 1989,
-      "released": null,
-      "firstAired": "1989-12-17",
-      "watchers": null,
-      "plays": null,
-      "rating": 8.029,
-      "votes": 11284,
-      "popularity": 228.0895,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 456
-      },
-      "aliases": [
-        "I Simpson"
-      ],
-      "posterPath": "/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg"
-    },
-    {
-      "rank": 17,
       "title": "Chibi Maruko-chan",
       "year": 1990,
       "released": null,
@@ -381,7 +295,7 @@
       "plays": null,
       "rating": 7.714,
       "votes": 28,
-      "popularity": 220.2303,
+      "popularity": 232.0455,
       "score": null,
       "ids": {
         "trakt": null,
@@ -395,27 +309,70 @@
       "posterPath": "/bfn54AAMuh47IFqeoco0jgeVH1a.jpg"
     },
     {
-      "rank": 18,
-      "title": "The Tonight Show Starring Johnny Carson",
-      "year": 1962,
+      "rank": 14,
+      "title": "The Simpsons",
+      "year": 1989,
       "released": null,
-      "firstAired": "1962-10-01",
+      "firstAired": "1989-12-17",
       "watchers": null,
       "plays": null,
-      "rating": 7.42,
-      "votes": 106,
-      "popularity": 220.0974,
+      "rating": 8.03,
+      "votes": 11287,
+      "popularity": 230.3711,
       "score": null,
       "ids": {
         "trakt": null,
         "slug": null,
         "imdb": null,
-        "tmdb": 2261
+        "tmdb": 456
       },
-      "posterPath": "/uSvET5YUvHNDIeoCpErrbSmasFb.jpg"
+      "aliases": [
+        "I Simpson"
+      ],
+      "posterPath": "/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg"
     },
     {
-      "rank": 19,
+      "rank": 15,
+      "title": "Gute Zeiten, schlechte Zeiten",
+      "year": 1992,
+      "released": null,
+      "firstAired": "1992-05-11",
+      "watchers": null,
+      "plays": null,
+      "rating": 5.385,
+      "votes": 52,
+      "popularity": 227.4179,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 13945
+      },
+      "posterPath": "/qujVFLAlBnPU9mZElV4NZgL8iXT.jpg"
+    },
+    {
+      "rank": 16,
+      "title": "The Tonight Show Starring Jimmy Fallon",
+      "year": 2014,
+      "released": null,
+      "firstAired": "2014-02-17",
+      "watchers": null,
+      "plays": null,
+      "rating": 5.8,
+      "votes": 416,
+      "popularity": 223.908,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 59941
+      },
+      "posterPath": "/1N4o5PmmqhlVDrcdJ2RlCFWbLGX.jpg"
+    },
+    {
+      "rank": 17,
       "title": "The Amazing World of Gumball",
       "year": 2011,
       "released": null,
@@ -423,8 +380,8 @@
       "watchers": null,
       "plays": null,
       "rating": 8.533,
-      "votes": 1846,
-      "popularity": 217.8926,
+      "votes": 1847,
+      "popularity": 221.0453,
       "score": null,
       "ids": {
         "trakt": null,
@@ -438,27 +395,27 @@
       "posterPath": "/VYnnyA2hyxi3VUPgCA71mMtt69.jpg"
     },
     {
-      "rank": 20,
-      "title": "The Daily Show",
-      "year": 1996,
+      "rank": 18,
+      "title": "The Mentalist",
+      "year": 2008,
       "released": null,
-      "firstAired": "1996-07-22",
+      "firstAired": "2008-09-23",
       "watchers": null,
       "plays": null,
-      "rating": 6.439,
-      "votes": 694,
-      "popularity": 213.9318,
+      "rating": 8.423,
+      "votes": 5130,
+      "popularity": 220.5451,
       "score": null,
       "ids": {
         "trakt": null,
         "slug": null,
         "imdb": null,
-        "tmdb": 2224
+        "tmdb": 5920
       },
-      "posterPath": "/ixcfyK7it6FjRM36Te4OdblAq4X.jpg"
+      "posterPath": "/k0kMdO52LpC5JWgd0uWEH7gqcCe.jpg"
     },
     {
-      "rank": 21,
+      "rank": 19,
       "title": "Grey's Anatomy",
       "year": 2005,
       "released": null,
@@ -466,8 +423,8 @@
       "watchers": null,
       "plays": null,
       "rating": 8.196,
-      "votes": 11183,
-      "popularity": 209.5061,
+      "votes": 11186,
+      "popularity": 219.2804,
       "score": null,
       "ids": {
         "trakt": null,
@@ -478,7 +435,27 @@
       "posterPath": "/gO8Fo47KV1opiutRDdBS5jclTQB.jpg"
     },
     {
-      "rank": 22,
+      "rank": 20,
+      "title": "NCIS",
+      "year": 2003,
+      "released": null,
+      "firstAired": "2003-09-23",
+      "watchers": null,
+      "plays": null,
+      "rating": 7.6,
+      "votes": 2649,
+      "popularity": 213.4878,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 4614
+      },
+      "posterPath": "/y4fGncqELtnvRQuwSpuH8LncZqU.jpg"
+    },
+    {
+      "rank": 21,
       "title": "Young Hearts",
       "year": 1995,
       "released": null,
@@ -487,7 +464,7 @@
       "plays": null,
       "rating": 6.291,
       "votes": 43,
-      "popularity": 207.7543,
+      "popularity": 165.4274,
       "score": null,
       "ids": {
         "trakt": null,
@@ -501,7 +478,7 @@
       "posterPath": "/bF24r2FxsjzgkJcrbBU8RC9JVoU.jpg"
     },
     {
-      "rank": 23,
+      "rank": 22,
       "title": "Late Show with David Letterman",
       "year": 1993,
       "released": null,
@@ -510,7 +487,7 @@
       "plays": null,
       "rating": 6.369,
       "votes": 180,
-      "popularity": 203.3148,
+      "popularity": 186.5977,
       "score": null,
       "ids": {
         "trakt": null,
@@ -521,50 +498,7 @@
       "posterPath": "/fTBC5EpsgKmli9VQcJMtqQ08Qj4.jpg"
     },
     {
-      "rank": 24,
-      "title": "The Mentalist",
-      "year": 2008,
-      "released": null,
-      "firstAired": "2008-09-23",
-      "watchers": null,
-      "plays": null,
-      "rating": 8.422,
-      "votes": 5128,
-      "popularity": 202.5292,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 5920
-      },
-      "posterPath": "/k0kMdO52LpC5JWgd0uWEH7gqcCe.jpg"
-    },
-    {
-      "rank": 25,
-      "title": "NCIS",
-      "year": 2003,
-      "released": null,
-      "firstAired": "2003-09-23",
-      "watchers": null,
-      "plays": null,
-      "rating": 7.595,
-      "votes": 2649,
-      "popularity": 200.6251,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 4614
-      },
-      "aliases": [
-        "NCIS - Unità anticrimine"
-      ],
-      "posterPath": "/y4fGncqELtnvRQuwSpuH8LncZqU.jpg"
-    },
-    {
-      "rank": 26,
+      "rank": 23,
       "title": "The Rookie",
       "year": 2018,
       "released": null,
@@ -572,8 +506,8 @@
       "watchers": null,
       "plays": null,
       "rating": 8.53,
-      "votes": 3698,
-      "popularity": 196.4541,
+      "votes": 3700,
+      "popularity": 213.3227,
       "score": null,
       "ids": {
         "trakt": null,
@@ -584,16 +518,16 @@
       "posterPath": "/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg"
     },
     {
-      "rank": 27,
+      "rank": 24,
       "title": "Family Guy",
       "year": 1999,
       "released": null,
       "firstAired": "1999-01-31",
       "watchers": null,
       "plays": null,
-      "rating": 7.418,
-      "votes": 5287,
-      "popularity": 192.508,
+      "rating": 7.4,
+      "votes": 5288,
+      "popularity": 205.5718,
       "score": null,
       "ids": {
         "trakt": null,
@@ -607,7 +541,7 @@
       "posterPath": "/3PFsEuAiyLkWsP4GG6dIV37Q6gu.jpg"
     },
     {
-      "rank": 28,
+      "rank": 25,
       "title": "Binnelanders",
       "year": 2005,
       "released": null,
@@ -616,7 +550,7 @@
       "plays": null,
       "rating": 5.504,
       "votes": 117,
-      "popularity": 190.0753,
+      "popularity": 167.9456,
       "score": null,
       "ids": {
         "trakt": null,
@@ -627,7 +561,7 @@
       "posterPath": "/3bzECfllho8PphdYujLUIuhncJD.jpg"
     },
     {
-      "rank": 29,
+      "rank": 26,
       "title": "Late Night with Seth Meyers",
       "year": 2014,
       "released": null,
@@ -636,7 +570,7 @@
       "plays": null,
       "rating": 5.1,
       "votes": 146,
-      "popularity": 189.301,
+      "popularity": 176.0065,
       "score": null,
       "ids": {
         "trakt": null,
@@ -647,36 +581,16 @@
       "posterPath": "/u0ttHM5ZQCvnfL0lkueEgS4h2nI.jpg"
     },
     {
-      "rank": 30,
-      "title": "The Late Show with Stephen Colbert",
-      "year": 2015,
-      "released": null,
-      "firstAired": "2015-09-08",
-      "watchers": null,
-      "plays": null,
-      "rating": 6.091,
-      "votes": 383,
-      "popularity": 182.7912,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 63770
-      },
-      "posterPath": "/9jkThAGYj2yp8jsS6Nriy5mzKFT.jpg"
-    },
-    {
-      "rank": 31,
+      "rank": 27,
       "title": "Only Murders in the Building",
       "year": 2021,
       "released": null,
       "firstAired": "2021-08-31",
       "watchers": null,
       "plays": null,
-      "rating": 8.388,
-      "votes": 2407,
-      "popularity": 179.5706,
+      "rating": 8.387,
+      "votes": 2408,
+      "popularity": 186.8934,
       "score": null,
       "ids": {
         "trakt": null,
@@ -687,16 +601,36 @@
       "posterPath": "/tvdmO28R440JQVdThrNPrOl5vBm.jpg"
     },
     {
-      "rank": 32,
+      "rank": 28,
+      "title": "The Late Show with Stephen Colbert",
+      "year": 2015,
+      "released": null,
+      "firstAired": "2015-09-08",
+      "watchers": null,
+      "plays": null,
+      "rating": 6.091,
+      "votes": 383,
+      "popularity": 170.2337,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 63770
+      },
+      "posterPath": "/9jkThAGYj2yp8jsS6Nriy5mzKFT.jpg"
+    },
+    {
+      "rank": 29,
       "title": "Criminal Minds",
       "year": 2005,
       "released": null,
       "firstAired": "2005-09-22",
       "watchers": null,
       "plays": null,
-      "rating": 8.295,
-      "votes": 4256,
-      "popularity": 174.5199,
+      "rating": 8.296,
+      "votes": 4257,
+      "popularity": 188.5272,
       "score": null,
       "ids": {
         "trakt": null,
@@ -707,16 +641,16 @@
       "posterPath": "/gigxjNnACiXAfrwoMox5WJFgc0I.jpg"
     },
     {
-      "rank": 33,
+      "rank": 30,
       "title": "Supernatural",
       "year": 2005,
       "released": null,
       "firstAired": "2005-09-13",
       "watchers": null,
       "plays": null,
-      "rating": 8.3,
-      "votes": 8913,
-      "popularity": 169.221,
+      "rating": 8.315,
+      "votes": 8914,
+      "popularity": 189.3892,
       "score": null,
       "ids": {
         "trakt": null,
@@ -727,7 +661,7 @@
       "posterPath": "/8iixmfGx5EIFPdpNvB2JvI3VIqX.jpg"
     },
     {
-      "rank": 34,
+      "rank": 31,
       "title": "Tulsa King",
       "year": 2022,
       "released": null,
@@ -735,8 +669,8 @@
       "watchers": null,
       "plays": null,
       "rating": 8.316,
-      "votes": 3037,
-      "popularity": 167.0993,
+      "votes": 3040,
+      "popularity": 173.9397,
       "score": null,
       "ids": {
         "trakt": null,
@@ -747,7 +681,7 @@
       "posterPath": "/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg"
     },
     {
-      "rank": 35,
+      "rank": 32,
       "title": "C.I.D.",
       "year": 1998,
       "released": null,
@@ -756,7 +690,7 @@
       "plays": null,
       "rating": 5.4,
       "votes": 36,
-      "popularity": 163.6571,
+      "popularity": 147.8607,
       "score": null,
       "ids": {
         "trakt": null,
@@ -770,7 +704,7 @@
       "posterPath": "/3UymnlLfLMKxG8OcFhSnAlnhQfZ.jpg"
     },
     {
-      "rank": 36,
+      "rank": 33,
       "title": "Ninja Boy Rantaro",
       "year": 1993,
       "released": null,
@@ -779,7 +713,7 @@
       "plays": null,
       "rating": 6.9,
       "votes": 25,
-      "popularity": 161.3271,
+      "popularity": 188.0834,
       "score": null,
       "ids": {
         "trakt": null,
@@ -794,16 +728,36 @@
       "posterPath": "/fzNiSp0HhCthOTYu9IYWlPPa7fU.jpg"
     },
     {
-      "rank": 37,
+      "rank": 34,
+      "title": "American Dad!",
+      "year": 2005,
+      "released": null,
+      "firstAired": "2005-02-06",
+      "watchers": null,
+      "plays": null,
+      "rating": 7.027,
+      "votes": 2537,
+      "popularity": 160.8674,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1433
+      },
+      "posterPath": "/eb9sH2am9IUSQ8GhXTNAVoujk8W.jpg"
+    },
+    {
+      "rank": 35,
       "title": "Raw",
       "year": 1993,
       "released": null,
       "firstAired": "1993-01-11",
       "watchers": null,
       "plays": null,
-      "rating": 6.665,
-      "votes": 395,
-      "popularity": 156.2916,
+      "rating": 6.67,
+      "votes": 396,
+      "popularity": 140.5349,
       "score": null,
       "ids": {
         "trakt": null,
@@ -814,7 +768,7 @@
       "posterPath": "/fstEe6RsyNyPUnMwNcL20iNl0nE.jpg"
     },
     {
-      "rank": 38,
+      "rank": 36,
       "title": "Midsomer Murders",
       "year": 1997,
       "released": null,
@@ -823,7 +777,7 @@
       "plays": null,
       "rating": 7.424,
       "votes": 394,
-      "popularity": 154.4881,
+      "popularity": 168.3888,
       "score": null,
       "ids": {
         "trakt": null,
@@ -837,27 +791,7 @@
       "posterPath": "/pz7tsWxe0TTdfJnWPjZAEnrSl5M.jpg"
     },
     {
-      "rank": 39,
-      "title": "American Dad!",
-      "year": 2005,
-      "released": null,
-      "firstAired": "2005-02-06",
-      "watchers": null,
-      "plays": null,
-      "rating": 7.027,
-      "votes": 2536,
-      "popularity": 152.8935,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1433
-      },
-      "posterPath": "/eb9sH2am9IUSQ8GhXTNAVoujk8W.jpg"
-    },
-    {
-      "rank": 40,
+      "rank": 37,
       "title": "FROM",
       "year": 2022,
       "released": null,
@@ -865,8 +799,8 @@
       "watchers": null,
       "plays": null,
       "rating": 8.482,
-      "votes": 4570,
-      "popularity": 152.4881,
+      "votes": 4572,
+      "popularity": 172.6106,
       "score": null,
       "ids": {
         "trakt": null,
@@ -877,113 +811,30 @@
       "posterPath": "/pRtJagIxpfODzzb0T0NAvZSzErC.jpg"
     },
     {
-      "rank": 41,
-      "title": "Good Mythical Morning",
-      "year": 2012,
+      "rank": 38,
+      "title": "Street Dance of China",
+      "year": 2018,
       "released": null,
-      "firstAired": "2012-01-09",
+      "firstAired": "2018-02-24",
       "watchers": null,
       "plays": null,
-      "rating": 6.9,
-      "votes": 102,
-      "popularity": 148.6517,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 65701
-      },
-      "posterPath": "/jMpBQr2aNOFAI6wsC47zsOG6qOh.jpg"
-    },
-    {
-      "rank": 42,
-      "title": "Lecture Room",
-      "year": 2001,
-      "released": null,
-      "firstAired": "2001-07-09",
-      "watchers": null,
-      "plays": null,
-      "rating": 7.0,
+      "rating": 8.7,
       "votes": 3,
-      "popularity": 145.2057,
+      "popularity": 149.7293,
       "score": null,
       "ids": {
         "trakt": null,
         "slug": null,
         "imdb": null,
-        "tmdb": 237020
+        "tmdb": 79330
       },
       "aliases": [
-        "百家讲坛：专题集"
+        "这！就是街舞"
       ],
-      "posterPath": "/3eHAbgJ8yElDfpWhGxWVNULXF4k.jpg"
+      "posterPath": "/tCov1L2MRuGFlNospOYOHSdTa20.jpg"
     },
     {
-      "rank": 43,
-      "title": "Infinite Challenge",
-      "year": 2005,
-      "released": null,
-      "firstAired": "2005-04-23",
-      "watchers": null,
-      "plays": null,
-      "rating": 7.591,
-      "votes": 22,
-      "popularity": 144.6936,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 5092
-      },
-      "aliases": [
-        "무한도전"
-      ],
-      "posterPath": "/3ZIPTvMnzI5ThmdGeEYQFxJV5Sg.jpg"
-    },
-    {
-      "rank": 44,
-      "title": "Coronation Street",
-      "year": 1960,
-      "released": null,
-      "firstAired": "1960-12-09",
-      "watchers": null,
-      "plays": null,
-      "rating": 5.25,
-      "votes": 124,
-      "popularity": 143.9596,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 291
-      },
-      "posterPath": "/5x1HXqYqPyYw7oc7Isu1lvVmwRP.jpg"
-    },
-    {
-      "rank": 45,
-      "title": "Dexter: Resurrection",
-      "year": 2025,
-      "released": null,
-      "firstAired": "2025-07-13",
-      "watchers": null,
-      "plays": null,
-      "rating": 8.6,
-      "votes": 852,
-      "popularity": 142.0832,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 259909
-      },
-      "posterPath": "/o2Oyi3boT100bY5kCP4MBiTeetO.jpg"
-    },
-    {
-      "rank": 46,
+      "rank": 39,
       "title": "CSI: Crime Scene Investigation",
       "year": 2000,
       "released": null,
@@ -992,7 +843,7 @@
       "plays": null,
       "rating": 7.591,
       "votes": 1474,
-      "popularity": 135.3877,
+      "popularity": 149.6255,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1006,27 +857,7 @@
       "posterPath": "/i5hmoRjHNWady4AtAGICTUXknKH.jpg"
     },
     {
-      "rank": 47,
-      "title": "Ici tout commence",
-      "year": 2020,
-      "released": null,
-      "firstAired": "2020-11-02",
-      "watchers": null,
-      "plays": null,
-      "rating": 6.697,
-      "votes": 94,
-      "popularity": 134.8296,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 112470
-      },
-      "posterPath": "/umIMGX0BucQ0AFFd3NYrOaV1lMY.jpg"
-    },
-    {
-      "rank": 48,
+      "rank": 40,
       "title": "Bones",
       "year": 2005,
       "released": null,
@@ -1035,7 +866,7 @@
       "plays": null,
       "rating": 8.166,
       "votes": 3670,
-      "popularity": 134.1726,
+      "popularity": 146.8161,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1044,6 +875,175 @@
         "tmdb": 1911
       },
       "posterPath": "/eyTu5c8LniVciRZIOSHTvvkkgJa.jpg"
+    },
+    {
+      "rank": 41,
+      "title": "Atashin'chi",
+      "year": 2002,
+      "released": null,
+      "firstAired": "2002-04-19",
+      "watchers": null,
+      "plays": null,
+      "rating": 8.4,
+      "votes": 15,
+      "popularity": 146.19,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 9537
+      },
+      "aliases": [
+        "あたしンち"
+      ],
+      "posterPath": "/bQCZvbyTJFWt3majCn37ykJBpIf.jpg"
+    },
+    {
+      "rank": 42,
+      "title": "Dexter: Resurrection",
+      "year": 2025,
+      "released": null,
+      "firstAired": "2025-07-13",
+      "watchers": null,
+      "plays": null,
+      "rating": 8.567,
+      "votes": 856,
+      "popularity": 144.9466,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 259909
+      },
+      "posterPath": "/o2Oyi3boT100bY5kCP4MBiTeetO.jpg"
+    },
+    {
+      "rank": 43,
+      "title": "Breaking Bad",
+      "year": 2008,
+      "released": null,
+      "firstAired": "2008-01-20",
+      "watchers": null,
+      "plays": null,
+      "rating": 8.963,
+      "votes": 19415,
+      "popularity": 144.7367,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1396
+      },
+      "posterPath": "/anFx9aTOOYqgS3v7x3R84Kz67ly.jpg"
+    },
+    {
+      "rank": 44,
+      "title": "Good Mythical Morning",
+      "year": 2012,
+      "released": null,
+      "firstAired": "2012-01-09",
+      "watchers": null,
+      "plays": null,
+      "rating": 6.9,
+      "votes": 102,
+      "popularity": 142.5166,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 65701
+      },
+      "posterPath": "/jMpBQr2aNOFAI6wsC47zsOG6qOh.jpg"
+    },
+    {
+      "rank": 45,
+      "title": "Pokémon",
+      "year": 1997,
+      "released": null,
+      "firstAired": "1997-04-01",
+      "watchers": null,
+      "plays": null,
+      "rating": 7.999,
+      "votes": 2352,
+      "popularity": 139.7164,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 60572
+      },
+      "aliases": [
+        "ポケットモンスター"
+      ],
+      "posterPath": "/6SltxNQn0MR4PfimSAU07APqgvx.jpg"
+    },
+    {
+      "rank": 46,
+      "title": "House",
+      "year": 2004,
+      "released": null,
+      "firstAired": "2004-11-16",
+      "watchers": null,
+      "plays": null,
+      "rating": 8.553,
+      "votes": 8160,
+      "popularity": 138.515,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1408
+      },
+      "aliases": [
+        "Dr. House - Medical Division"
+      ],
+      "posterPath": "/3Cz7ySOQJmqiuTdrc6CY0r65yDI.jpg"
+    },
+    {
+      "rank": 47,
+      "title": "Dexter",
+      "year": 2006,
+      "released": null,
+      "firstAired": "2006-10-01",
+      "watchers": null,
+      "plays": null,
+      "rating": 8.248,
+      "votes": 6164,
+      "popularity": 136.4912,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1405
+      },
+      "posterPath": "/i8ORB1biusVy703lGxUi5Rle6zA.jpg"
+    },
+    {
+      "rank": 48,
+      "title": "Shameless",
+      "year": 2011,
+      "released": null,
+      "firstAired": "2011-01-09",
+      "watchers": null,
+      "plays": null,
+      "rating": 8.171,
+      "votes": 3652,
+      "popularity": 134.1044,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 34307
+      },
+      "posterPath": "/Yi3WVT6hOkPahOwwvmLmif1jhs.jpg"
     },
     {
       "rank": 49,
@@ -1055,7 +1055,7 @@
       "plays": null,
       "rating": 5.4,
       "votes": 48,
-      "popularity": 132.9031,
+      "popularity": 133.3768,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1070,6 +1070,89 @@
     },
     {
       "rank": 50,
+      "title": "Ici tout commence",
+      "year": 2020,
+      "released": null,
+      "firstAired": "2020-11-02",
+      "watchers": null,
+      "plays": null,
+      "rating": 6.697,
+      "votes": 94,
+      "popularity": 132.569,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 112470
+      },
+      "posterPath": "/umIMGX0BucQ0AFFd3NYrOaV1lMY.jpg"
+    },
+    {
+      "rank": 51,
+      "title": "Goliath",
+      "year": 2016,
+      "released": null,
+      "firstAired": "2016-10-13",
+      "watchers": null,
+      "plays": null,
+      "rating": 7.6,
+      "votes": 530,
+      "popularity": 132.3284,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 67384
+      },
+      "aliases": [
+        "Golia"
+      ],
+      "posterPath": "/b7ygC3GRaq4xc0nkWdGnydtMfvD.jpg"
+    },
+    {
+      "rank": 52,
+      "title": "Friends",
+      "year": 1994,
+      "released": null,
+      "firstAired": "1994-09-22",
+      "watchers": null,
+      "plays": null,
+      "rating": 8.398,
+      "votes": 9739,
+      "popularity": 130.5803,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1668
+      },
+      "posterPath": "/2koX1xLkpTQM4IZebYvKysFW1Nh.jpg"
+    },
+    {
+      "rank": 53,
+      "title": "Modern Family",
+      "year": 2009,
+      "released": null,
+      "firstAired": "2009-09-23",
+      "watchers": null,
+      "plays": null,
+      "rating": 7.913,
+      "votes": 3706,
+      "popularity": 127.3837,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1421
+      },
+      "posterPath": "/klL4yhwiU8aF4AuF5dCfJA9sRnS.jpg"
+    },
+    {
+      "rank": 54,
       "title": "The Kelly Clarkson Show",
       "year": 2019,
       "released": null,
@@ -1078,7 +1161,7 @@
       "plays": null,
       "rating": 6.208,
       "votes": 77,
-      "popularity": 131.9327,
+      "popularity": 127.3662,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1089,202 +1172,27 @@
       "posterPath": "/sBix25bie9UQFzbarN51DpFO5ky.jpg"
     },
     {
-      "rank": 51,
-      "title": "Secret Lives",
-      "year": 1999,
-      "released": null,
-      "firstAired": "1999-01-25",
-      "watchers": null,
-      "plays": null,
-      "rating": 4.2,
-      "votes": 24,
-      "popularity": 131.1766,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 14610
-      },
-      "aliases": [
-        "Salatut elämät"
-      ],
-      "posterPath": "/ugYAGyxwajuplDUUYT8Bzbj8eNR.jpg"
-    },
-    {
-      "rank": 52,
-      "title": "Conan",
-      "year": 2010,
-      "released": null,
-      "firstAired": "2010-11-08",
-      "watchers": null,
-      "plays": null,
-      "rating": 7.154,
-      "votes": 280,
-      "popularity": 129.916,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 32415
-      },
-      "posterPath": "/oQxrvUhP3ycwnlxIrIMQ9Z3kleq.jpg"
-    },
-    {
-      "rank": 53,
-      "title": "Breaking Bad",
-      "year": 2008,
-      "released": null,
-      "firstAired": "2008-01-20",
-      "watchers": null,
-      "plays": null,
-      "rating": 8.963,
-      "votes": 19411,
-      "popularity": 128.6267,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1396
-      },
-      "posterPath": "/anFx9aTOOYqgS3v7x3R84Kz67ly.jpg"
-    },
-    {
-      "rank": 54,
-      "title": "Seinfeld",
-      "year": 1989,
-      "released": null,
-      "firstAired": "1989-07-05",
-      "watchers": null,
-      "plays": null,
-      "rating": 8.229,
-      "votes": 2584,
-      "popularity": 128.3182,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1400
-      },
-      "posterPath": "/aCw8ONfyz3AhngVQa1E2Ss4KSUQ.jpg"
-    },
-    {
       "rank": 55,
-      "title": "Pokémon",
-      "year": 1997,
+      "title": "The Office",
+      "year": 2005,
       "released": null,
-      "firstAired": "1997-04-01",
+      "firstAired": "2005-03-24",
       "watchers": null,
       "plays": null,
-      "rating": 7.998,
-      "votes": 2351,
-      "popularity": 128.075,
+      "rating": 8.583,
+      "votes": 5864,
+      "popularity": 125.8434,
       "score": null,
       "ids": {
         "trakt": null,
         "slug": null,
         "imdb": null,
-        "tmdb": 60572
+        "tmdb": 2316
       },
-      "aliases": [
-        "ポケットモンスター"
-      ],
-      "posterPath": "/6SltxNQn0MR4PfimSAU07APqgvx.jpg"
+      "posterPath": "/dg9e5fPRRId8PoBE0F6jl5y85Eu.jpg"
     },
     {
       "rank": 56,
-      "title": "Alles was zählt",
-      "year": 2006,
-      "released": null,
-      "firstAired": "2006-09-04",
-      "watchers": null,
-      "plays": null,
-      "rating": 4.8,
-      "votes": 9,
-      "popularity": 127.9137,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 14686
-      },
-      "posterPath": "/zExwkyO7exxrMVrpOkDvK0BTelW.jpg"
-    },
-    {
-      "rank": 57,
-      "title": "Sturm der Liebe",
-      "year": 2005,
-      "released": null,
-      "firstAired": "2005-09-26",
-      "watchers": null,
-      "plays": null,
-      "rating": 6.0,
-      "votes": 39,
-      "popularity": 127.6223,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 45789
-      },
-      "aliases": [
-        "Tempesta d'amore"
-      ],
-      "posterPath": "/jfFNydakwvbeACEwSd2Gh8UWtba.jpg"
-    },
-    {
-      "rank": 58,
-      "title": "Law of the Jungle",
-      "year": 2011,
-      "released": null,
-      "firstAired": "2011-10-21",
-      "watchers": null,
-      "plays": null,
-      "rating": 5.5,
-      "votes": 11,
-      "popularity": 125.6259,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 52910
-      },
-      "aliases": [
-        "김병만의 정글의 법칙"
-      ],
-      "posterPath": "/zgMOq3H27nYikqjykeXCIIFRbjK.jpg"
-    },
-    {
-      "rank": 59,
-      "title": "House",
-      "year": 2004,
-      "released": null,
-      "firstAired": "2004-11-16",
-      "watchers": null,
-      "plays": null,
-      "rating": 8.6,
-      "votes": 8157,
-      "popularity": 125.5175,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1408
-      },
-      "aliases": [
-        "Dr. House - Medical Division"
-      ],
-      "posterPath": "/3Cz7ySOQJmqiuTdrc6CY0r65yDI.jpg"
-    },
-    {
-      "rank": 60,
       "title": "Yunchu's Vengeance",
       "year": 2026,
       "released": null,
@@ -1293,7 +1201,7 @@
       "plays": null,
       "rating": 8.0,
       "votes": 8,
-      "popularity": 125.4139,
+      "popularity": 123.9124,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1307,7 +1215,7 @@
       "posterPath": "/w7ESXIZRr53e09X9uJ6QugUk6it.jpg"
     },
     {
-      "rank": 61,
+      "rank": 57,
       "title": "ZIBB",
       "year": 2003,
       "released": null,
@@ -1316,7 +1224,7 @@
       "plays": null,
       "rating": 5.5,
       "votes": 2,
-      "popularity": 123.7252,
+      "popularity": 103.1075,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1326,7 +1234,7 @@
       }
     },
     {
-      "rank": 62,
+      "rank": 58,
       "title": "Pili",
       "year": 1988,
       "released": null,
@@ -1335,7 +1243,7 @@
       "plays": null,
       "rating": 6.9,
       "votes": 7,
-      "popularity": 123.5461,
+      "popularity": 115.3984,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1349,50 +1257,7 @@
       "posterPath": "/sBVfyRYPmKSARRTodsTbwHqgcRA.jpg"
     },
     {
-      "rank": 63,
-      "title": "Atashin'chi",
-      "year": 2002,
-      "released": null,
-      "firstAired": "2002-04-19",
-      "watchers": null,
-      "plays": null,
-      "rating": 8.4,
-      "votes": 15,
-      "popularity": 122.4805,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 9537
-      },
-      "aliases": [
-        "あたしンち"
-      ],
-      "posterPath": "/bQCZvbyTJFWt3majCn37ykJBpIf.jpg"
-    },
-    {
-      "rank": 64,
-      "title": "Dexter",
-      "year": 2006,
-      "released": null,
-      "firstAired": "2006-10-01",
-      "watchers": null,
-      "plays": null,
-      "rating": 8.247,
-      "votes": 6162,
-      "popularity": 122.2466,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1405
-      },
-      "posterPath": "/i8ORB1biusVy703lGxUi5Rle6zA.jpg"
-    },
-    {
-      "rank": 65,
+      "rank": 59,
       "title": "AIBOU: Tokyo Detective Duo",
       "year": 2002,
       "released": null,
@@ -1401,7 +1266,7 @@
       "plays": null,
       "rating": 7.5,
       "votes": 24,
-      "popularity": 122.1484,
+      "popularity": 118.2061,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1415,50 +1280,7 @@
       "posterPath": "/8u8rCCeuBufMQ1VlGX0lruhDaPR.jpg"
     },
     {
-      "rank": 66,
-      "title": "Friends",
-      "year": 1994,
-      "released": null,
-      "firstAired": "1994-09-22",
-      "watchers": null,
-      "plays": null,
-      "rating": 8.398,
-      "votes": 9737,
-      "popularity": 121.3143,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1668
-      },
-      "posterPath": "/2koX1xLkpTQM4IZebYvKysFW1Nh.jpg"
-    },
-    {
-      "rank": 67,
-      "title": "The Office",
-      "year": 2005,
-      "released": null,
-      "firstAired": "2005-03-24",
-      "watchers": null,
-      "plays": null,
-      "rating": 8.583,
-      "votes": 5862,
-      "popularity": 119.2264,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 2316
-      },
-      "aliases": [
-        "The Office (US)"
-      ],
-      "posterPath": "/dg9e5fPRRId8PoBE0F6jl5y85Eu.jpg"
-    },
-    {
-      "rank": 68,
+      "rank": 60,
       "title": "Rote Rosen",
       "year": 2006,
       "released": null,
@@ -1467,7 +1289,7 @@
       "plays": null,
       "rating": 3.0,
       "votes": 5,
-      "popularity": 118.5175,
+      "popularity": 103.4867,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1478,27 +1300,7 @@
       "posterPath": "/swL2qUjGrChFyj14ExwA0pwWtzv.jpg"
     },
     {
-      "rank": 69,
-      "title": "Modern Family",
-      "year": 2009,
-      "released": null,
-      "firstAired": "2009-09-23",
-      "watchers": null,
-      "plays": null,
-      "rating": 7.912,
-      "votes": 3704,
-      "popularity": 117.2187,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 1421
-      },
-      "posterPath": "/klL4yhwiU8aF4AuF5dCfJA9sRnS.jpg"
-    },
-    {
-      "rank": 70,
+      "rank": 61,
       "title": "Men on a Mission",
       "year": 2015,
       "released": null,
@@ -1507,7 +1309,7 @@
       "plays": null,
       "rating": 7.13,
       "votes": 46,
-      "popularity": 117.1048,
+      "popularity": 111.3362,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1521,7 +1323,7 @@
       "posterPath": "/2jIi55JtYKJTL1km8qHMuUilOWo.jpg"
     },
     {
-      "rank": 71,
+      "rank": 62,
       "title": "7de Laan",
       "year": 2000,
       "released": null,
@@ -1530,7 +1332,7 @@
       "plays": null,
       "rating": 6.5,
       "votes": 4,
-      "popularity": 115.6346,
+      "popularity": 82.7981,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1541,7 +1343,7 @@
       "posterPath": "/vQcC4Kcx0ZEXxmj0gUrfkFR14LU.jpg"
     },
     {
-      "rank": 72,
+      "rank": 63,
       "title": "DAS!",
       "year": 1991,
       "released": null,
@@ -1550,7 +1352,7 @@
       "plays": null,
       "rating": 5.0,
       "votes": 8,
-      "popularity": 115.5456,
+      "popularity": 90.4045,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1561,16 +1363,16 @@
       "posterPath": "/yMg0l6hxCnR94Fcl1F1IEkmG26V.jpg"
     },
     {
-      "rank": 73,
+      "rank": 64,
       "title": "Reacher",
       "year": 2022,
       "released": null,
       "firstAired": "2022-02-03",
       "watchers": null,
       "plays": null,
-      "rating": 8.124,
-      "votes": 3688,
-      "popularity": 114.7182,
+      "rating": 8.123,
+      "votes": 3689,
+      "popularity": 123.4079,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1581,7 +1383,7 @@
       "posterPath": "/f1VCQIG2iCyOookdgOzwtUpwWC0.jpg"
     },
     {
-      "rank": 74,
+      "rank": 65,
       "title": "Scene of the Crime",
       "year": 1970,
       "released": null,
@@ -1590,7 +1392,7 @@
       "plays": null,
       "rating": 6.242,
       "votes": 130,
-      "popularity": 114.2744,
+      "popularity": 118.8429,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1604,7 +1406,7 @@
       "posterPath": "/yh43TKi9himQWhzrlWBxV8WjsFn.jpg"
     },
     {
-      "rank": 75,
+      "rank": 66,
       "title": "My Little Old Boy",
       "year": 2016,
       "released": null,
@@ -1613,7 +1415,7 @@
       "plays": null,
       "rating": 7.3,
       "votes": 11,
-      "popularity": 114.1362,
+      "popularity": 107.0569,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1627,7 +1429,7 @@
       "posterPath": "/fgeWRIiigNHLxy3qEzM0HqNcFHT.jpg"
     },
     {
-      "rank": 76,
+      "rank": 67,
       "title": "Jornal Nacional",
       "year": 1969,
       "released": null,
@@ -1636,7 +1438,7 @@
       "plays": null,
       "rating": 7.0,
       "votes": 9,
-      "popularity": 113.4289,
+      "popularity": 97.2458,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1647,7 +1449,7 @@
       "posterPath": "/g0x9tcHp8SV8UH4yq40g5zu6phu.jpg"
     },
     {
-      "rank": 77,
+      "rank": 68,
       "title": "Jeopardy!",
       "year": 1984,
       "released": null,
@@ -1656,7 +1458,7 @@
       "plays": null,
       "rating": 6.922,
       "votes": 173,
-      "popularity": 113.3025,
+      "popularity": 99.382,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1667,16 +1469,16 @@
       "posterPath": "/11rWvQOEZBouD7wet0sWHwu7NDs.jpg"
     },
     {
-      "rank": 78,
+      "rank": 69,
       "title": "Detective Conan",
       "year": 1996,
       "released": null,
       "firstAired": "1996-01-08",
       "watchers": null,
       "plays": null,
-      "rating": 8.019,
-      "votes": 811,
-      "popularity": 112.3909,
+      "rating": 8.02,
+      "votes": 812,
+      "popularity": 113.7308,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1690,7 +1492,7 @@
       "posterPath": "/iHfA63x7rFaWbP2C832uCe2r0zy.jpg"
     },
     {
-      "rank": 79,
+      "rank": 70,
       "title": "Prison Break",
       "year": 2005,
       "released": null,
@@ -1699,7 +1501,7 @@
       "plays": null,
       "rating": 8.059,
       "votes": 6355,
-      "popularity": 111.085,
+      "popularity": 115.7941,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1710,7 +1512,7 @@
       "posterPath": "/wnmNPaLvhnMeOqnWlhNkYCZxtda.jpg"
     },
     {
-      "rank": 80,
+      "rank": 71,
       "title": "South Park",
       "year": 1997,
       "released": null,
@@ -1718,8 +1520,8 @@
       "watchers": null,
       "plays": null,
       "rating": 8.332,
-      "votes": 5358,
-      "popularity": 110.8257,
+      "votes": 5359,
+      "popularity": 116.2977,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1730,7 +1532,7 @@
       "posterPath": "/k7n2EVge7G77eMr3brztRGG1fFU.jpg"
     },
     {
-      "rank": 81,
+      "rank": 72,
       "title": "Home Alone",
       "year": 2013,
       "released": null,
@@ -1739,7 +1541,7 @@
       "plays": null,
       "rating": 7.2,
       "votes": 19,
-      "popularity": 110.4084,
+      "popularity": 110.6556,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1753,7 +1555,27 @@
       "posterPath": "/1hqGagr94soBq70Lq7tPHvNmmxy.jpg"
     },
     {
-      "rank": 82,
+      "rank": 73,
+      "title": "Smallville",
+      "year": 2001,
+      "released": null,
+      "firstAired": "2001-10-16",
+      "watchers": null,
+      "plays": null,
+      "rating": 8.2,
+      "votes": 4721,
+      "popularity": 109.391,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 4604
+      },
+      "posterPath": "/pUhJGETy2sec4vEkiqJ9eGeIywc.jpg"
+    },
+    {
+      "rank": 74,
       "title": "Volle Kanne",
       "year": 1999,
       "released": null,
@@ -1762,7 +1584,7 @@
       "plays": null,
       "rating": 4.0,
       "votes": 9,
-      "popularity": 108.9086,
+      "popularity": 84.3564,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1773,16 +1595,16 @@
       "posterPath": "/3tHHtqwNmQzRpiGqZNfj2OQUgYB.jpg"
     },
     {
-      "rank": 83,
+      "rank": 75,
       "title": "Emily in Paris",
       "year": 2020,
       "released": null,
       "firstAired": "2020-10-02",
       "watchers": null,
       "plays": null,
-      "rating": 7.515,
-      "votes": 1637,
-      "popularity": 106.9682,
+      "rating": 7.516,
+      "votes": 1639,
+      "popularity": 121.7449,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1793,7 +1615,7 @@
       "posterPath": "/wPfMtuCyACsDMMSw4YACpmVWhC0.jpg"
     },
     {
-      "rank": 84,
+      "rank": 76,
       "title": "Bleach",
       "year": 2004,
       "released": null,
@@ -1802,7 +1624,7 @@
       "plays": null,
       "rating": 8.347,
       "votes": 2367,
-      "popularity": 106.9071,
+      "popularity": 105.1403,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1816,27 +1638,7 @@
       "posterPath": "/2EewmxXe72ogD0EaWM8gqa0ccIw.jpg"
     },
     {
-      "rank": 85,
-      "title": "Shameless",
-      "year": 2011,
-      "released": null,
-      "firstAired": "2011-01-09",
-      "watchers": null,
-      "plays": null,
-      "rating": 8.171,
-      "votes": 3651,
-      "popularity": 106.4971,
-      "score": null,
-      "ids": {
-        "trakt": null,
-        "slug": null,
-        "imdb": null,
-        "tmdb": 34307
-      },
-      "posterPath": "/Yi3WVT6hOkPahOwwvmLmif1jhs.jpg"
-    },
-    {
-      "rank": 86,
+      "rank": 77,
       "title": "All Elite Wrestling: Dynamite",
       "year": 2019,
       "released": null,
@@ -1845,7 +1647,7 @@
       "plays": null,
       "rating": 7.8,
       "votes": 93,
-      "popularity": 106.4407,
+      "popularity": 92.0386,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1856,7 +1658,7 @@
       "posterPath": "/uXst536FXtszhbUJzFikifRKvrK.jpg"
     },
     {
-      "rank": 87,
+      "rank": 78,
       "title": "MobLand",
       "year": 2025,
       "released": null,
@@ -1865,7 +1667,7 @@
       "plays": null,
       "rating": 8.673,
       "votes": 1413,
-      "popularity": 106.1781,
+      "popularity": 112.1194,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1876,7 +1678,7 @@
       "posterPath": "/5Xc7WpWsgflfgEMoBlf9TmWhfbH.jpg"
     },
     {
-      "rank": 88,
+      "rank": 79,
       "title": "EastEnders",
       "year": 1985,
       "released": null,
@@ -1885,7 +1687,7 @@
       "plays": null,
       "rating": 4.4,
       "votes": 237,
-      "popularity": 104.4481,
+      "popularity": 82.4479,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1896,7 +1698,7 @@
       "posterPath": "/ETFWCToRFx45vNAsNexh31ufSE.jpg"
     },
     {
-      "rank": 89,
+      "rank": 80,
       "title": "The Rachel Maddow Show",
       "year": 2008,
       "released": null,
@@ -1905,7 +1707,7 @@
       "plays": null,
       "rating": 5.9,
       "votes": 35,
-      "popularity": 104.3982,
+      "popularity": 94.5503,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1916,7 +1718,7 @@
       "posterPath": "/nm4ubPrrnksdaD9EAvqzClfGlFo.jpg"
     },
     {
-      "rank": 90,
+      "rank": 81,
       "title": "The Late Late Show with Craig Ferguson",
       "year": 2005,
       "released": null,
@@ -1925,7 +1727,7 @@
       "plays": null,
       "rating": 6.859,
       "votes": 128,
-      "popularity": 104.2437,
+      "popularity": 88.8066,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1936,16 +1738,16 @@
       "posterPath": "/gGC7zSDgG0FY0MbM1pjfhTCWQBI.jpg"
     },
     {
-      "rank": 91,
+      "rank": 82,
       "title": "Doctor Who",
       "year": 2005,
       "released": null,
       "firstAired": "2005-03-26",
       "watchers": null,
       "plays": null,
-      "rating": 7.6,
-      "votes": 3555,
-      "popularity": 103.8268,
+      "rating": 7.638,
+      "votes": 3556,
+      "popularity": 105.6359,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1956,7 +1758,7 @@
       "posterPath": "/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg"
     },
     {
-      "rank": 92,
+      "rank": 83,
       "title": "A Kindred Spirit",
       "year": 1995,
       "released": null,
@@ -1965,7 +1767,7 @@
       "plays": null,
       "rating": 0.0,
       "votes": null,
-      "popularity": 103.7036,
+      "popularity": 92.1231,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1979,7 +1781,7 @@
       "posterPath": "/fpOAhBePSowxPsRUUT0ov9tMXwc.jpg"
     },
     {
-      "rank": 93,
+      "rank": 84,
       "title": "9-1-1",
       "year": 2018,
       "released": null,
@@ -1988,7 +1790,7 @@
       "plays": null,
       "rating": 8.2,
       "votes": 2910,
-      "popularity": 103.4534,
+      "popularity": 106.3383,
       "score": null,
       "ids": {
         "trakt": null,
@@ -1999,7 +1801,7 @@
       "posterPath": "/u6HuWWohheyzAj5PUn4rBd0eH92.jpg"
     },
     {
-      "rank": 94,
+      "rank": 85,
       "title": "Suidooster",
       "year": 2015,
       "released": null,
@@ -2008,7 +1810,7 @@
       "plays": null,
       "rating": 7.0,
       "votes": 24,
-      "popularity": 102.5987,
+      "popularity": 118.075,
       "score": null,
       "ids": {
         "trakt": null,
@@ -2019,7 +1821,7 @@
       "posterPath": "/sS0N6EfeaeykTpvVwIDEtB07SNr.jpg"
     },
     {
-      "rank": 95,
+      "rank": 86,
       "title": "Yu-Gi-Oh! Duel Monsters",
       "year": 2000,
       "released": null,
@@ -2028,7 +1830,7 @@
       "plays": null,
       "rating": 8.255,
       "votes": 1072,
-      "popularity": 102.257,
+      "popularity": 96.4013,
       "score": null,
       "ids": {
         "trakt": null,
@@ -2043,16 +1845,16 @@
       "posterPath": "/mM6c5ISlyKWtie2hGiZWo6hmlhU.jpg"
     },
     {
-      "rank": 96,
+      "rank": 87,
       "title": "Stranger Things",
       "year": 2016,
       "released": null,
       "firstAired": "2016-07-15",
       "watchers": null,
       "plays": null,
-      "rating": 8.533,
-      "votes": 22376,
-      "popularity": 102.1933,
+      "rating": 8.534,
+      "votes": 22378,
+      "popularity": 114.0245,
       "score": null,
       "ids": {
         "trakt": null,
@@ -2063,7 +1865,7 @@
       "posterPath": "/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg"
     },
     {
-      "rank": 97,
+      "rank": 88,
       "title": "Blue Bloods",
       "year": 2010,
       "released": null,
@@ -2072,7 +1874,7 @@
       "plays": null,
       "rating": 7.788,
       "votes": 1060,
-      "popularity": 102.1916,
+      "popularity": 109.4307,
       "score": null,
       "ids": {
         "trakt": null,
@@ -2083,7 +1885,7 @@
       "posterPath": "/q1WlrxnCvNhBjJ4N7V0JQXjnIBN.jpg"
     },
     {
-      "rank": 98,
+      "rank": 89,
       "title": "Kyunki Saas Bhi Kabhi Bahu Thi",
       "year": 2000,
       "released": null,
@@ -2092,7 +1894,7 @@
       "plays": null,
       "rating": 3.25,
       "votes": 14,
-      "popularity": 101.5868,
+      "popularity": 98.5245,
       "score": null,
       "ids": {
         "trakt": null,
@@ -2106,44 +1908,239 @@
       "posterPath": "/rJfoyxt7FOKr7WPB6FPuffarpcn.jpg"
     },
     {
-      "rank": 99,
-      "title": "Top of the Pops",
-      "year": 1964,
+      "rank": 90,
+      "title": "Bad Monkey",
+      "year": 2024,
       "released": null,
-      "firstAired": "1964-01-01",
+      "firstAired": "2024-08-13",
       "watchers": null,
       "plays": null,
-      "rating": 6.5,
-      "votes": 46,
-      "popularity": 99.9883,
+      "rating": 7.2,
+      "votes": 260,
+      "popularity": 102.568,
       "score": null,
       "ids": {
         "trakt": null,
         "slug": null,
         "imdb": null,
-        "tmdb": 1636
+        "tmdb": 130853
       },
-      "posterPath": "/jjfTTjVYWyD6rGHVbnC44IrsJ7P.jpg"
+      "aliases": [
+        "Carl Hiaasen’s Bad Monkey"
+      ],
+      "posterPath": "/6M74FnsJEB2cl6w5tUMKgxvmUSm.jpg"
+    },
+    {
+      "rank": 91,
+      "title": "Rick and Morty",
+      "year": 2013,
+      "released": null,
+      "firstAired": "2013-12-02",
+      "watchers": null,
+      "plays": null,
+      "rating": 8.677,
+      "votes": 11717,
+      "popularity": 101.0721,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 60625
+      },
+      "posterPath": "/owhkU6KRqdXoUQpjV8uyZGPtX58.jpg"
+    },
+    {
+      "rank": 92,
+      "title": "Bob's Burgers",
+      "year": 2011,
+      "released": null,
+      "firstAired": "2011-01-09",
+      "watchers": null,
+      "plays": null,
+      "rating": 7.844,
+      "votes": 1189,
+      "popularity": 100.8667,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 32726
+      },
+      "posterPath": "/iIHsQe3Qjs3NH62HdamyQEPeqTR.jpg"
+    },
+    {
+      "rank": 93,
+      "title": "Kang's Family",
+      "year": 2000,
+      "released": null,
+      "firstAired": "2000-11-04",
+      "watchers": null,
+      "plays": null,
+      "rating": 8.5,
+      "votes": 4,
+      "popularity": 100.5736,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 121513
+      },
+      "aliases": [
+        "外来媳妇本地郎"
+      ],
+      "posterPath": "/yubXCrUPIc83Nk53gYARF49rOYV.jpg"
+    },
+    {
+      "rank": 94,
+      "title": "JoJo's Bizarre Adventure",
+      "year": 2012,
+      "released": null,
+      "firstAired": "2012-10-06",
+      "watchers": null,
+      "plays": null,
+      "rating": 8.539,
+      "votes": 1738,
+      "popularity": 100.5495,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 45790
+      },
+      "aliases": [
+        "ジョジョの奇妙な冒険"
+      ],
+      "posterPath": "/ogAWwbh3frWtiTyyXrZaVFtqCgp.jpg"
+    },
+    {
+      "rank": 95,
+      "title": "Sturm der Liebe",
+      "year": 2005,
+      "released": null,
+      "firstAired": "2005-09-26",
+      "watchers": null,
+      "plays": null,
+      "rating": 6.0,
+      "votes": 39,
+      "popularity": 100.4045,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 45789
+      },
+      "posterPath": "/jfFNydakwvbeACEwSd2Gh8UWtba.jpg"
+    },
+    {
+      "rank": 96,
+      "title": "The Walking Dead",
+      "year": 2010,
+      "released": null,
+      "firstAired": "2010-10-31",
+      "watchers": null,
+      "plays": null,
+      "rating": 8.1,
+      "votes": 18490,
+      "popularity": 100.3345,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 1402
+      },
+      "posterPath": "/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg"
+    },
+    {
+      "rank": 97,
+      "title": "We Got Married",
+      "year": 2008,
+      "released": null,
+      "firstAired": "2008-03-16",
+      "watchers": null,
+      "plays": null,
+      "rating": 5.9,
+      "votes": 17,
+      "popularity": 100.1377,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 7677
+      },
+      "aliases": [
+        "우리 결혼했어요"
+      ],
+      "posterPath": "/mRibuyUmOttydFuuiW3rmKhkldz.jpg"
+    },
+    {
+      "rank": 98,
+      "title": "Chicago Fire",
+      "year": 2012,
+      "released": null,
+      "firstAired": "2012-10-10",
+      "watchers": null,
+      "plays": null,
+      "rating": 8.406,
+      "votes": 2488,
+      "popularity": 100.0709,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 44006
+      },
+      "posterPath": "/mqwUwexSSiBGC9qGgu38tKczFn.jpg"
+    },
+    {
+      "rank": 99,
+      "title": "Duel Masters",
+      "year": 2002,
+      "released": null,
+      "firstAired": "2002-10-21",
+      "watchers": null,
+      "plays": null,
+      "rating": 6.2,
+      "votes": 21,
+      "popularity": 99.1762,
+      "score": null,
+      "ids": {
+        "trakt": null,
+        "slug": null,
+        "imdb": null,
+        "tmdb": 46392
+      },
+      "aliases": [
+        "デュエル・マスターズ"
+      ],
+      "posterPath": "/t5ijeKzOukACRktUfbjuMIlqwfr.jpg"
     },
     {
       "rank": 100,
-      "title": "Law & Order: Criminal Intent",
-      "year": 2001,
+      "title": "The Lord of the Rings: The Rings of Power",
+      "year": 2022,
       "released": null,
-      "firstAired": "2001-09-30",
+      "firstAired": "2022-09-01",
       "watchers": null,
       "plays": null,
-      "rating": 7.6,
-      "votes": 396,
-      "popularity": 99.8954,
+      "rating": 7.221,
+      "votes": 4264,
+      "popularity": 99.0807,
       "score": null,
       "ids": {
         "trakt": null,
         "slug": null,
         "imdb": null,
-        "tmdb": 4601
+        "tmdb": 84773
       },
-      "posterPath": "/zwqeNcgITL8ixEVVhe1dCnMQksq.jpg"
+      "posterPath": "/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg"
     }
   ]
 }
