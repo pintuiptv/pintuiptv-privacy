@@ -505,13 +505,46 @@ def publish(documents: dict[str, dict[str, Any]], output: Path = OUTPUT) -> None
             raise
         if backup.exists(): shutil.rmtree(backup)
 
-def _load_existing_media(output: Path, media: str) -> dict[str, dict[str, Any]]:
+def _expire_previous_year(doc: dict[str, Any], now: datetime) -> dict[str, Any]:
+    """Invalidate only a historically valid annual cache when the UTC year rolls over."""
+    generated = parse_iso_utc(doc.get("generatedAt"))
+    if generated is None or generated.date_only or generated.instant.year >= now.year or not doc.get("items"):
+        return doc
+    # Do not silently hide malformed data or weaken the live-year validator.
+    validate(doc, generated.instant)
+    count = len(doc["items"])
+    # The source timestamp and provider describe the cached data, not a new successful fetch.
+    return {**doc, "items": [], "itemCount": 0,
+            "quality": {"candidates": count, "included": 0, "priorYearExcluded": count,
+                        "currentYear": now.year}}
+
+
+def _tmdb_current_year(popular: dict[str, Any], now: datetime) -> dict[str, Any]:
+    """Use only actually released current-year films from the fresh TMDB popularity list."""
+    validate(popular, now)
+    items = []
+    for item in popular["items"]:
+        released = _utc_date(item.get("released"))
+        if item.get("year") == now.year and released is not None and released.year == now.year and released <= now.date():
+            items.append({**item, "rank": len(items) + 1})
+    return {**popular, "section": "movies_of_the_year", "algorithm": "tmdb_current_year_from_popular_v1",
+            "source": {**popular["source"], "filters": {"releaseYear": now.year,
+                                                        "releasedThrough": now.date().isoformat()}},
+            "ttlSeconds": TTL["movies_of_the_year"], "items": items, "itemCount": len(items),
+            "quality": {"candidates": len(popular["items"]), "included": len(items),
+                        "currentYear": now.year}}
+
+
+def _load_existing_media(output: Path, media: str, now: datetime) -> dict[str, dict[str, Any]]:
     folder = "movies" if media == "movie" else "series"; result = {}
     for path in (output / folder).glob("*.json"):
         data = json.loads(path.read_text(encoding="utf-8")); result[f"{folder}/{path.name}"] = data
     required = {f"{folder}/{name}.json" for name in ("trending", "popular", "top_rated", "most_watched_weekly")}
     if not required.issubset(result): raise ValueError(f"no complete last-valid set for {media}")
-    for path in required: validate(result[path])
+    for path in required: validate(result[path], now)
+    annual_path = "movies/movies_of_the_year.json"
+    if media == "movie" and annual_path in result:
+        result[annual_path] = _expire_previous_year(result[annual_path], now)
     return result
 
 def _index_for(documents: dict[str, dict[str, Any]], providers: dict[str, str], statuses: dict[str, str],
@@ -551,8 +584,15 @@ def generate_with_fallback(trakt: VideoRankingProvider | None, tmdb: VideoRankin
         if tmdb is not None:
             try:
                 media_docs = tmdb.build_media(media, now)
-                try: existing = _load_existing_media(output, media)
+                try: existing = _load_existing_media(output, media, now)
                 except Exception: existing = {}
+                # Preserve a still-valid Trakt annual ranking. If it is unavailable,
+                # derive the current-year section from fresh TMDB data, even when empty.
+                annual_path = "movies/movies_of_the_year.json"
+                if media == "movie" and annual_path not in media_docs:
+                    cached = existing.get(annual_path)
+                    if not cached or not cached.get("items") or cached.get("provider") == "tmdb":
+                        media_docs[annual_path] = _tmdb_current_year(media_docs["movies/popular.json"], now)
                 online_names = {path.rsplit("/", 1)[1] for path in media_docs}
                 media_docs.update({path: doc for path, doc in existing.items() if path.rsplit("/", 1)[1] not in online_names})
                 documents.update(media_docs); providers[media] = "tmdb"; statuses[media] = "success"; attempts[media]["tmdb"] = "success"
@@ -560,7 +600,7 @@ def generate_with_fallback(trakt: VideoRankingProvider | None, tmdb: VideoRankin
                 continue
             except Exception as exc: attempts[media]["tmdb"] = str(exc)
         try:
-            existing = _load_existing_media(output, media); documents.update(existing)
+            existing = _load_existing_media(output, media, now); documents.update(existing)
             online = existing[f"{'movies' if media == 'movie' else 'series'}/trending.json"]
             providers[media] = online.get("provider", "trakt"); statuses[media] = "stale_cache"
             print(f"[VIDEO_TRENDS][PROVIDER] media={media} primary=trakt primaryResult={primary_error} fallback=tmdb fallbackResult={attempts[media]['tmdb']} publishedProvider={providers[media]} source=last_valid")
